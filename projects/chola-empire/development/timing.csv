@@ -1,0 +1,38 @@
+id,in_s,out_exclusive_s,frame_in,frame_out_exclusive,speech_in_s,verbatim
+N01,0,4.57,0,137,0,[thoughtful] # The Chola Empire — From Early Kings to Its Fall
+N02,4.57,19.047,137,571,4.57,"[short pause] More than two thousand years ago, in southern India, a dynasty emerged whose name would become associated with powerful kings, magnificent temples and one of the greatest maritime powers in Indian history: the Cholas."
+N03,19.047,24.421,571,733,19.047,[short pause] The Cholas are mentioned in the third-century BCE inscriptions of Emperor Ashoka.
+N04,24.421,39.155,733,1175,24.421,"Later, ancient Sangam literature remembers early Chola rulers, including the famous Karikala, traditionally associated with the construction of the Kallanai, one of India's earliest surviving water-regulation structures, across the Kaveri River."
+N05,39.155,50.274,1175,1508,39.155,"[thoughtful] However, the ancient Cholas and the later Imperial Chola dynasty belonged to different historical periods, and the exact connection between their ruling families remains uncertain."
+N06,50.274,54.675,1508,1640,50.274,"[short pause] Around the ninth century CE, the Cholas rose to power again."
+N07,54.675,60.499,1640,1815,54.675,Vijayalaya captured Thanjavur and established the foundation of the Imperial Chola dynasty.
+N08,60.499,62.994,1815,1890,60.499,His successors expanded their kingdom.
+N09,62.994,71.616,1890,2148,62.994,"Aditya the First defeated the Pallavas, while Parantaka the First conquered Madurai and extended Chola influence across much of Tamil country."
+N10,71.616,79.227,2148,2377,71.616,"But the dynasty suffered a major setback in 949, when the Rashtrakutas defeated the Cholas at the Battle of Takkolam."
+N11,79.227,82.605,2377,2478,79.227,"Their expansion slowed, and their power weakened."
+N12,82.605,88.073,2478,2642,82.605,"[short pause] The turning point came in 985, when Rajaraja the First ascended the throne."
+N13,88.073,93.242,2642,2797,88.073,"Under his leadership, the Cholas became one of the most powerful kingdoms in South Asia."
+N14,93.242,98.448,2797,2953,93.242,His campaigns expanded their territory across southern India and into northern Sri Lanka.
+N15,98.448,106.154,2953,3185,98.448,"He strengthened the administration, reorganised the kingdom's resources and supported temple construction on an extraordinary scale."
+N16,106.154,117.895,3185,3537,106.154,"[thoughtful] His greatest architectural achievement was the Brihadisvara Temple at Thanjavur, an enormous stone temple that demonstrated the wealth, engineering and artistic ambition of the Chola state."
+N17,117.895,121.681,3537,3650,117.895,"[short pause] His son, Rajendra the First, continued this expansion."
+N18,121.681,127.027,3650,3811,121.681,"His armies campaigned across the Indian subcontinent, reaching the Ganges in northern India."
+N19,127.027,132.335,3811,3970,127.027,"To commemorate this achievement, he founded a new capital called Gangaikonda Cholapuram."
+N20,132.335,142.963,3970,4289,132.335,"[excited] Rajendra also launched a remarkable naval expedition across the Bay of Bengal against Srivijaya, a powerful maritime kingdom controlling important trading networks in Southeast Asia."
+N21,142.963,149.829,4289,4495,142.963,These campaigns demonstrated the Cholas' ability to project military power far beyond the Indian mainland.
+N22,149.829,160.151,4495,4805,149.829,"[short pause] At its height, Chola influence extended across much of southern India, Sri Lanka and important maritime connections throughout the Indian Ocean and Southeast Asia."
+N23,160.151,163.581,4805,4907,160.151,[thoughtful] But the Chola Empire was more than a military power.
+N24,163.581,168.77,4907,5063,163.581,"Agriculture depended heavily on irrigation, particularly along the Kaveri River."
+N25,168.77,174.334,5063,5230,168.77,"Temples became important centres of worship, economic activity and landholding."
+N26,174.334,179.379,5230,5381,174.334,"Inscriptions recorded royal grants, taxation and village administration."
+N27,179.379,191.166,5381,5735,179.379,"Merchant guilds connected South Indian ports with distant markets, while Chola bronze sculptures, especially images of Shiva Nataraja, became celebrated masterpieces of Indian art."
+N28,191.166,198.551,5735,5957,192.063,"[sighs] After Rajendra the First, successive rulers struggled to maintain the empire's enormous influence."
+N29,198.551,205.428,5957,6163,198.551,"The Cholas fought repeated wars with the Western Chalukyas, while resistance grew in territories under their control."
+N30,205.428,211.292,6163,6339,205.428,"[short pause] In 1070, Kulottunga the First came to power and restored considerable stability."
+N31,211.292,218.568,6339,6557,211.292,"His reign strengthened administration and trade, but the empire gradually lost some of its earlier territorial control."
+N32,218.568,225.017,6557,6751,218.568,"Sri Lanka became independent from Chola rule, while regional powers increasingly challenged the dynasty."
+N33,225.017,230.869,6751,6926,225.017,"[thoughtful] During the thirteenth century, the Pandyas of southern Tamil Nadu rose to prominence once again."
+N34,230.869,239.32,6926,7180,230.869,"Their military victories, combined with internal struggles and the growing independence of regional chiefs, steadily weakened Chola authority."
+N35,239.32,251.325,7180,7540,239.32,"[short pause] Around 1279, the last Imperial Chola ruler, Rajendra the Third, disappeared from the historical record, marking the end of the dynasty as an independent imperial power."
+N36,251.325,264.003,7540,7920,252.174,"[sighs] The Chola Empire had fallen, but its legacy endured through magnificent temples, intricate bronze sculptures, inscriptions, irrigation systems and maritime connections."
+N37,264.003,268.930612244898,7920,8068,264.003,Its history remains one of the most remarkable chapters in the history of southern India.

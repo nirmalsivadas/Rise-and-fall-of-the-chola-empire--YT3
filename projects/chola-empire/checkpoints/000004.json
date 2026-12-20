@@ -1,0 +1,445 @@
+{
+  "version": 1,
+  "id": "pc8311e9f531944d0be3e568ff8ea1062",
+  "revision": 4,
+  "history": [
+    {
+      "time": "2026-12-18T19:20:39.700504+00:00",
+      "event": "created"
+    },
+    {
+      "time": "2026-12-18T19:20:40.342825+00:00",
+      "event": "import narration"
+    },
+    {
+      "time": "2026-12-18T19:23:28.979288+00:00",
+      "event": "edit"
+    },
+    {
+      "time": "2026-12-18T19:26:29.880549+00:00",
+      "event": "edit"
+    }
+  ],
+  "topic": "The Chola Empire — From Early Kings to Its Fall",
+  "audience": "General YouTube viewers interested in South Asian history",
+  "platform": "YouTube",
+  "style": "Magadha and Indus Valley hand-painted historical illustration and illustrated atlas",
+  "profile": {
+    "width": 1920,
+    "height": 1080,
+    "aspect": "16:9",
+    "fps": 30,
+    "renderer": "ffmpeg",
+    "crf": 18
+  },
+  "privateTest": false,
+  "sources": {
+    "K": {
+      "title": "Noboru Karashima, ed. A Concise History of South India. Oxford University Press, 2014",
+      "url": "https://archive.kaanu.org/files/South%20India%20concise%20history%202014%20Karashima.pdf"
+    },
+    "E": {
+      "title": "Epigraphia Indica XXXII, Erragudi Edicts of Asoka. Archaeological Survey of India, vol. for 1957–58",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Epigraphia_Indica_Vol_32.pdf#page=42"
+    },
+    "I": {
+      "title": "International Commission on Irrigation and Drainage. Grand Anicut Canal (Kallanai), undated",
+      "url": "https://icid-ciid.org/award/his_details/152"
+    },
+    "U": {
+      "title": "UNESCO World Heritage Centre. Great Living Chola Temples, list 250, live record",
+      "url": "https://whc.unesco.org/en/list/250"
+    },
+    "A": {
+      "title": "Archaeological Survey of India. Great Living Chola Temples, undated",
+      "url": "https://asi.nic.in/pages/WorldHeritageCholaTemples"
+    },
+    "T": {
+      "title": "Tamil Nadu Department of Archaeology. Gangaikondacholapuram, undated",
+      "url": "https://www.tnarch.gov.in/gangaikondacholapuram"
+    },
+    "B": {
+      "title": "Hermann Kulke. The Naval Expeditions of the Cholas in the Context of Asian History. Nagapattinam to Suvarnadwipa, ISEAS, 2009, pp. 1–19",
+      "url": "https://www.cambridge.org/core/books/abs/nagapattinam-to-suvarnadwipa/naval-expeditions-of-the-cholas-in-the-context-of-asian-history/0D28FFD296A5575E375ACB928E294977"
+    },
+    "M": {
+      "title": "Metropolitan Museum of Art. Shiva as Lord of Dance (Nataraja), collection record 39328, undated",
+      "url": "https://www.metmuseum.org/art/collection/search/39328"
+    },
+    "G": {
+      "title": "IGNOU. Unit 15, eGyanKosh record 99942, undated in extract",
+      "url": "https://www.egyankosh.ac.in/bitstream/123456789/99942/1/Unit-15.pdf#page=16"
+    }
+  },
+  "claims": {
+    "C01": {
+      "text": "An early southern name and a later naval power — [thoughtful] # The Chola Empire — From Early Kings to Its Fall [short pause] More than two thousand years ago, in southern India, a dynasty emerged whose name would become associated with powerful kings, magnificent temples and one of the greatest maritime powers in Indian history: the Cholas. [short pause] The Cholas are mentioned in the third-century BCE inscriptions of Emperor Ashoka.",
+      "checked": true,
+      "uncertainty": "Qualified · Ashoka’s third-century BCE edict lists the Chodas among neighbours in a discussion of medical provision. It places the name in a southern political setting. It supplies neither a founding date nor a list of rulers. The later fleets belong to a different period. Treat greatness as an editorial judgment and omit rankings.",
+      "citations": [
+        {
+          "source": "E",
+          "locator": "Rock Edict II p.11"
+        },
+        {
+          "source": "K",
+          "locator": "124–126"
+        },
+        {
+          "source": "B",
+          "locator": "opening"
+        }
+      ]
+    },
+    "C02": {
+      "text": "Sangam memory — Later, ancient Sangam literature remembers early Chola rulers, including the famous Karikala, traditionally associated with the construction of the Kallanai, one of India's earliest surviving water-regulation structures, across the Kaveri River.",
+      "checked": true,
+      "uncertainty": "Qualified · Poetic traditions preserve the name Karikal and memories of warfare at Venni. Poems of praise and much later narrative traditions answer different questions. Leave his reign undated and his appearance unspecified. A named ruler in poetry cannot establish a continuous royal pedigree.",
+      "citations": [
+        {
+          "source": "K",
+          "locator": "52 and 124"
+        }
+      ]
+    },
+    "C03": {
+      "text": "Karikala and the Kaveri — Later, ancient Sangam literature remembers early Chola rulers, including the famous Karikala, traditionally associated with the construction of the Kallanai, one of India's earliest surviving water-regulation structures, across the Kaveri River.",
+      "checked": true,
+      "uncertainty": "Qualified · The irrigation heritage account associates Karikala with Kallanai, a long-lived diversion work across the Kaveri. The historical synthesis questions whether bank raising became conflated with building the stone weir. Repairs changed the crest. Preserve “traditionally associated” and avoid a construction date, an oldest-in-India badge or a reconstruction based on today’s gates.",
+      "citations": [
+        {
+          "source": "I",
+          "locator": "history and 1804 repairs"
+        },
+        {
+          "source": "K",
+          "locator": "52"
+        }
+      ]
+    },
+    "C04": {
+      "text": "The gap in the record — [thoughtful] However, the ancient Cholas and the later Imperial Chola dynasty belonged to different historical periods, and the exact connection between their ruling families remains uncertain.",
+      "checked": true,
+      "uncertainty": "Supported · Later rulers claimed ancestry among earlier Cholas. A shared name and region support a historical association, while the intervening succession remains obscure. Leave a visible chronological gap. Sparse evidence cannot establish extinction or an uninterrupted ruling house.",
+      "citations": [
+        {
+          "source": "K",
+          "locator": "124 and 52"
+        }
+      ]
+    },
+    "C05": {
+      "text": "Thanjavur in the ninth century — [short pause] Around the ninth century CE, the Cholas rose to power again. Vijayalaya captured Thanjavur and established the foundation of the Imperial Chola dynasty.",
+      "checked": true,
+      "uncertainty": "Supported · Vijayalaya gained Thanjavur from the Muttaraiyas amid struggles involving Pallavas and Pandyas. Earlier dependence on the Pallavas is plausible. The acquisition provided a delta base. Keep the date broad and exclude the much later monumental temple.",
+      "citations": [
+        {
+          "source": "K",
+          "locator": "124"
+        }
+      ]
+    },
+    "C06": {
+      "text": "Two directions of expansion — His successors expanded their kingdom. Aditya the First defeated the Pallavas, while Parantaka the First conquered Madurai and extended Chola influence across much of Tamil country.",
+      "checked": true,
+      "uncertainty": "Supported · Aditya defeated Aparajita and extended power into the Pallava north. Parantaka’s Madurai title points south to the Pandya centre. Separate the reigns. A victory at a capital is insufficient to fix the duration of control in the surrounding countryside.",
+      "citations": [
+        {
+          "source": "K",
+          "locator": "124–125"
+        }
+      ]
+    },
+    "C07": {
+      "text": "Takkolam in 949 — But the dynasty suffered a major setback in 949, when the Rashtrakutas defeated the Cholas at the Battle of Takkolam. Their expansion slowed, and their power weakened.",
+      "checked": true,
+      "uncertainty": "Supported · The Rashtrakuta victory late in Parantaka’s reign cost the Cholas northern territory. The subsequent recovery took time, helped by shifts in Deccan power after 973. Leave the battlefield formation and precise occupation line unspecified.",
+      "citations": [
+        {
+          "source": "K",
+          "locator": "125"
+        }
+      ]
+    },
+    "C08": {
+      "text": "Rajaraja from 985 — [short pause] The turning point came in 985, when Rajaraja the First ascended the throne. Under his leadership, the Cholas became one of the most powerful kingdoms in South Asia. His campaigns expanded their territory across southern India and into northern Sri Lanka.",
+      "checked": true,
+      "uncertainty": "Qualified · Campaigns against southern rivals and occupation of Anuradhapura gave the court a foothold in northern Sri Lanka. Use 985 for accession. K ends the reign in 1014 while A gives 1012. Avoid an end-date caption and any suggestion of complete island rule. Regional prominence is easier to document than a South Asian ranking.",
+      "citations": [
+        {
+          "source": "K",
+          "locator": "125–126"
+        },
+        {
+          "source": "A",
+          "locator": "Thanjavur"
+        }
+      ]
+    },
+    "C09": {
+      "text": "Governing land and revenue — He strengthened the administration, reorganised the kingdom's resources and supported temple construction on an extraordinary scale.",
+      "checked": true,
+      "uncertainty": "Supported · Officials, revenue divisions and records of dues show how the court organised resources. The valanadu grouped smaller areas. Local institutions still mediated collection. Fiscal vocabulary includes exemptions and overlapping terms, so it cannot yield a uniform tax rate.",
+      "citations": [
+        {
+          "source": "K",
+          "locator": "131–133"
+        }
+      ]
+    },
+    "C10": {
+      "text": "Thanjavur’s Brihadisvara — He strengthened the administration, reorganised the kingdom's resources and supported temple construction on an extraordinary scale. [thoughtful] His greatest architectural achievement was the Brihadisvara Temple at Thanjavur, an enormous stone temple that demonstrated the wealth, engineering and artistic ambition of the Chola state.",
+      "checked": true,
+      "uncertainty": "Qualified · The sanctuary and high tiered vimana express the scale of royal patronage. The consecration falls around 1009–10. The temple remains a place of worship. Separate the original sanctuary from later additions and avoid undocumented lifting devices or workforce figures. “Greatest” expresses the narrator’s assessment.",
+      "citations": [
+        {
+          "source": "A",
+          "locator": "Thanjavur"
+        },
+        {
+          "source": "U",
+          "locator": "description"
+        }
+      ]
+    },
+    "C11": {
+      "text": "Rajendra and the Ganges — [short pause] His son, Rajendra the First, continued this expansion. His armies campaigned across the Indian subcontinent, reaching the Ganges in northern India.",
+      "checked": true,
+      "uncertainty": "Supported · Rajaraja’s son continued the southern campaigns and sent an expeditionary force north through the eastern regions to the Ganges. The evidence concerns the army. Leave the king’s personal itinerary open and distinguish a distant campaign from regular revenue collection.",
+      "citations": [
+        {
+          "source": "K",
+          "locator": "125–126"
+        }
+      ]
+    },
+    "C12": {
+      "text": "A commemorative capital — To commemorate this achievement, he founded a new capital called Gangaikonda Cholapuram.",
+      "checked": true,
+      "uncertainty": "Supported · The Ganges victory title informed the new capital’s name. Excavators identified burnt-brick palace remains at Maligaimedu. Distinguish these foundations from the surviving stone temple. They give no secure basis for a complete palace elevation.",
+      "citations": [
+        {
+          "source": "K",
+          "locator": "126"
+        },
+        {
+          "source": "T",
+          "locator": "Maligaimedu"
+        },
+        {
+          "source": "U",
+          "locator": "description"
+        }
+      ]
+    },
+    "C13": {
+      "text": "The 1025 expedition — [excited] Rajendra also launched a remarkable naval expedition across the Bay of Bengal against Srivijaya, a powerful maritime kingdom controlling important trading networks in Southeast Asia. These campaigns demonstrated the Cholas' ability to project military power far beyond the Indian mainland.",
+      "checked": true,
+      "uncertainty": "Qualified · An inscription praises Rajendra’s fleet and the capture of a ruler associated with Kadaram. The targets belonged to a maritime world linking the Malay Peninsula and Sumatra. Trade rivalry is one explanation alongside royal prestige. Avoid claims of a permanent overseas province, exclusive control of the straits or a known sailing track.",
+      "citations": [
+        {
+          "source": "B",
+          "locator": "opening"
+        },
+        {
+          "source": "K",
+          "locator": "126 and 133"
+        }
+      ]
+    },
+    "C14": {
+      "text": "Different kinds of reach — [short pause] At its height, Chola influence extended across much of southern India, Sri Lanka and important maritime connections throughout the Indian Ocean and Southeast Asia. [thoughtful] But the Chola Empire was more than a military power.",
+      "checked": true,
+      "uncertainty": "Qualified · The Tamil core, occupied centres in Sri Lanka and overseas merchant communities represent different relationships. The 1088 Barus record postdates Rajendra’s expedition by decades. It cannot establish his jurisdiction there. Avoid combining several reigns into a single maximum frontier.",
+      "citations": [
+        {
+          "source": "K",
+          "locator": "125–127 and 141"
+        },
+        {
+          "source": "G",
+          "locator": "Barus"
+        }
+      ]
+    },
+    "C15": {
+      "text": "Water and cultivation — Agriculture depended heavily on irrigation, particularly along the Kaveri River.",
+      "checked": true,
+      "uncertainty": "Supported · River irrigation supported intensive delta cultivation. Tank irrigation mattered in other districts. Maintenance of channels and tanks shaped agricultural opportunities. Keep the distinction between a diversion weir and a storage reservoir and avoid projecting one system across the peninsula.",
+      "citations": [
+        {
+          "source": "K",
+          "locator": "132–133"
+        },
+        {
+          "source": "I",
+          "locator": "repairs"
+        }
+      ]
+    },
+    "C16": {
+      "text": "Temples and local institutions — Temples became important centres of worship, economic activity and landholding. Inscriptions recorded royal grants, taxation and village administration.",
+      "checked": true,
+      "uncertainty": "Supported · Gifts and purchases made temples substantial landholders. Worship depended on resources tied to fields and income. Grants specify dues or exemptions. Assemblies of landholders in ordinary villages differed from those of Brahman settlements. A record of a corporate decision gives limited evidence about excluded households.",
+      "citations": [
+        {
+          "source": "K",
+          "locator": "131 and 135 and 137"
+        },
+        {
+          "source": "U",
+          "locator": "description"
+        }
+      ]
+    },
+    "C17": {
+      "text": "Merchant associations — Merchant guilds connected South Indian ports with distant markets, while Chola bronze sculptures, especially images of Shiva Nataraja, became celebrated masterpieces of Indian art.",
+      "checked": true,
+      "uncertainty": "Supported · The Five Hundred and other associations appear at ports and abroad. The Tamil record at Barus in northwest Sumatra illustrates overseas organisation. Commercial presence leaves open who transported each cargo and who ruled the destination.",
+      "citations": [
+        {
+          "source": "K",
+          "locator": "139–142"
+        },
+        {
+          "source": "G",
+          "locator": "Visakhapatnam and Barus"
+        }
+      ]
+    },
+    "C18": {
+      "text": "Shiva in motion — Merchant guilds connected South Indian ports with distant markets, while Chola bronze sculptures, especially images of Shiva Nataraja, became celebrated masterpieces of Indian art.",
+      "checked": true,
+      "uncertainty": "Supported · The Met dates this Tamil bronze to the late eleventh century. A ring of fire surrounds the dancer. The drum and flame carry distinct meanings within the image. Earlier forms existed. Use this example within its date range and avoid assigning it to a named patron.",
+      "citations": [
+        {
+          "source": "M",
+          "locator": "catalogue 39328"
+        }
+      ]
+    },
+    "C19": {
+      "text": "Contested succession and Vengi — [sighs] After Rajendra the First, successive rulers struggled to maintain the empire's enormous influence. The Cholas fought repeated wars with the Western Chalukyas, while resistance grew in territories under their control.",
+      "checked": true,
+      "uncertainty": "Qualified · War with the Western Chalukyas intensified over Vengi. Rajendra’s successors retained considerable capacity, including Virarajendra’s intervention at Kadaram. Resistance and dynastic competition varied over time. Avoid a continuous downward trajectory from Rajendra’s death.",
+      "citations": [
+        {
+          "source": "K",
+          "locator": "126–127"
+        }
+      ]
+    },
+    "C20": {
+      "text": "Kulottunga’s settlement in 1070 — [short pause] In 1070, Kulottunga the First came to power and restored considerable stability. His reign strengthened administration and trade, but the empire gradually lost some of its earlier territorial control.",
+      "checked": true,
+      "uncertainty": "Qualified · A prince of the Eastern Chalukya line in Vengi took the Chola throne. His administrative consolidation and merchant activity at ports support the narrative of stability. A direct increase in trade caused by his policies remains difficult to measure. Distinguish his ancestry from the western rivals.",
+      "citations": [
+        {
+          "source": "K",
+          "locator": "127 and 133"
+        },
+        {
+          "source": "G",
+          "locator": "Visakhapatnam"
+        }
+      ]
+    },
+    "C21": {
+      "text": "Vijayabahu and Sri Lanka — Sri Lanka became independent from Chola rule, while regional powers increasingly challenged the dynasty.",
+      "checked": true,
+      "uncertainty": "Supported · From Rohana, Vijayabahu recovered Polonnaruwa and Anuradhapura around the start of Kulottunga’s reign. This reversed an occupation that had varied by region. Place the reversal close to 1070 even though the recording mentions it later. Maritime exchange continued.",
+      "citations": [
+        {
+          "source": "K",
+          "locator": "127"
+        }
+      ]
+    },
+    "C22": {
+      "text": "Pandya resurgence — [thoughtful] During the thirteenth century, the Pandyas of southern Tamil Nadu rose to prominence once again. Their military victories, combined with internal struggles and the growing independence of regional chiefs, steadily weakened Chola authority.",
+      "checked": true,
+      "uncertainty": "Supported · Earlier Chola intervention in Pandya succession gave way to Pandya advances into the Kaveri region. Kadava and Sambuvaraya challenges exposed local fractures. A Kadava chief captured Rajaraja III and Hoysala assistance helped restore him. Multiple powers shaped the outcome.",
+      "citations": [
+        {
+          "source": "K",
+          "locator": "127 and 172"
+        }
+      ]
+    },
+    "C23": {
+      "text": "Rajendra III around 1279 — [short pause] Around 1279, the last Imperial Chola ruler, Rajendra the Third, disappeared from the historical record, marking the end of the dynasty as an independent imperial power.",
+      "checked": true,
+      "uncertainty": "Qualified · The synthesis places the end of Chola dynastic rule around 1279. The museum’s period range is compatible but cannot date the last inscription. Read the disappearance as the conventional end of independent power. Do not infer a death, a final battle or the disappearance of every later claimant. Verify a dated inscription before quoting a last document.",
+      "citations": [
+        {
+          "source": "K",
+          "locator": "172"
+        },
+        {
+          "source": "M",
+          "locator": "period label"
+        }
+      ]
+    },
+    "C24": {
+      "text": "What survived — [sighs] The Chola Empire had fallen, but its legacy endured through magnificent temples, intricate bronze sculptures, inscriptions, irrigation systems and maritime connections. Its history remains one of the most remarkable chapters in the history of southern India.",
+      "checked": true,
+      "uncertainty": "Qualified · Living temples, bronzes, inscriptions and modified irrigation works preserve different kinds of evidence. Overseas inscriptions also preserve traces of merchant connections. The closing evaluation is editorial. Survival of material remains does not establish uninterrupted political or commercial institutions.",
+      "citations": [
+        {
+          "source": "U",
+          "locator": "description"
+        },
+        {
+          "source": "M",
+          "locator": "catalogue 39328"
+        },
+        {
+          "source": "I",
+          "locator": "repairs"
+        },
+        {
+          "source": "K",
+          "locator": "131 and 141"
+        }
+      ]
+    }
+  },
+  "shots": {},
+  "order": [],
+  "editorial": {
+    "hook": "",
+    "structure": "",
+    "script": "[thoughtful] # The Chola Empire — From Early Kings to Its Fall [short pause] More than two thousand years ago, in southern India, a dynasty emerged whose name would become associated with powerful kings, magnificent temples and one of the greatest maritime powers in Indian history: the Cholas. [short pause] The Cholas are mentioned in the third-century BCE inscriptions of Emperor Ashoka. Later, ancient Sangam literature remembers early Chola rulers, including the famous Karikala, traditionally associated with the construction of the Kallanai, one of India's earliest surviving water-regulation structures, across the Kaveri River. [thoughtful] However, the ancient Cholas and the later Imperial Chola dynasty belonged to different historical periods, and the exact connection between their ruling families remains uncertain. [short pause] Around the ninth century CE, the Cholas rose to power again. Vijayalaya captured Thanjavur and established the foundation of the Imperial Chola dynasty. His successors expanded their kingdom. Aditya the First defeated the Pallavas, while Parantaka the First conquered Madurai and extended Chola influence across much of Tamil country. But the dynasty suffered a major setback in 949, when the Rashtrakutas defeated the Cholas at the Battle of Takkolam. Their expansion slowed, and their power weakened. [short pause] The turning point came in 985, when Rajaraja the First ascended the throne. Under his leadership, the Cholas became one of the most powerful kingdoms in South Asia. His campaigns expanded their territory across southern India and into northern Sri Lanka. He strengthened the administration, reorganised the kingdom's resources and supported temple construction on an extraordinary scale. [thoughtful] His greatest architectural achievement was the Brihadisvara Temple at Thanjavur, an enormous stone temple that demonstrated the wealth, engineering and artistic ambition of the Chola state. [short pause] His son, Rajendra the First, continued this expansion. His armies campaigned across the Indian subcontinent, reaching the Ganges in northern India. To commemorate this achievement, he founded a new capital called Gangaikonda Cholapuram. [excited] Rajendra also launched a remarkable naval expedition across the Bay of Bengal against Srivijaya, a powerful maritime kingdom controlling important trading networks in Southeast Asia. These campaigns demonstrated the Cholas' ability to project military power far beyond the Indian mainland. [short pause] At its height, Chola influence extended across much of southern India, Sri Lanka and important maritime connections throughout the Indian Ocean and Southeast Asia. [thoughtful] But the Chola Empire was more than a military power. Agriculture depended heavily on irrigation, particularly along the Kaveri River. Temples became important centres of worship, economic activity and landholding. Inscriptions recorded royal grants, taxation and village administration. Merchant guilds connected South Indian ports with distant markets, while Chola bronze sculptures, especially images of Shiva Nataraja, became celebrated masterpieces of Indian art. [sighs] After Rajendra the First, successive rulers struggled to maintain the empire's enormous influence. The Cholas fought repeated wars with the Western Chalukyas, while resistance grew in territories under their control. [short pause] In 1070, Kulottunga the First came to power and restored considerable stability. His reign strengthened administration and trade, but the empire gradually lost some of its earlier territorial control. Sri Lanka became independent from Chola rule, while regional powers increasingly challenged the dynasty. [thoughtful] During the thirteenth century, the Pandyas of southern Tamil Nadu rose to prominence once again. Their military victories, combined with internal struggles and the growing independence of regional chiefs, steadily weakened Chola authority. [short pause] Around 1279, the last Imperial Chola ruler, Rajendra the Third, disappeared from the historical record, marking the end of the dynasty as an independent imperial power. [sighs] The Chola Empire had fallen, but its legacy endured through magnificent temples, intricate bronze sculptures, inscriptions, irrigation systems and maritime connections. Its history remains one of the most remarkable chapters in the history of southern India.",
+    "narration": "The Chola Empire — From Early Kings to Its Fall More than two thousand years ago, in southern India, a dynasty emerged whose name would become associated with powerful kings, magnificent temples and one of the greatest maritime powers in Indian history: the Cholas. The Cholas are mentioned in the third-century BCE inscriptions of Emperor Ashoka. Later, ancient Sangam literature remembers early Chola rulers, including the famous Karikala, traditionally associated with the construction of the Kallanai, one of India's earliest surviving water-regulation structures, across the Kaveri River. However, the ancient Cholas and the later Imperial Chola dynasty belonged to different historical periods, and the exact connection between their ruling families remains uncertain. Around the ninth century CE, the Cholas rose to power again. Vijayalaya captured Thanjavur and established the foundation of the Imperial Chola dynasty. His successors expanded their kingdom. Aditya the First defeated the Pallavas, while Parantaka the First conquered Madurai and extended Chola influence across much of Tamil country. But the dynasty suffered a major setback in 949, when the Rashtrakutas defeated the Cholas at the Battle of Takkolam. Their expansion slowed, and their power weakened. The turning point came in 985, when Rajaraja the First ascended the throne. Under his leadership, the Cholas became one of the most powerful kingdoms in South Asia. His campaigns expanded their territory across southern India and into northern Sri Lanka. He strengthened the administration, reorganised the kingdom's resources and supported temple construction on an extraordinary scale. His greatest architectural achievement was the Brihadisvara Temple at Thanjavur, an enormous stone temple that demonstrated the wealth, engineering and artistic ambition of the Chola state. His son, Rajendra the First, continued this expansion. His armies campaigned across the Indian subcontinent, reaching the Ganges in northern India. To commemorate this achievement, he founded a new capital called Gangaikonda Cholapuram. Rajendra also launched a remarkable naval expedition across the Bay of Bengal against Srivijaya, a powerful maritime kingdom controlling important trading networks in Southeast Asia. These campaigns demonstrated the Cholas' ability to project military power far beyond the Indian mainland. At its height, Chola influence extended across much of southern India, Sri Lanka and important maritime connections throughout the Indian Ocean and Southeast Asia. But the Chola Empire was more than a military power. Agriculture depended heavily on irrigation, particularly along the Kaveri River. Temples became important centres of worship, economic activity and landholding. Inscriptions recorded royal grants, taxation and village administration. Merchant guilds connected South Indian ports with distant markets, while Chola bronze sculptures, especially images of Shiva Nataraja, became celebrated masterpieces of Indian art. After Rajendra the First, successive rulers struggled to maintain the empire's enormous influence. The Cholas fought repeated wars with the Western Chalukyas, while resistance grew in territories under their control. In 1070, Kulottunga the First came to power and restored considerable stability. His reign strengthened administration and trade, but the empire gradually lost some of its earlier territorial control. Sri Lanka became independent from Chola rule, while regional powers increasingly challenged the dynasty. During the thirteenth century, the Pandyas of southern Tamil Nadu rose to prominence once again. Their military victories, combined with internal struggles and the growing independence of regional chiefs, steadily weakened Chola authority. Around 1279, the last Imperial Chola ruler, Rajendra the Third, disappeared from the historical record, marking the end of the dynasty as an independent imperial power. The Chola Empire had fallen, but its legacy endured through magnificent temples, intricate bronze sculptures, inscriptions, irrigation systems and maritime connections. Its history remains one of the most remarkable chapters in the history of southern India."
+  },
+  "assets": {
+    "narration": {
+      "file": "assets/60eec48d2fe370f6c80b8b4eb1b2d74c9cb9014b756effe1cb5c9801d93c79a5.mp3",
+      "sha256": "60eec48d2fe370f6c80b8b4eb1b2d74c9cb9014b756effe1cb5c9801d93c79a5",
+      "source": "User supplied ElevenLabs Bunty MP3",
+      "provider": "local",
+      "rights": "Pending owner verification",
+      "scope": "unknown",
+      "state": "draft"
+    }
+  },
+  "audio": {},
+  "decisions": {},
+  "qa": {},
+  "analytics": {
+    "metrics": {},
+    "lessons": ""
+  },
+  "publishing": {
+    "title": "",
+    "description": "",
+    "tags": [],
+    "thumbnail": "",
+    "disclosure": "pending",
+    "audience": "",
+    "visibility": "private",
+    "review": ""
+  },
+  "durationFrames": 0
+}

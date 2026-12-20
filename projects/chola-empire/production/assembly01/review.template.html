@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Chola Empire · Assembly 01</title>
+<style>
+*{box-sizing:border-box}html{color-scheme:dark;--br:#35454d;--gold:#e2bf87;--muted:#a8babc;background:#0b171d;color:#faf2de;font:15px/1.5 'Segoe UI',sans-serif}body{margin:0}header,main{max-width:1790px;margin:auto;padding:24px 3.2vw}header{display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:1px solid var(--br)}small,label,.caps{font-size:12px;color:var(--gold);letter-spacing:1.8px;text-transform:uppercase;font-weight:600}h1,h2{font:normal 34px Georgia,serif;margin:4px 0}h2{font-size:26px}nav{display:flex;gap:20px;flex-wrap:wrap}a{color:var(--gold);text-underline-offset:4px}main{display:grid;grid-template-columns:minmax(0,1.96fr) minmax(350px,1fr);gap:32px}video{width:100%;aspect-ratio:16/9;background:#11232e;display:block}section,aside{min-width:0}aside{position:sticky;top:12px;max-height:calc(100vh - 32px);display:flex;flex-direction:column;align-self:start}#summary{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:18px 0 10px}p{margin:6px 0;color:#c5d0d0}blockquote{font:italic 20px/1.4 Georgia;border-left:2px solid var(--gold);padding-left:18px;margin:17px 0;color:#f5ebd7}button,input,select{font:inherit;color:inherit;border:1px solid var(--br);border-radius:5px;padding:9px 12px;background:#142830}input,select{min-width:0;width:100%}button,summary{cursor:pointer}button:hover{background:#263f48}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--gold)}#filters{display:flex;gap:6px;margin:10px 0}#filters button{flex:auto;font-size:14px}button.active{background:var(--gold);border-color:var(--gold);color:#101f26}#list{overflow:auto;scrollbar-color:#597179 transparent;min-height:150px;margin-top:12px}#list button{display:grid;grid-template-columns:62px 1fr 54px;width:100%;border-radius:0;border:none;border-top:1px solid var(--br);background:transparent;align-items:center;text-align:left;gap:8px;padding:13px 10px}#list button:hover,#list .selected{background:#1c343f}#list .selected{box-shadow:inset 3px 0 var(--gold)}.shot{font-size:13px;font-weight:bold;color:var(--gold)}.time{font-variant-numeric:tabular-nums;font-size:14px;text-align:right;color:var(--muted)}.sub{display:block;font-size:12px;color:var(--muted)}.tip{color:var(--gold)}.tools{display:grid;grid-template-columns:1fr 1fr;gap:8px}#details{border-top:1px solid var(--br);margin:20px 0;padding-top:14px;overflow-wrap:anywhere}details{margin-top:12px}summary{color:var(--gold)}pre{white-space:pre-wrap;font:15px/1.55 'Segoe UI';padding:15px;background:#12262f}#path{font:14px/1.5 Consolas;color:#d8e4e5}#controls{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center}
+@media(max-width:970px){header{align-items:start;flex-direction:column;gap:12px}main{grid-template-columns:1fr}aside{position:static;max-height:68vh}h1{font-size:28px}.tools{grid-template-columns:1fr}#summary{flex-wrap:wrap}}
+</style></head>
+<body><header><div><small>Preliminary assembly 01 &nbsp; / &nbsp; 04:28.93</small><h1>The Chola Empire</h1></div><nav><a href="MOVIE_FILE">Open MP4</a><a href="Overview.jpg">Overview</a><a href="../../reports/assembly01/Missing_illustrations.csv">Missing list</a><a href="../../reports/assembly01/Technical_QA.md">QA</a></nav></header>
+<main><section>
+<video id="film" controls preload="metadata" poster="Title.jpg" playsinline src="MOVIE_FILE"></video>
+<div id="summary"><small id="tag"></small><span id="state"></span></div>
+<h2 id="title"></h2><blockquote id="quote"></blockquote>
+<p id="desc"></p><div id="details"><p class="tip" id="rev"></p><p id="path"></p>
+<details id="brief"><summary>Read existing prompt</summary><pre id="prompt"></pre><div id="controls"><button id="copy">Copy prompt</button><a id="open" target="_blank">Original text file</a></div></details>
+<p id="limit"></p></div></section>
+<aside><label for="search">Shot index &nbsp; / &nbsp; <span id="count"></span></label>
+<div id="filters"><button class="active" data-mode="All">All 63</button><button data-mode="Placeholder">Pending PENDING_COUNT</button><button data-mode="Map">Maps 15</button><button data-mode="B01">B01</button></div>
+<div class="tools"><input id="search" type="search" placeholder="Shot, name or batch"><select aria-label="Chapter" id="chapter"><option value="">All chapters</option></select></div>
+<div id="list"></div></aside></main>
+<script>
+const data=SHOT_DATA;
+const el=id=>document.getElementById(id),film=el('film'),list=el('list');
+let current,mode='All';
+const states={Placeholder:'Illustration pending',Map:'Map reviewed · approval pending',Illustration:'Illustration approved'};
+const statusOf=r=>r.on_screen==='Map'&&['approved','final'].includes(r.registry_state)?'Map approved':states[r.on_screen];
+const put=(id,t)=>el(id).textContent=t;
+const show=r=>{
+ if(!r||current===r)return;
+ current=r;put('tag',r.shot+'  /  '+r.chapter_name);put('state',statusOf(r));put('title',r.subject);put('desc',r.description);put('quote',r.spoken);put('limit',r.limit);
+ put('rev',r.revision?'Prompt revision · '+r.revision:'');put('path',r.destination);el('brief').hidden=!r.prompt;el('brief').open=false;
+ put('prompt',r.prompt);el('open').href='../../'+r.brief;put('copy','Copy prompt');
+ for(const b of list.children)b.classList.toggle('selected',b.id===r.shot);
+};
+for(const [id,name] of new Map(data.map(r=>[r.chapter,r.chapter_name])))el('chapter').add(new Option(id.slice(1)+' · '+name,id));
+function select(r){
+ film.pause();film.removeAttribute('poster');film.currentTime=(r.first_frame+Math.min(21,Math.floor(r.frames*.45)))/30;show(r);
+}
+function draw(){
+ const q=el('search').value.trim().toLowerCase(),ch=el('chapter').value;
+ list.replaceChildren();
+ for(const r of data){
+  if(mode!=='All'&&mode!==r.on_screen&&!(mode==='B01'&&r.batch.startsWith('B01')))continue;
+  if(ch&&r.chapter!==ch)continue;
+  if(![r.subject,r.description,r.shot,r.spoken,r.batch,r.chapter_name].join(' ').toLowerCase().includes(q))continue;
+  const b=document.createElement('button');b.id=r.shot;b.classList.toggle('selected',r===current);
+  const code=document.createElement('span'),cell=document.createElement('span'),state=document.createElement('span'),tim=document.createElement('span');
+  code.textContent=r.shot;code.className='shot';cell.textContent=r.subject;
+  state.textContent=(r.on_screen==='Placeholder'&&r.batch.startsWith('B01')?'B01 · review needed':statusOf(r));state.className='sub';cell.append(state);
+  tim.textContent=r.start.slice(0,5);tim.className='time';b.append(code,cell,tim);b.onclick=()=>select(r);list.append(b);
+ }
+ put('count',list.childElementCount+' shots');
+}
+for(const b of el('filters').children)b.onclick=()=>{mode=b.dataset.mode;for(const j of el('filters').children)j.classList.toggle('active',j===b);draw()};
+el('search').oninput=draw;el('chapter').onchange=draw;
+film.ontimeupdate=()=>show(data.find(r=>r.first_frame+r.frames>film.currentTime*30));
+el('copy').onclick=async()=>{try{await navigator.clipboard.writeText(current.prompt);put('copy','Copied')}catch(e){let s=getSelection(),r=document.createRange();r.selectNodeContents(el('prompt'));s.removeAllRanges();s.addRange(r);put('copy','Press Ctrl+C')}};
+show(data[0]);draw();
+</script></body></html>

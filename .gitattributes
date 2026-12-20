@@ -1,0 +1,2 @@
+* -text
+projects/chola-empire/outputs/*.mp4 filter=lfs diff=lfs merge=lfs -text

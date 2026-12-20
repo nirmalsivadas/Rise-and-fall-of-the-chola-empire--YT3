@@ -1,0 +1,19 @@
+{
+  "revision": 133,
+  "illustrations": 48,
+  "plates": 15,
+  "locked_clips": 15,
+  "approved_visuals": 63,
+  "awaiting_review": 0,
+  "gate_D_visual": "closed",
+  "workflow": {
+    "A": "pending",
+    "B": "pending",
+    "C": "pending",
+    "D": "pending",
+    "E": "pending"
+  },
+  "CH054": "Artistic depiction of military conflict. The burning fortress and banners are accepted. No specific historical emblem is established. Do not present this architecture as an exact reconstruction without evidence for the intended campaign and location.",
+  "inputs_verified": true,
+  "registry_sha256": "192936f09920a07cf06cbb7032778c4847d6e8d6efd677095e87a419a140c1c7"
+}

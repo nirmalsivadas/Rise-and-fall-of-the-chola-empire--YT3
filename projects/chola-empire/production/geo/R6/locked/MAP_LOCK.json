@@ -1,0 +1,118 @@
+{
+  "version": "R6",
+  "status": "Approved and locked",
+  "scope": "15 animated map clips with captions only",
+  "decision": "The user approved the R6 maps and requested a lock.",
+  "recorded": "2026-12-19T19:10:39.792518+00:00",
+  "fps": 30,
+  "frames": 1995,
+  "reel_sha256": "4fbfdd3fb3cc32d5753506c2726dd9ac5a2189f9dcaa1f36685bd91e3139bc6b",
+  "film_sha256": "99064013cc6e1f1069f23853dcb1a74ca09b0c8d68b7fe34c5f90f12874c9d70",
+  "shots": {
+    "002": {
+      "asset": "MAP002",
+      "file": "production/geo/R6/locked/CH002_R6.mp4",
+      "start": 137,
+      "end": 232,
+      "sha256": "18e271002adcf35c06d9dbaeb37fb61e48b4448a401ffa117f2a33829045d97e"
+    },
+    "012": {
+      "asset": "MAP012",
+      "file": "production/geo/R6/locked/CH012_R6.mp4",
+      "start": 1508,
+      "end": 1640,
+      "sha256": "26b124bdcde2177a9d622252e6f1ec399d0519e59425be134d2a0ef4860761c5"
+    },
+    "015": {
+      "asset": "MAP015",
+      "file": "production/geo/R6/locked/CH015_R6.mp4",
+      "start": 1890,
+      "end": 1967,
+      "sha256": "6735f1ffb78f55e8455b2cd313d8a1d11f8bb9d9f9716ecf6f0f6f17f1d9e6a4"
+    },
+    "016": {
+      "asset": "MAP016",
+      "file": "production/geo/R6/locked/CH016_R6.mp4",
+      "start": 1967,
+      "end": 2148,
+      "sha256": "7dcc7242cc81eabeedd71f5de132c160fdb52007ce15feeaee646cd424fc7cb6"
+    },
+    "018": {
+      "asset": "MAP018",
+      "file": "production/geo/R6/locked/CH018_R6.mp4",
+      "start": 2261,
+      "end": 2377,
+      "sha256": "5f2fb6ba351b7ff9bd3a0d522540d53b5a39a41ad2214e5af18b95fc9908c30c"
+    },
+    "022": {
+      "asset": "MAP022",
+      "file": "production/geo/R6/locked/CH022_R6.mp4",
+      "start": 2797,
+      "end": 2953,
+      "sha256": "dd485f655fbd6ce5b8fac42a0d7c0f31d575ae75a61a2b4a769b7ab30c9db482"
+    },
+    "029": {
+      "asset": "MAP029",
+      "file": "production/geo/R6/locked/CH029_R6.mp4",
+      "start": 3650,
+      "end": 3811,
+      "sha256": "adf6f1e89c3b3f353ea3984822023aea4325813e473f109a8e744feee3d01e34"
+    },
+    "032": {
+      "asset": "MAP032",
+      "file": "production/geo/R6/locked/CH032_R6.mp4",
+      "start": 4147,
+      "end": 4289,
+      "sha256": "d9659cb28a5dd209fc55013c0efbb8ef50926fb57059fc363732a8e1e65021f6"
+    },
+    "035": {
+      "asset": "MAP035",
+      "file": "production/geo/R6/locked/CH035_R6.mp4",
+      "start": 4495,
+      "end": 4661,
+      "sha256": "523691f981d14708021fc43097ddcb044f27c1ecd8e284ecc61d61dc4518b825"
+    },
+    "036": {
+      "asset": "MAP036",
+      "file": "production/geo/R6/locked/CH036_R6.mp4",
+      "start": 4661,
+      "end": 4805,
+      "sha256": "93e6714f2cf137766e967f26d02c015fb95a04ea19b304c53d4c5d86c573d3b8"
+    },
+    "046": {
+      "asset": "MAP046",
+      "file": "production/geo/R6/locked/CH046_R6.mp4",
+      "start": 5957,
+      "end": 6062,
+      "sha256": "eb988678c2c98041513231e431a7fd28684e409e45d0c90ea843ff7985ec386a"
+    },
+    "050": {
+      "asset": "MAP050",
+      "file": "production/geo/R6/locked/CH050_R6.mp4",
+      "start": 6430,
+      "end": 6557,
+      "sha256": "afcc90690e34c9dc08bf235e3047c82463e1277d7e964a3a4c107731b5a06698"
+    },
+    "051": {
+      "asset": "MAP051",
+      "file": "production/geo/R6/locked/CH051_R6.mp4",
+      "start": 6557,
+      "end": 6643,
+      "sha256": "d0bd517b6c472c92762c8d341ad0a6c924273cee528e1914e53467eb4dc12d68"
+    },
+    "053": {
+      "asset": "MAP053",
+      "file": "production/geo/R6/locked/CH053_R6.mp4",
+      "start": 6751,
+      "end": 6926,
+      "sha256": "2797ee6fca10ab611ed2e77fd1558df924f29ff349b6ab5fcb5a280a0d03c372"
+    },
+    "059": {
+      "asset": "MAP059",
+      "file": "production/geo/R6/locked/CH059_R6.mp4",
+      "start": 7408,
+      "end": 7540,
+      "sha256": "c152182b91305a4c3a84dd8f59820ca2a43000c0520f3dd075d4446580d40173"
+    }
+  }
+}

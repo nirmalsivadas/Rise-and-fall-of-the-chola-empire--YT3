@@ -1,0 +1,243 @@
+# New Documentary Project — The Chola Empire
+
+We are starting a new long-form YouTube historical documentary titled:
+
+**The Chola Empire — From Early Kings to Its Fall**
+
+Use the existing Universal Video Production Pipeline. Do not create a separate production system or modify the existing Magadha or Indus Valley projects.
+
+## 1. Create a new project
+
+Create the project at:
+
+`C:\Users\Nirmal\Social Media\Universal Video Production Pipeline\projects\chola-empire`
+
+Use the project slug:
+
+`chola-empire`
+
+Create the complete folder structure required by the existing pipeline, including research, development, assets, production, reviews, exports and documentation folders wherever supported by the established architecture.
+
+Initialize the project using the existing pipeline's long-form YouTube preset.
+
+## 2. Video format
+
+This is a landscape, long-form YouTube documentary, not a Short.
+
+- Platform: YouTube
+- Format: 16:9 landscape
+- Target resolution: 1920 × 1080, unless the established wide preset specifies otherwise.
+- Frame rate: 30 FPS, unless the pipeline requires another standard.
+- Duration: Determine from the actual narration audio.
+- Full documentary, with coherent chapters and scene transitions.
+
+Do not use the vertical Shorts preset.
+
+## 3. Narration and audio — authoritative inputs
+
+The Chola narration script has already been written and the ElevenLabs voiceover has already been generated and downloaded.
+
+Treat the supplied script and audio as the authoritative inputs.
+
+- Preserve every narration sentence exactly.
+- Do not rewrite, shorten, expand or correct the narration.
+- Do not generate another voiceover.
+- Inspect the audio duration, technical properties, pauses and waveform.
+- Align the production timeline to the actual audio.
+- Create a narration timing map and script/audio alignment report.
+- Identify any obvious technical problems without changing the recording.
+
+If the original audio file cannot be located unambiguously, ask me for its exact location. Do not substitute another recording.
+
+## 4. Historical research — Gate A
+
+Before creating the storyboard, prepare a comprehensive historical research dossier covering the entire Chola history.
+
+Cover:
+
+1. Early Cholas mentioned in Ashoka's inscriptions.
+2. Cholas in Sangam literature.
+3. Karikala and the early Chola tradition.
+4. The decline or historical obscurity of the early Cholas.
+5. Vijayalaya and the emergence of the Imperial Cholas.
+6. Aditya I and Parantaka I.
+7. The Battle of Takkolam and the Rashtrakuta setback.
+8. Rajaraja I and the expansion of Chola power.
+9. Brihadisvara Temple and Chola architecture.
+10. Rajendra I, the Ganges campaign and Gangaikonda Cholapuram.
+11. The Srivijaya naval expedition and maritime networks.
+12. Chola administration, irrigation, agriculture, taxation and village institutions.
+13. Temples, bronze sculpture, trade guilds and cultural achievements.
+14. Later Chola rulers, including Kulottunga I.
+15. Relations and conflicts with the Western Chalukyas.
+16. Sri Lanka and the changing extent of Chola control.
+17. The resurgence of the Pandyas.
+18. The weakening and eventual end of Imperial Chola sovereignty under Rajendra III.
+
+Use reliable academic and archaeological sources. Maintain a bibliography and a claim-verification register.
+
+Important historical safeguards:
+- Distinguish the early Cholas from the medieval Imperial Chola dynasty.
+- Do not claim an unproven direct genealogical continuity between the two.
+- Distinguish historical evidence from traditional accounts.
+- Do not exaggerate Chola territorial control or describe every overseas expedition as permanent conquest.
+- Distinguish military campaigns, political influence and maritime trading connections.
+- Represent debated dates and historical interpretations honestly.
+- Avoid invented scenes, events, costumes, architecture or inscriptions.
+
+Prepare Gate A documents and submit them for human approval before proceeding.
+
+## 5. Visual identity — very important
+
+The documentary must share the established visual identity of the Magadha and Indus Valley videos.
+
+Use the same premium, hand-painted, gently cartoonish 2D historical illustration style.
+
+Visual characteristics:
+- Warm golden sunlight.
+- Cooler blue-grey architectural shadows.
+- Rich but restrained historical earth tones.
+- Fine broken umber outlines.
+- Watercolour washes and opaque gouache details.
+- Layered foreground, middle ground and background.
+- Slightly elevated cinematic perspectives.
+- Painterly textures and subtle atmospheric depth.
+- Historically informed architecture, landscapes, people, ships and objects.
+
+Use the existing Magadha and Indus Valley visual style guides and approved illustrations as references.
+
+Do not introduce photorealistic images, unrelated art styles or generic 3D renders.
+
+## 6. Nano Banana — primary illustration tool
+
+Use Google Nano Banana extensively.
+
+I want a high proportion of original illustrations, not repeated use of the same streets, buildings, characters or backgrounds.
+
+Create a detailed shot-by-shot visual plan that identifies original Nano Banana illustrations required for:
+
+- Early Tamil landscapes and settlements.
+- Early Chola rulers and their historical settings.
+- Kaveri river landscapes and irrigation.
+- Vijayalaya's rise and the early Imperial Chola capital.
+- Chola armies, cavalry, elephants and military campaigns.
+- Rajaraja I and the construction of Brihadisvara Temple.
+- Thanjavur and its urban surroundings.
+- Rajendra I and his northern campaign.
+- Gangaikonda Cholapuram.
+- Chola ships, ports, sailors and maritime trade.
+- The Srivijaya expedition.
+- Village assemblies, agriculture and irrigation systems.
+- Temples, bronze casting, sculpture and everyday life.
+- Later Chola rulers and conflicts with regional powers.
+- The resurgence of the Pandyas and the decline of Chola authority.
+
+These are visual subjects to research and plan, not permission to invent historical details.
+
+Prefer original illustrations for distinct historical scenes. Reuse assets only when genuinely appropriate, such as recurring locations or architectural establishing shots.
+
+Do not generate images yet. First prepare the complete asset plan and Nano Banana generation queue.
+
+Codex should generate the copy-ready Nano Banana prompts when the project reaches the asset-production phase. I will manually generate the images in Google Nano Banana and supply the original downloads.
+
+## 7. QGIS — maps and geographical storytelling
+
+Use the already installed and connected QGIS MCP integration.
+
+Create historically accurate maps that explain:
+
+- The early Chola geographical setting.
+- The rise of Vijayalaya's kingdom.
+- Territorial expansion under Rajaraja I.
+- The empire under Rajendra I.
+- The northern campaign towards the Ganges.
+- Sri Lanka and changing Chola control.
+- The Bay of Bengal and maritime networks.
+- The Srivijaya expedition.
+- The later territorial contraction and Pandya resurgence.
+
+Clearly distinguish territorial control, campaign locations, maritime routes and trading connections.
+
+Use historically appropriate approximate boundaries and geographical uncertainty. Do not invent precise borders.
+
+Maps must share the same illustrated historical-atlas aesthetic as the Nano Banana artwork.
+
+Continue independent QGIS work in parallel whenever the research and geographical evidence permit.
+
+## 8. Long-form storyboard and editing plan
+
+After research approval and audio ingestion:
+
+- Build a complete chronological storyboard.
+- Organise the documentary into coherent historical chapters.
+- Match each scene to the actual narration.
+- Include establishing shots, geographical maps, detailed illustrations and explanatory visual sequences.
+- Plan cinematic camera movements, pans, zooms, parallax and transitions using Python and FFmpeg.
+- Avoid excessive repetition of visual compositions.
+- Maintain visual continuity across historical periods.
+- Use chapter transitions to make the long-form documentary easy to follow.
+
+The storyboard must cover the complete narration without gaps or unrelated filler.
+
+## 9. Production tools — keep the established stack
+
+Use only the established production tools:
+
+1. Google Nano Banana — original historical illustrations.
+2. QGIS + MCP — geographical maps and historical atlas sequences.
+3. ElevenLabs — narration already generated; no new recording required.
+4. Python + FFmpeg/FFprobe — compositing, animation, audio synchronization, rendering and technical QA.
+
+Codex coordinates the pipeline. Do not introduce additional production tools or paid services without asking me.
+
+## 10. Approval gates and project management
+
+Follow the existing Universal Video Production Pipeline and its established approval gates.
+
+Work in this order:
+
+- Gate A: Historical research and claim verification.
+- Gate B: Script and narration ingestion/alignment.
+- Gate C: Long-form storyboard and visual development.
+- Gate D: Visual asset production.
+- Gate E: Animation, editing and rendering.
+- Gate F: Final historical, visual and technical QA and export.
+
+Use the existing gate definitions if their names or responsibilities differ.
+
+Do not automatically approve any gate on my behalf.
+
+Maintain:
+- Project manifest.
+- Historical research dossier.
+- Bibliography and claim register.
+- Narration asset report.
+- Audio timing map.
+- Storyboard and shot manifest.
+- Visual style guide.
+- Asset generation queue.
+- Production log.
+- QA reports.
+- Backups and checkpoints.
+
+## 11. First assignment
+
+For now, do not generate images or start final rendering.
+
+First:
+1. Inspect the existing Universal Video Production Pipeline and its documentation.
+2. Create and initialise the new `chola-empire` project.
+3. Set the correct long-form 16:9 YouTube preset.
+4. Locate and ingest the supplied narration script and ElevenLabs audio, asking me for the audio path if necessary.
+5. Begin Gate A historical research.
+6. Prepare the initial project setup report.
+
+Tell me:
+- The exact project folder created.
+- The pipeline configuration and format selected.
+- The narration/audio ingestion status.
+- The research documents created.
+- The historical research approval status.
+- What is needed from me next.
+
+Preserve all existing projects and their assets.

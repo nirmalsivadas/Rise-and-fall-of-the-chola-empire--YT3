@@ -1,0 +1,40 @@
+# Existing start frame supplies cue 1 in each shot. Entries below split a longer cue by onset of a later phrase. / indicates a two-line break.
+003 9.14 whose name
+005 16.43 in Indian history:
+006 21.95 inscriptions
+007 28.61 including
+009 36.08 water-regulation
+010 41.23 and the later
+010 43.66 belonged
+011 47.43 between
+013 56.795 and established
+016 68.30 and extended
+018 77.53 at the Battle
+020 84.83 when Rajaraja
+021 90.02 one of the
+022 95.45 across southern
+023 100.286 reorganised
+025 108.56 was the
+029 124.72 reaching
+030 128.76 he founded
+030 130.5 Gangaikonda
+031 135.57 across the Bay
+032 139.97 controlling
+033 145.55 to project
+035 152.62 across much
+036 157.62 throughout
+038 166.38 particularly
+039 171.38 economic
+040 176.67 taxation
+041 181.82 with distant
+043 187.73 became
+045 196.06 the empire's
+048 208.89 and restored
+050 216.19 some of its
+053 226.79 the Pandyas
+053 229.03 rose to
+057 241.107 the last
+057 243.09 Rajendra
+059 249.15 as an independent
+060 254.42 but its legacy
+063 266.84 in the history

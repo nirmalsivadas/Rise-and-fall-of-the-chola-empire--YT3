@@ -1,0 +1,15 @@
+{
+  "maps": 15,
+  "reel_frames": 1995,
+  "unchanged_non_map_packets": 6073,
+  "matched_chapters": 7,
+  "unchanged_audio": true,
+  "full_movie": {
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "30/1",
+    "nb_frames": "8068"
+  },
+  "r4b_sha256": "c60f29287bde4f1b5d99c3e923fa11195b945d436c376721f80f507cf9875a27",
+  "r5_sha256": "7b80560b6c086cab6ae6a8423816c450a13259203905c9d8848fe32c93e7c459"
+}

@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "file",
+    "sha256",
+    "source",
+    "provider",
+    "rights",
+    "scope",
+    "state"
+  ],
+  "properties": {
+    "file": {
+      "type": "string",
+      "pattern": "^assets/[0-9a-f]{64}\\.[a-z0-9]+$"
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "source": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "provider": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "rights": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "scope": {
+      "enum": [
+        "unknown",
+        "private",
+        "cleared"
+      ]
+    },
+    "state": {
+      "enum": [
+        "draft",
+        "approved",
+        "final"
+      ]
+    }
+  },
+  "additionalProperties": false
+}

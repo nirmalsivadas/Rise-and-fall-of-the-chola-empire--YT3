@@ -1,0 +1,2105 @@
+{
+  "version": 1,
+  "id": "pc8311e9f531944d0be3e568ff8ea1062",
+  "revision": 108,
+  "history": [
+    {
+      "time": "2026-12-18T19:20:39.700504+00:00",
+      "event": "created"
+    },
+    {
+      "time": "2026-12-18T19:20:40.342825+00:00",
+      "event": "import narration"
+    },
+    {
+      "time": "2026-12-18T19:23:28.979288+00:00",
+      "event": "edit"
+    },
+    {
+      "time": "2026-12-18T19:26:29.880549+00:00",
+      "event": "edit"
+    },
+    {
+      "time": "2026-12-18T19:42:39.946700+00:00",
+      "event": "edit"
+    },
+    {
+      "time": "2026-12-18T19:56:30.809217+00:00",
+      "event": "edit"
+    },
+    {
+      "time": "2026-12-18T20:05:29.509635+00:00",
+      "event": "import ART001"
+    },
+    {
+      "time": "2026-12-18T20:05:29.962967+00:00",
+      "event": "review ART001"
+    },
+    {
+      "time": "2026-12-18T20:11:18.030916+00:00",
+      "event": "import MAP002"
+    },
+    {
+      "time": "2026-12-18T20:11:18.148134+00:00",
+      "event": "import MAP012"
+    },
+    {
+      "time": "2026-12-18T20:11:18.280160+00:00",
+      "event": "import MAP015"
+    },
+    {
+      "time": "2026-12-18T20:11:18.403796+00:00",
+      "event": "import MAP016"
+    },
+    {
+      "time": "2026-12-18T20:11:18.556418+00:00",
+      "event": "import MAP018"
+    },
+    {
+      "time": "2026-12-18T20:11:46.893259+00:00",
+      "event": "import MAP022"
+    },
+    {
+      "time": "2026-12-18T20:11:46.997924+00:00",
+      "event": "import MAP029"
+    },
+    {
+      "time": "2026-12-18T20:11:47.114206+00:00",
+      "event": "import MAP032"
+    },
+    {
+      "time": "2026-12-18T20:11:47.231347+00:00",
+      "event": "import MAP035"
+    },
+    {
+      "time": "2026-12-18T20:11:47.359064+00:00",
+      "event": "import MAP036"
+    },
+    {
+      "time": "2026-12-18T20:11:47.951213+00:00",
+      "event": "import MAP046"
+    },
+    {
+      "time": "2026-12-18T20:11:48.067859+00:00",
+      "event": "import MAP050"
+    },
+    {
+      "time": "2026-12-18T20:11:48.180959+00:00",
+      "event": "import MAP051"
+    },
+    {
+      "time": "2026-12-18T20:11:48.299444+00:00",
+      "event": "import MAP053"
+    },
+    {
+      "time": "2026-12-18T20:11:48.426077+00:00",
+      "event": "import MAP059"
+    },
+    {
+      "time": "2026-12-18T20:42:30.414056+00:00",
+      "event": "edit"
+    },
+    {
+      "time": "2026-12-20T05:47:27.833655+00:00",
+      "event": "import ART054"
+    },
+    {
+      "time": "2026-12-20T05:47:27.874488+00:00",
+      "event": "review ART054"
+    },
+    {
+      "time": "2026-12-20T05:47:27.914399+00:00",
+      "event": "review MAP002"
+    },
+    {
+      "time": "2026-12-20T05:47:27.976039+00:00",
+      "event": "import ART003"
+    },
+    {
+      "time": "2026-12-20T05:47:28.017856+00:00",
+      "event": "review ART003"
+    },
+    {
+      "time": "2026-12-20T05:47:28.091891+00:00",
+      "event": "import ART004"
+    },
+    {
+      "time": "2026-12-20T05:47:28.139190+00:00",
+      "event": "review ART004"
+    },
+    {
+      "time": "2026-12-20T05:47:28.198440+00:00",
+      "event": "import ART005"
+    },
+    {
+      "time": "2026-12-20T05:47:28.243737+00:00",
+      "event": "review ART005"
+    },
+    {
+      "time": "2026-12-20T05:47:28.308166+00:00",
+      "event": "import ART006"
+    },
+    {
+      "time": "2026-12-20T05:47:28.347969+00:00",
+      "event": "review ART006"
+    },
+    {
+      "time": "2026-12-20T05:47:28.416315+00:00",
+      "event": "import ART007"
+    },
+    {
+      "time": "2026-12-20T05:47:28.450257+00:00",
+      "event": "review ART007"
+    },
+    {
+      "time": "2026-12-20T05:47:28.504764+00:00",
+      "event": "import ART008"
+    },
+    {
+      "time": "2026-12-20T05:47:28.547914+00:00",
+      "event": "review ART008"
+    },
+    {
+      "time": "2026-12-20T05:47:28.618489+00:00",
+      "event": "import ART009"
+    },
+    {
+      "time": "2026-12-20T05:47:28.658747+00:00",
+      "event": "review ART009"
+    },
+    {
+      "time": "2026-12-20T05:47:28.724150+00:00",
+      "event": "import ART010"
+    },
+    {
+      "time": "2026-12-20T05:47:28.768880+00:00",
+      "event": "review ART010"
+    },
+    {
+      "time": "2026-12-20T05:47:28.836204+00:00",
+      "event": "import ART011"
+    },
+    {
+      "time": "2026-12-20T05:47:28.873962+00:00",
+      "event": "review ART011"
+    },
+    {
+      "time": "2026-12-20T05:47:28.920674+00:00",
+      "event": "review MAP012"
+    },
+    {
+      "time": "2026-12-20T05:47:28.980406+00:00",
+      "event": "import ART013"
+    },
+    {
+      "time": "2026-12-20T05:47:29.025211+00:00",
+      "event": "review ART013"
+    },
+    {
+      "time": "2026-12-20T05:47:29.090794+00:00",
+      "event": "import ART014"
+    },
+    {
+      "time": "2026-12-20T05:47:29.134852+00:00",
+      "event": "review ART014"
+    },
+    {
+      "time": "2026-12-20T05:47:29.178761+00:00",
+      "event": "review MAP015"
+    },
+    {
+      "time": "2026-12-20T05:47:29.228235+00:00",
+      "event": "review MAP016"
+    },
+    {
+      "time": "2026-12-20T05:47:29.291775+00:00",
+      "event": "import ART017"
+    },
+    {
+      "time": "2026-12-20T05:47:29.335041+00:00",
+      "event": "review ART017"
+    },
+    {
+      "time": "2026-12-20T05:47:29.382250+00:00",
+      "event": "review MAP018"
+    },
+    {
+      "time": "2026-12-20T05:47:29.433955+00:00",
+      "event": "import ART019"
+    },
+    {
+      "time": "2026-12-20T05:47:29.477111+00:00",
+      "event": "review ART019"
+    },
+    {
+      "time": "2026-12-20T05:47:29.546110+00:00",
+      "event": "import ART020"
+    },
+    {
+      "time": "2026-12-20T05:47:29.584317+00:00",
+      "event": "review ART020"
+    },
+    {
+      "time": "2026-12-20T05:47:29.651095+00:00",
+      "event": "import ART021"
+    },
+    {
+      "time": "2026-12-20T05:47:29.688211+00:00",
+      "event": "review ART021"
+    },
+    {
+      "time": "2026-12-20T05:47:29.737888+00:00",
+      "event": "review MAP022"
+    },
+    {
+      "time": "2026-12-20T05:47:29.807963+00:00",
+      "event": "import ART023"
+    },
+    {
+      "time": "2026-12-20T05:47:29.854842+00:00",
+      "event": "review ART023"
+    },
+    {
+      "time": "2026-12-20T05:47:29.921496+00:00",
+      "event": "import ART024"
+    },
+    {
+      "time": "2026-12-20T05:47:29.967263+00:00",
+      "event": "review ART024"
+    },
+    {
+      "time": "2026-12-20T05:47:30.044029+00:00",
+      "event": "import ART025"
+    },
+    {
+      "time": "2026-12-20T05:47:30.086154+00:00",
+      "event": "review ART025"
+    },
+    {
+      "time": "2026-12-20T05:47:30.162092+00:00",
+      "event": "import ART026"
+    },
+    {
+      "time": "2026-12-20T05:47:30.211067+00:00",
+      "event": "review ART026"
+    },
+    {
+      "time": "2026-12-20T05:47:30.288056+00:00",
+      "event": "import ART027"
+    },
+    {
+      "time": "2026-12-20T05:47:30.329045+00:00",
+      "event": "review ART027"
+    },
+    {
+      "time": "2026-12-20T05:47:30.404991+00:00",
+      "event": "import ART028"
+    },
+    {
+      "time": "2026-12-20T05:47:30.451633+00:00",
+      "event": "review ART028"
+    },
+    {
+      "time": "2026-12-20T05:47:30.502532+00:00",
+      "event": "review MAP029"
+    },
+    {
+      "time": "2026-12-20T05:47:30.578974+00:00",
+      "event": "import ART030"
+    },
+    {
+      "time": "2026-12-20T05:47:30.627655+00:00",
+      "event": "review ART030"
+    },
+    {
+      "time": "2026-12-20T05:47:30.699930+00:00",
+      "event": "import ART031"
+    },
+    {
+      "time": "2026-12-20T05:47:30.746614+00:00",
+      "event": "review ART031"
+    },
+    {
+      "time": "2026-12-20T05:47:30.802044+00:00",
+      "event": "review MAP032"
+    },
+    {
+      "time": "2026-12-20T05:47:30.870048+00:00",
+      "event": "import ART033"
+    },
+    {
+      "time": "2026-12-20T05:47:30.923344+00:00",
+      "event": "review ART033"
+    },
+    {
+      "time": "2026-12-20T05:47:30.988654+00:00",
+      "event": "import ART034"
+    },
+    {
+      "time": "2026-12-20T05:47:31.038409+00:00",
+      "event": "review ART034"
+    },
+    {
+      "time": "2026-12-20T05:47:31.085870+00:00",
+      "event": "review MAP035"
+    },
+    {
+      "time": "2026-12-20T05:47:31.133554+00:00",
+      "event": "review MAP036"
+    },
+    {
+      "time": "2026-12-20T05:47:31.209297+00:00",
+      "event": "import ART037"
+    },
+    {
+      "time": "2026-12-20T05:47:31.251874+00:00",
+      "event": "review ART037"
+    },
+    {
+      "time": "2026-12-20T05:47:31.316118+00:00",
+      "event": "import ART038"
+    },
+    {
+      "time": "2026-12-20T05:47:31.357425+00:00",
+      "event": "review ART038"
+    },
+    {
+      "time": "2026-12-20T05:47:31.442612+00:00",
+      "event": "import ART039"
+    },
+    {
+      "time": "2026-12-20T05:47:31.486633+00:00",
+      "event": "review ART039"
+    },
+    {
+      "time": "2026-12-20T05:47:31.565267+00:00",
+      "event": "import ART040"
+    },
+    {
+      "time": "2026-12-20T05:47:31.613033+00:00",
+      "event": "review ART040"
+    },
+    {
+      "time": "2026-12-20T05:47:31.686905+00:00",
+      "event": "import ART041"
+    },
+    {
+      "time": "2026-12-20T05:47:31.729015+00:00",
+      "event": "review ART041"
+    },
+    {
+      "time": "2026-12-20T05:47:31.814599+00:00",
+      "event": "import ART042"
+    },
+    {
+      "time": "2026-12-20T05:47:31.868291+00:00",
+      "event": "review ART042"
+    },
+    {
+      "time": "2026-12-20T05:47:31.949601+00:00",
+      "event": "import ART043"
+    },
+    {
+      "time": "2026-12-20T05:47:31.991407+00:00",
+      "event": "review ART043"
+    },
+    {
+      "time": "2026-12-20T05:47:32.062759+00:00",
+      "event": "import ART044"
+    },
+    {
+      "time": "2026-12-20T05:47:32.115321+00:00",
+      "event": "review ART044"
+    },
+    {
+      "time": "2026-12-20T05:47:32.187806+00:00",
+      "event": "import ART045"
+    },
+    {
+      "time": "2026-12-20T05:47:32.236785+00:00",
+      "event": "review ART045"
+    },
+    {
+      "time": "2026-12-20T05:47:32.293462+00:00",
+      "event": "review MAP046"
+    },
+    {
+      "time": "2026-12-20T05:47:32.351765+00:00",
+      "event": "import ART047"
+    },
+    {
+      "time": "2026-12-20T05:47:32.395223+00:00",
+      "event": "review ART047"
+    },
+    {
+      "time": "2026-12-20T05:47:32.472000+00:00",
+      "event": "import ART048"
+    }
+  ],
+  "topic": "The Chola Empire — From Early Kings to Its Fall",
+  "audience": "General YouTube viewers interested in South Asian history",
+  "platform": "YouTube",
+  "style": "Cinematic Painterly 2D Historical Documentary",
+  "profile": {
+    "width": 1920,
+    "height": 1080,
+    "aspect": "16:9",
+    "fps": 30,
+    "renderer": "ffmpeg",
+    "crf": 18
+  },
+  "privateTest": false,
+  "sources": {
+    "K": {
+      "title": "Noboru Karashima, ed. A Concise History of South India. Oxford University Press, 2014",
+      "url": "https://archive.kaanu.org/files/South%20India%20concise%20history%202014%20Karashima.pdf"
+    },
+    "E": {
+      "title": "Epigraphia Indica XXXII, Erragudi Edicts of Asoka. Archaeological Survey of India, vol. for 1957–58",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Epigraphia_Indica_Vol_32.pdf#page=42"
+    },
+    "I": {
+      "title": "International Commission on Irrigation and Drainage. Grand Anicut Canal (Kallanai), undated",
+      "url": "https://icid-ciid.org/award/his_details/152"
+    },
+    "U": {
+      "title": "UNESCO World Heritage Centre. Great Living Chola Temples, list 250, live record",
+      "url": "https://whc.unesco.org/en/list/250"
+    },
+    "A": {
+      "title": "Archaeological Survey of India. Great Living Chola Temples, undated",
+      "url": "https://asi.nic.in/pages/WorldHeritageCholaTemples"
+    },
+    "T": {
+      "title": "Tamil Nadu Department of Archaeology. Gangaikondacholapuram, undated",
+      "url": "https://www.tnarch.gov.in/gangaikondacholapuram"
+    },
+    "B": {
+      "title": "Hermann Kulke. The Naval Expeditions of the Cholas in the Context of Asian History. Nagapattinam to Suvarnadwipa, ISEAS, 2009, pp. 1–19",
+      "url": "https://www.cambridge.org/core/books/abs/nagapattinam-to-suvarnadwipa/naval-expeditions-of-the-cholas-in-the-context-of-asian-history/0D28FFD296A5575E375ACB928E294977"
+    },
+    "M": {
+      "title": "Metropolitan Museum of Art. Shiva as Lord of Dance (Nataraja), collection record 39328, undated",
+      "url": "https://www.metmuseum.org/art/collection/search/39328"
+    },
+    "G": {
+      "title": "IGNOU. Unit 15, eGyanKosh record 99942, undated in extract",
+      "url": "https://www.egyankosh.ac.in/bitstream/123456789/99942/1/Unit-15.pdf#page=16"
+    }
+  },
+  "claims": {
+    "C01": {
+      "text": "An early southern name and a later naval power — [thoughtful] # The Chola Empire — From Early Kings to Its Fall [short pause] More than two thousand years ago, in southern India, a dynasty emerged whose name would become associated with powerful kings, magnificent temples and one of the greatest maritime powers in Indian history: the Cholas. [short pause] The Cholas are mentioned in the third-century BCE inscriptions of Emperor Ashoka.",
+      "checked": true,
+      "uncertainty": "Qualified · Ashoka’s third-century BCE edict lists the Chodas among neighbours in a discussion of medical provision. It places the name in a southern political setting. It supplies neither a founding date nor a list of rulers. The later fleets belong to a different period. Treat greatness as an editorial judgment and omit rankings.",
+      "citations": [
+        {
+          "source": "E",
+          "locator": "Rock Edict II p.11"
+        },
+        {
+          "source": "K",
+          "locator": "124–126"
+        },
+        {
+          "source": "B",
+          "locator": "opening"
+        }
+      ]
+    },
+    "C02": {
+      "text": "Sangam memory — Later, ancient Sangam literature remembers early Chola rulers, including the famous Karikala, traditionally associated with the construction of the Kallanai, one of India's earliest surviving water-regulation structures, across the Kaveri River.",
+      "checked": true,
+      "uncertainty": "Qualified · Poetic traditions preserve the name Karikal and memories of warfare at Venni. Poems of praise and much later narrative traditions answer different questions. Leave his reign undated and his appearance unspecified. A named ruler in poetry cannot establish a continuous royal pedigree.",
+      "citations": [
+        {
+          "source": "K",
+          "locator": "52 and 124"
+        }
+      ]
+    },
+    "C03": {
+      "text": "Karikala and the Kaveri — Later, ancient Sangam literature remembers early Chola rulers, including the famous Karikala, traditionally associated with the construction of the Kallanai, one of India's earliest surviving water-regulation structures, across the Kaveri River.",
+      "checked": true,
+      "uncertainty": "Qualified · The irrigation heritage account associates Karikala with Kallanai, a long-lived diversion work across the Kaveri. The historical synthesis questions whether bank raising became conflated with building the stone weir. Repairs changed the crest. Preserve “traditionally associated” and avoid a construction date, an oldest-in-India badge or a reconstruction based on today’s gates.",
+      "citations": [
+        {
+          "source": "I",
+          "locator": "history and 1804 repairs"
+        },
+        {
+          "source": "K",
+          "locator": "52"
+        }
+      ]
+    },
+    "C04": {
+      "text": "The gap in the record — [thoughtful] However, the ancient Cholas and the later Imperial Chola dynasty belonged to different historical periods, and the exact connection between their ruling families remains uncertain.",
+      "checked": true,
+      "uncertainty": "Supported · Later rulers claimed ancestry among earlier Cholas. A shared name and region support a historical association, while the intervening succession remains obscure. Leave a visible chronological gap. Sparse evidence cannot establish extinction or an uninterrupted ruling house.",
+      "citations": [
+        {
+          "source": "K",
+          "locator": "124 and 52"
+        }
+      ]
+    },
+    "C05": {
+      "text": "Thanjavur in the ninth century — [short pause] Around the ninth century CE, the Cholas rose to power again. Vijayalaya captured Thanjavur and established the foundation of the Imperial Chola dynasty.",
+      "checked": true,
+      "uncertainty": "Supported · Vijayalaya gained Thanjavur from the Muttaraiyas amid struggles involving Pallavas and Pandyas. Earlier dependence on the Pallavas is plausible. The acquisition provided a delta base. Keep the date broad and exclude the much later monumental temple.",
+      "citations": [
+        {
+          "source": "K",
+          "locator": "124"
+        }
+      ]
+    },
+    "C06": {
+      "text": "Two directions of expansion — His successors expanded their kingdom. Aditya the First defeated the Pallavas, while Parantaka the First conquered Madurai and extended Chola influence across much of Tamil country.",
+      "checked": true,
+      "uncertainty": "Supported · Aditya defeated Aparajita and extended power into the Pallava north. Parantaka’s Madurai title points south to the Pandya centre. Separate the reigns. A victory at a capital is insufficient to fix the duration of control in the surrounding countryside.",
+      "citations": [
+        {
+          "source": "K",
+          "locator": "124–125"
+        }
+      ]
+    },
+    "C07": {
+      "text": "Takkolam in 949 — But the dynasty suffered a major setback in 949, when the Rashtrakutas defeated the Cholas at the Battle of Takkolam. Their expansion slowed, and their power weakened.",
+      "checked": true,
+      "uncertainty": "Supported · The Rashtrakuta victory late in Parantaka’s reign cost the Cholas northern territory. The subsequent recovery took time, helped by shifts in Deccan power after 973. Leave the battlefield formation and precise occupation line unspecified.",
+      "citations": [
+        {
+          "source": "K",
+          "locator": "125"
+        }
+      ]
+    },
+    "C08": {
+      "text": "Rajaraja from 985 — [short pause] The turning point came in 985, when Rajaraja the First ascended the throne. Under his leadership, the Cholas became one of the most powerful kingdoms in South Asia. His campaigns expanded their territory across southern India and into northern Sri Lanka.",
+      "checked": true,
+      "uncertainty": "Qualified · Campaigns against southern rivals and occupation of Anuradhapura gave the court a foothold in northern Sri Lanka. Use 985 for accession. K ends the reign in 1014 while A gives 1012. Avoid an end-date caption and any suggestion of complete island rule. Regional prominence is easier to document than a South Asian ranking.",
+      "citations": [
+        {
+          "source": "K",
+          "locator": "125–126"
+        },
+        {
+          "source": "A",
+          "locator": "Thanjavur"
+        }
+      ]
+    },
+    "C09": {
+      "text": "Governing land and revenue — He strengthened the administration, reorganised the kingdom's resources and supported temple construction on an extraordinary scale.",
+      "checked": true,
+      "uncertainty": "Supported · Officials, revenue divisions and records of dues show how the court organised resources. The valanadu grouped smaller areas. Local institutions still mediated collection. Fiscal vocabulary includes exemptions and overlapping terms, so it cannot yield a uniform tax rate.",
+      "citations": [
+        {
+          "source": "K",
+          "locator": "131–133"
+        }
+      ]
+    },
+    "C10": {
+      "text": "Thanjavur’s Brihadisvara — He strengthened the administration, reorganised the kingdom's resources and supported temple construction on an extraordinary scale. [thoughtful] His greatest architectural achievement was the Brihadisvara Temple at Thanjavur, an enormous stone temple that demonstrated the wealth, engineering and artistic ambition of the Chola state.",
+      "checked": true,
+      "uncertainty": "Qualified · The sanctuary and high tiered vimana express the scale of royal patronage. The consecration falls around 1009–10. The temple remains a place of worship. Separate the original sanctuary from later additions and avoid undocumented lifting devices or workforce figures. “Greatest” expresses the narrator’s assessment.",
+      "citations": [
+        {
+          "source": "A",
+          "locator": "Thanjavur"
+        },
+        {
+          "source": "U",
+          "locator": "description"
+        }
+      ]
+    },
+    "C11": {
+      "text": "Rajendra and the Ganges — [short pause] His son, Rajendra the First, continued this expansion. His armies campaigned across the Indian subcontinent, reaching the Ganges in northern India.",
+      "checked": true,
+      "uncertainty": "Supported · Rajaraja’s son continued the southern campaigns and sent an expeditionary force north through the eastern regions to the Ganges. The evidence concerns the army. Leave the king’s personal itinerary open and distinguish a distant campaign from regular revenue collection.",
+      "citations": [
+        {
+          "source": "K",
+          "locator": "125–126"
+        }
+      ]
+    },
+    "C12": {
+      "text": "A commemorative capital — To commemorate this achievement, he founded a new capital called Gangaikonda Cholapuram.",
+      "checked": true,
+      "uncertainty": "Supported · The Ganges victory title informed the new capital’s name. Excavators identified burnt-brick palace remains at Maligaimedu. Distinguish these foundations from the surviving stone temple. They give no secure basis for a complete palace elevation.",
+      "citations": [
+        {
+          "source": "K",
+          "locator": "126"
+        },
+        {
+          "source": "T",
+          "locator": "Maligaimedu"
+        },
+        {
+          "source": "U",
+          "locator": "description"
+        }
+      ]
+    },
+    "C13": {
+      "text": "The 1025 expedition — [excited] Rajendra also launched a remarkable naval expedition across the Bay of Bengal against Srivijaya, a powerful maritime kingdom controlling important trading networks in Southeast Asia. These campaigns demonstrated the Cholas' ability to project military power far beyond the Indian mainland.",
+      "checked": true,
+      "uncertainty": "Qualified · An inscription praises Rajendra’s fleet and the capture of a ruler associated with Kadaram. The targets belonged to a maritime world linking the Malay Peninsula and Sumatra. Trade rivalry is one explanation alongside royal prestige. Avoid claims of a permanent overseas province, exclusive control of the straits or a known sailing track.",
+      "citations": [
+        {
+          "source": "B",
+          "locator": "opening"
+        },
+        {
+          "source": "K",
+          "locator": "126 and 133"
+        }
+      ]
+    },
+    "C14": {
+      "text": "Different kinds of reach — [short pause] At its height, Chola influence extended across much of southern India, Sri Lanka and important maritime connections throughout the Indian Ocean and Southeast Asia. [thoughtful] But the Chola Empire was more than a military power.",
+      "checked": true,
+      "uncertainty": "Qualified · The Tamil core, occupied centres in Sri Lanka and overseas merchant communities represent different relationships. The 1088 Barus record postdates Rajendra’s expedition by decades. It cannot establish his jurisdiction there. Avoid combining several reigns into a single maximum frontier.",
+      "citations": [
+        {
+          "source": "K",
+          "locator": "125–127 and 141"
+        },
+        {
+          "source": "G",
+          "locator": "Barus"
+        }
+      ]
+    },
+    "C15": {
+      "text": "Water and cultivation — Agriculture depended heavily on irrigation, particularly along the Kaveri River.",
+      "checked": true,
+      "uncertainty": "Supported · River irrigation supported intensive delta cultivation. Tank irrigation mattered in other districts. Maintenance of channels and tanks shaped agricultural opportunities. Keep the distinction between a diversion weir and a storage reservoir and avoid projecting one system across the peninsula.",
+      "citations": [
+        {
+          "source": "K",
+          "locator": "132–133"
+        },
+        {
+          "source": "I",
+          "locator": "repairs"
+        }
+      ]
+    },
+    "C16": {
+      "text": "Temples and local institutions — Temples became important centres of worship, economic activity and landholding. Inscriptions recorded royal grants, taxation and village administration.",
+      "checked": true,
+      "uncertainty": "Supported · Gifts and purchases made temples substantial landholders. Worship depended on resources tied to fields and income. Grants specify dues or exemptions. Assemblies of landholders in ordinary villages differed from those of Brahman settlements. A record of a corporate decision gives limited evidence about excluded households.",
+      "citations": [
+        {
+          "source": "K",
+          "locator": "131 and 135 and 137"
+        },
+        {
+          "source": "U",
+          "locator": "description"
+        }
+      ]
+    },
+    "C17": {
+      "text": "Merchant associations — Merchant guilds connected South Indian ports with distant markets, while Chola bronze sculptures, especially images of Shiva Nataraja, became celebrated masterpieces of Indian art.",
+      "checked": true,
+      "uncertainty": "Supported · The Five Hundred and other associations appear at ports and abroad. The Tamil record at Barus in northwest Sumatra illustrates overseas organisation. Commercial presence leaves open who transported each cargo and who ruled the destination.",
+      "citations": [
+        {
+          "source": "K",
+          "locator": "139–142"
+        },
+        {
+          "source": "G",
+          "locator": "Visakhapatnam and Barus"
+        }
+      ]
+    },
+    "C18": {
+      "text": "Shiva in motion — Merchant guilds connected South Indian ports with distant markets, while Chola bronze sculptures, especially images of Shiva Nataraja, became celebrated masterpieces of Indian art.",
+      "checked": true,
+      "uncertainty": "Supported · The Met dates this Tamil bronze to the late eleventh century. A ring of fire surrounds the dancer. The drum and flame carry distinct meanings within the image. Earlier forms existed. Use this example within its date range and avoid assigning it to a named patron.",
+      "citations": [
+        {
+          "source": "M",
+          "locator": "catalogue 39328"
+        }
+      ]
+    },
+    "C19": {
+      "text": "Contested succession and Vengi — [sighs] After Rajendra the First, successive rulers struggled to maintain the empire's enormous influence. The Cholas fought repeated wars with the Western Chalukyas, while resistance grew in territories under their control.",
+      "checked": true,
+      "uncertainty": "Qualified · War with the Western Chalukyas intensified over Vengi. Rajendra’s successors retained considerable capacity, including Virarajendra’s intervention at Kadaram. Resistance and dynastic competition varied over time. Avoid a continuous downward trajectory from Rajendra’s death.",
+      "citations": [
+        {
+          "source": "K",
+          "locator": "126–127"
+        }
+      ]
+    },
+    "C20": {
+      "text": "Kulottunga’s settlement in 1070 — [short pause] In 1070, Kulottunga the First came to power and restored considerable stability. His reign strengthened administration and trade, but the empire gradually lost some of its earlier territorial control.",
+      "checked": true,
+      "uncertainty": "Qualified · A prince of the Eastern Chalukya line in Vengi took the Chola throne. His administrative consolidation and merchant activity at ports support the narrative of stability. A direct increase in trade caused by his policies remains difficult to measure. Distinguish his ancestry from the western rivals.",
+      "citations": [
+        {
+          "source": "K",
+          "locator": "127 and 133"
+        },
+        {
+          "source": "G",
+          "locator": "Visakhapatnam"
+        }
+      ]
+    },
+    "C21": {
+      "text": "Vijayabahu and Sri Lanka — Sri Lanka became independent from Chola rule, while regional powers increasingly challenged the dynasty.",
+      "checked": true,
+      "uncertainty": "Supported · From Rohana, Vijayabahu recovered Polonnaruwa and Anuradhapura around the start of Kulottunga’s reign. This reversed an occupation that had varied by region. Place the reversal close to 1070 even though the recording mentions it later. Maritime exchange continued.",
+      "citations": [
+        {
+          "source": "K",
+          "locator": "127"
+        }
+      ]
+    },
+    "C22": {
+      "text": "Pandya resurgence — [thoughtful] During the thirteenth century, the Pandyas of southern Tamil Nadu rose to prominence once again. Their military victories, combined with internal struggles and the growing independence of regional chiefs, steadily weakened Chola authority.",
+      "checked": true,
+      "uncertainty": "Supported · Earlier Chola intervention in Pandya succession gave way to Pandya advances into the Kaveri region. Kadava and Sambuvaraya challenges exposed local fractures. A Kadava chief captured Rajaraja III and Hoysala assistance helped restore him. Multiple powers shaped the outcome.",
+      "citations": [
+        {
+          "source": "K",
+          "locator": "127 and 172"
+        }
+      ]
+    },
+    "C23": {
+      "text": "Rajendra III around 1279 — [short pause] Around 1279, the last Imperial Chola ruler, Rajendra the Third, disappeared from the historical record, marking the end of the dynasty as an independent imperial power.",
+      "checked": true,
+      "uncertainty": "Qualified · The synthesis places the end of Chola dynastic rule around 1279. The museum’s period range is compatible but cannot date the last inscription. Read the disappearance as the conventional end of independent power. Do not infer a death, a final battle or the disappearance of every later claimant. Verify a dated inscription before quoting a last document.",
+      "citations": [
+        {
+          "source": "K",
+          "locator": "172"
+        },
+        {
+          "source": "M",
+          "locator": "period label"
+        }
+      ]
+    },
+    "C24": {
+      "text": "What survived — [sighs] The Chola Empire had fallen, but its legacy endured through magnificent temples, intricate bronze sculptures, inscriptions, irrigation systems and maritime connections. Its history remains one of the most remarkable chapters in the history of southern India.",
+      "checked": true,
+      "uncertainty": "Qualified · Living temples, bronzes, inscriptions and modified irrigation works preserve different kinds of evidence. Overseas inscriptions also preserve traces of merchant connections. The closing evaluation is editorial. Survival of material remains does not establish uninterrupted political or commercial institutions.",
+      "citations": [
+        {
+          "source": "U",
+          "locator": "description"
+        },
+        {
+          "source": "M",
+          "locator": "catalogue 39328"
+        },
+        {
+          "source": "I",
+          "locator": "repairs"
+        },
+        {
+          "source": "K",
+          "locator": "131 and 141"
+        }
+      ]
+    }
+  },
+  "shots": {
+    "CH001": {
+      "frames": 137,
+      "asset": "ART001",
+      "layers": [],
+      "caption": "The Chola Empire — From Early Kings to Its Fall",
+      "board": "N01 | First light | A strip of gold follows the Kaveri across the lower third. Still blue shade overhead leaves room for the two-part title. Apricot light breaks under violet-grey cloud. Leave the upper centre calm for the two-part title added later. No figures or built skyline. | Bring in the subtitle at 1.70 s over the quiet sky. | The Chola Empire — From Early Kings to Its Fall | C01 | Use a timeless river view without period markers. | REF01 · painted scene",
+      "motion": "still",
+      "transition": "fade",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH002": {
+      "frames": 95,
+      "asset": "MAP002",
+      "layers": [],
+      "caption": "More than two thousand years ago, in southern India,",
+      "board": "N02 | Southern India | Peninsula at left, Bay of Bengal at right. Locate the Kaveri basin in a soft ochre wash. Locate the river in the peninsula. Use a fine blue course and pale basin wash. Leave the political layer empty. | Reveal the river under the place label. | Southern India · Kaveri | C01 | Context only. No early frontier. | REF02 · illustrated atlas",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH003": {
+      "frames": 140,
+      "asset": "ART003",
+      "layers": [],
+      "caption": "a dynasty emerged whose name would become associated with powerful kings,",
+      "board": "N02 | The imperial court | A medieval Imperial Chola king commands a full royal audience from a canopied throne. A central aisle and two banks of ministers frame his raised hand. | Press toward the face and the first minister as the order is given. | Across the centuries | C01 | Across-period prologue. The palace is an interpretive medieval setting, never evidence for Ashoka’s period. No exact likeness or ceremony. | CH001 painterly reference · B01 R2",
+      "motion": "push",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH004": {
+      "frames": 48,
+      "asset": "ART004",
+      "layers": [],
+      "caption": "magnificent temples",
+      "board": "N02 | Stone in sunlight | Isolate a stepped temple roof at right against cream sky. Side light catches the repeated tiers. Short russet strokes catch the receding edges. Omit people and the street scene. Follow the actual sanctuary profile, never the gateway tower in the style sample. | Hold the stepped outline for a match to sails. | — | C01 | Later architectural preview. Check the vimana against A. | REF01 · painted scene",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH005": {
+      "frames": 151,
+      "asset": "ART005",
+      "layers": [],
+      "caption": "and one of the greatest maritime powers in Indian history: the Cholas.",
+      "board": "N02 | Out to sea | Low blue horizon, three distant sail shapes stepping toward a bright central gap, dark prow at left. Copper light breaks on blue-green swells. Keep crews, buildings and rigging unresolved. The grouping conveys scale alone. | A single glint travels across the gap as the name lands. | — | C01 | Evocative fleet view. Avoid fleet counts, hull details and emblems. | REF01 · painted scene",
+      "motion": "push",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH006": {
+      "frames": 162,
+      "asset": "ART006",
+      "layers": [],
+      "caption": "The Cholas are mentioned in the third-century BCE inscriptions of Emperor Ashoka.",
+      "board": "N03 | The written name | Raking light crosses an unlettered stone margin on the left. Set the translated reference on a paper field at right. Use cool charcoal fissures and honey side light. No people, columns, facsimile marks or invented script. | Reveal the name first, then the source. | Chodas · Ashoka, Rock Edict II · 3rd century BCE | C01 | Separate modern typesetting from stone. No invented characters or claim of Mauryan rule. | REF01 · painted scene",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH007": {
+      "frames": 184,
+      "asset": "ART007",
+      "layers": [],
+      "caption": "Later, ancient Sangam literature remembers early Chola rulers, including the famous Karikala,",
+      "board": "N04 | Remembered in poems | A distant speaker faces a small listening group beneath a spreading tree. Negative space opens over the river. Dappled olive and warm sand light frame the listeners. Keep the speaker anonymous and gestures conversational. No named king or court ceremony. | Ease toward the listeners, leaving faces indistinct. | Sangam poetry · Karikala | C02 | Evocation of oral memory. Do not stage a documented recital or identify a portrait. | REF01 · painted scene",
+      "motion": "push",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH008": {
+      "frames": 98,
+      "asset": "ART008",
+      "layers": [],
+      "caption": "traditionally associated with the construction of the Kallanai,",
+      "board": "N04 | The riverbank tradition | Side view along an earthen bank with moving water below and fields above. Keep the bank edge clear. Use silvery teal reflections against baked red soil. No people, masonry, gates or monumental dam. Keep this a study of the bank alone. | Trace the bank with a restrained reflection. | Karikala · traditional attribution | C03 | Bank raising and masonry construction are distinct claims. | REF01 · painted scene",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH009": {
+      "frames": 160,
+      "asset": "ART009",
+      "layers": [],
+      "caption": "one of India's earliest surviving water-regulation structures, across the Kaveri River.",
+      "board": "N04 | Kallanai | Oblique study of a low stone diversion across flowing water. Place the diagonal crest through centre. Skim the water with muted sunlight. Follow a documented present-day crop of the crest. Exclude builders, reconstructed early gates and skyline monuments. | Follow the diagonal with foam, keeping stone fixed. | Kallanai · Kaveri River · later repairs | C03 | Use a referenced surviving view. No original date, superlative or building scene. | REF01 · painted scene",
+      "motion": "push",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH010": {
+      "frames": 206,
+      "asset": "ART010",
+      "layers": [],
+      "caption": "However, the ancient Cholas and the later Imperial Chola dynasty belonged to different historical periods,",
+      "board": "N05 | Two periods | Two painted fields on one sheet, a riverbank at left and distant medieval masonry at right. Wide unpainted centre. Give each half the same diffuse ochre light but different atmospheric depth. No people, joined roads, family trees or arrows. | Introduce the two labels in spoken order. | Early Cholas / Imperial Cholas | C04 | Editorial comparison across time. No genealogical line. | REF01 · painted scene",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH011": {
+      "frames": 127,
+      "asset": "ART011",
+      "layers": [],
+      "caption": "and the exact connection between their ruling families remains uncertain.",
+      "board": "N05 | An open question | Close overhead view of two separated paper edges framing a broad expanse of bare fibre. Amber grazing light reveals the paper tooth. Leave both sheets entirely blank. No seals, people, structures or imitation ancient manuscripts. | Hold the gap and let the qualifier settle. | Family connection uncertain | C04 | Modern editorial device. No forged document, descent arrow or extinction date. | REF01 · painted scene",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH012": {
+      "frames": 132,
+      "asset": "MAP012",
+      "layers": [],
+      "caption": "Around the ninth century CE, the Cholas rose to power again.",
+      "board": "N06 | Return to the delta | Frame the Kaveri delta with a peninsula locator at upper left. One point marks Thanjavur. Show the delta base with a single diamond and an unshaded peninsula locator inset. Keep modern distributaries subdued. | Brighten the place dot as the century changes. | 9th century CE · Thanjavur | C05 | Locality only. Do not outline an ancestral kingdom. | REF02 · illustrated atlas",
+      "motion": "still",
+      "transition": "fade",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH013": {
+      "frames": 175,
+      "asset": "ART013",
+      "layers": [],
+      "caption": "Vijayalaya captured Thanjavur and established the foundation of the Imperial Chola dynasty.",
+      "board": "N07 | Vijayalaya’s base | View above fields toward low settlement roofs. A small party on a raised path draws the eye to the centre. Dusty orange sun and smoky green shadows settle over an inhabited delta. Avoid a staged seizure of the town or specific fortifications. | Move toward the roofs with foreground grasses in shade. | Vijayalaya · Thanjavur | C05 | Reconstruction only. Exclude the later great temple, siege and victory parade. | REF01 · painted scene",
+      "motion": "push",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH014": {
+      "frames": 75,
+      "asset": "ART014",
+      "layers": [],
+      "caption": "His successors expanded their kingdom.",
+      "board": "N08 | Beyond the fields | A path forks between two cultivated strips beneath a high horizon, one branch leading out of view. Late light touches the fork in pale ochre. No buildings, troops or signs. A landscape metaphor without a literal military itinerary. | Hold the fork as a bridge into the atlas. | — | C06 | Metaphor for expansion. No literal route. | REF01 · painted scene",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH015": {
+      "frames": 77,
+      "asset": "MAP015",
+      "layers": [],
+      "caption": "Aditya the First defeated the Pallavas,",
+      "board": "N09 | Aditya in the north | Eastern peninsula, Thanjavur low in frame and Pallava country above. Use a northern focus ring. Place a diffuse northern oval over the Tondai region. Locate the delta at the bottom, with a short campaign chevron separate from the oval. | Lift the northern ring without moving the base. | Aditya I · Pallava country | C06 | Broad campaign focus only. | REF02 · illustrated atlas",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH016": {
+      "frames": 181,
+      "asset": "MAP016",
+      "layers": [],
+      "caption": "while Parantaka the First conquered Madurai and extended Chola influence across much of Tamil country.",
+      "board": "N09 | Parantaka in the south | Tighter southern frame with Madurai and Thanjavur on opposite sides of the Kaveri zone. Use paired town diamonds and a small rust ring at Madurai to explain Parantaka’s southern victory. Fade the focus locally. | Reveal Madurai, then a diffuse regional tint. | Parantaka I · Madurai | C06 | Different reign and extent. No uniform occupation. | REF02 · illustrated atlas",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH017": {
+      "frames": 113,
+      "asset": "ART017",
+      "layers": [],
+      "caption": "But the dynasty suffered a major setback in 949,",
+      "board": "N10 | 949 | Dust-softened side view of a distant column, separated riders and a single elephant in silhouette. Empty foreground. Flatten the midday light to muted sienna and cool ash. Keep tack and armour unreadable, no howdah, heraldry, clash or implied battle formation. | Let dust obscure the far edge before the date cut. | 949 CE | C07 | Illustrative military context only. Require period references for tack, no tactical reconstruction. | REF01 · painted scene",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH018": {
+      "frames": 116,
+      "asset": "MAP018",
+      "layers": [],
+      "caption": "when the Rashtrakutas defeated the Cholas at the Battle of Takkolam.",
+      "board": "N10 | Takkolam | Locate Takkolam relative to the delta. Use a single battle symbol and a northern uncertainty wash. Indicate the battle near the verified settlement in the north with a single crossed mark. Add light stippling north of the delta for the setback. | Introduce the battle sign over the town point. | Takkolam · Rashtrakuta victory | C07 | Check site identity. No exact field perimeter or troop arrows. | REF02 · illustrated atlas",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH019": {
+      "frames": 101,
+      "asset": "ART019",
+      "layers": [],
+      "caption": "Their expansion slowed, and their power weakened.",
+      "board": "N11 | A setback | A broad road disappears into a bank of cool dust. A few figures recede near the far edge. Let blue-grey shadow overtake a narrow wedge of warm dust. Suggest distance without depicting casualties, fire or ruined buildings. | Hold on the empty foreground as the dust settles. | — | C07 | No destroyed capital or invented casualties. | REF01 · painted scene",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH020": {
+      "frames": 164,
+      "asset": "ART020",
+      "layers": [],
+      "caption": "The turning point came in 985, when Rajaraja the First ascended the throne.",
+      "board": "N12 | Rajaraja I takes the throne | At the opening of his reign, Rajaraja I sits high over a newly attentive assembly. A low oblique composition puts his expression, throne arms and gold-bordered silk in clear view. | Hold space above the assembly for 985 CE and let the gaze settle on the king. | 985 CE · Rajaraja I | C08 | 985 is the accession year. This imagined first audience is neither a documented coronation nor an authenticated portrait. | CH001 painterly reference · B01 R2",
+      "motion": "push",
+      "transition": "fade",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH021": {
+      "frames": 155,
+      "asset": "ART021",
+      "layers": [],
+      "caption": "Under his leadership, the Cholas became one of the most powerful kingdoms in South Asia.",
+      "board": "N13 | A kingdom at work | Wide river landing. Baskets in the lower left, people crossing the middle distance and a long cultivated bank beyond. Use chalky morning gold across muted greens and teal. Keep hands purposeful, fabric matte and the scale local. No large customs building. | Shift attention from cargo to the opposite bank with a light ripple. | — | C08 | Prosperity is illustrative. No rank or volume claims. | REF01 · painted scene",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH022": {
+      "frames": 156,
+      "asset": "MAP022",
+      "layers": [],
+      "caption": "His campaigns expanded their territory across southern India and into northern Sri Lanka.",
+      "board": "N14 | Across the strait | South India and northern Sri Lanka share the frame. A core wash, southern campaign signs and a separate Anuradhapura point. Separate delta core wash, southern campaign chevron near Madurai and filled occupation square at Anuradhapura. Leave sea and southern island clear. | Reveal the island point last, keeping the strait open. | Rajaraja I · Northern Sri Lanka · Anuradhapura | C08 | Distinguish campaign and occupation. No island-wide tint. | REF02 · illustrated atlas",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH023": {
+      "frames": 118,
+      "asset": "ART023",
+      "layers": [],
+      "caption": "He strengthened the administration, reorganised the kingdom's resources",
+      "board": "N15 | The king’s order becomes a record | Rajaraja directs a revenue officer while a royal secretary records his instruction. Three interlocking gestures bring the administrative system into one palace scene. | Follow the diagonal from the king’s hand to the minister and the secretary’s stylus. | Land and revenue | C09 | Composite administration scene. No readable document, specific levy, tax rate, modern ledger or literal record of a meeting. | CH001 painterly reference · B01 R2",
+      "motion": "push",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH024": {
+      "frames": 114,
+      "asset": "ART024",
+      "layers": [],
+      "caption": "and supported temple construction on an extraordinary scale.",
+      "board": "N15 | Building in stone | Low crop of dressed stone blocks with hands working one edge. Strong light separates rough and finished surfaces. A stripe of saffron light brings out quartz and tool traces. Omit unverified equipment, scaffolding and hoisting devices. | Let stone dust catch the light at the cut. | — | C10 | Verify tools before detail. No speculative lifting mechanism. | REF01 · painted scene",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH025": {
+      "frames": 141,
+      "asset": "ART025",
+      "layers": [],
+      "caption": "His greatest architectural achievement was the Brihadisvara Temple at Thanjavur,",
+      "board": "N16 | Brihadisvara | A broad court leads to the centred sanctuary tower. Retain the whole crown, small figures at the base and vertical edges. Cast oblique amber light across one face and muted violet shade across the other. Keep verticals steady, generous space above the crown. Use the documented early sanctuary, no oversized gateway or later additions. | Rise through the tiers by lighting, preserving the crown in frame. | Brihadisvara · Thanjavur · c. 1010 | C10 | Use original-phase references and separate later additions. | REF01 · painted scene",
+      "motion": "push",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH026": {
+      "frames": 98,
+      "asset": "ART026",
+      "layers": [],
+      "caption": "an enormous stone temple that demonstrated the wealth,",
+      "board": "N16 | Scale at ground level | Look along the massive base from an oblique corner. A distant visitor supplies human scale below the mouldings. Warm sandstone-coloured light on grey granite, matching the previous sanctuary study. Express scale through the human figure. No readable stone writing or exaggerated blocks. | Hold long enough to compare person and stone courses. | — | C10 | Match proportions and stone colour to the preceding view. | REF01 · painted scene",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH027": {
+      "frames": 113,
+      "asset": "ART027",
+      "layers": [],
+      "caption": "engineering and artistic ambition of the Chola state.",
+      "board": "N16 | Carved surface | Close study of one verified relief framed by a cool recess and a narrow band of warm stone. Broken copper highlights pick out chisel texture above plum-grey shade. Follow a verified detail reference exactly. Omit live figures and never improvise iconography. | Bring the relief edge into attention through a gentle push. | — | C10 | Use a documented motif from this sanctuary. No invented text. | REF01 · painted scene",
+      "motion": "push",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH028": {
+      "frames": 113,
+      "asset": "ART028",
+      "layers": [],
+      "caption": "His son, Rajendra the First, continued this expansion.",
+      "board": "N17 | Rajendra I gives the command | Rajendra I addresses commanders from the throne. A captain turning to depart leads the eye toward the coming campaign map. | Hold the rightward movement of the captain against the king’s stillness for the cut to geography. | Rajendra I | C11 | An interpretation of command during Rajendra’s reign. No literal council, invented itinerary, staged handover or claim that he led the army personally to the Ganges. | CH001 painterly reference · B01 R2",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH029": {
+      "frames": 161,
+      "asset": "MAP029",
+      "layers": [],
+      "caption": "His armies campaigned across the Indian subcontinent, reaching the Ganges in northern India.",
+      "board": "N18 | To the Ganges | Vertical span of the eastern subcontinent within a wide frame. Place the delta low and the Ganges high, key at right. Keep the whole eastern subcontinent visible. Use two detached chevrons off the eastern flank and highlight a broad lower-river reach. No terminal point or territorial strip. | Reveal separated campaign markers south to north. | Ganges campaign · schematic | C11 | Do not fill the corridor or imply the king travelled with the army. | REF02 · illustrated atlas",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH030": {
+      "frames": 159,
+      "asset": "ART030",
+      "layers": [],
+      "caption": "To commemorate this achievement, he founded a new capital called Gangaikonda Cholapuram.",
+      "board": "N19 | A new capital | Ground-level view along documented brick foundations at Maligaimedu. Place a separate painted temple study in a small inset. Reddish brick and softly lit buff soil. Preserve the inset as a detached study without lettering. No reconstructed palace walls, crowds or Thanjavur tower. | Keep the long place name still while the foundations draw closer. | Gangaikonda Cholapuram | C12 | Inset is distinct from the excavated site. No complete palace elevation. | REF01 · painted scene",
+      "motion": "push",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH031": {
+      "frames": 177,
+      "asset": "ART031",
+      "layers": [],
+      "caption": "Rajendra also launched a remarkable naval expedition across the Bay of Bengal against Srivijaya,",
+      "board": "N20 | The fleet | Dark foreground gunwale at bottom left. A sailor looks toward sails clustered around an open patch of bright sea. A pale gold corridor breaks through indigo-grey waves. Keep hulls and rigging indistinct. No land architecture, cannons, fantasy prows or national flags. | Shift a narrow wake under the hull. Keep the horizon stable. | 1025 CE · Bay of Bengal | C13 | Validate vessel silhouette. No modern rigging, flags or exact formation. | REF01 · painted scene",
+      "motion": "push",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH032": {
+      "frames": 142,
+      "asset": "MAP032",
+      "layers": [],
+      "caption": "a powerful maritime kingdom controlling important trading networks in Southeast Asia.",
+      "board": "N20 | Srivijaya | Bay-wide frame with the Tamil coast west and the Straits region east. Mark the target region separately from the origin. Frame Sumatra and Malay Peninsula together. Use a broken rust arrow across the bay and a broad straits halo. Omit a precise Kadaram pin and any conquest colour. | Reveal a dashed directional cue over open water, then the target halo. | Srivijaya · expedition, schematic | C13 | Check Kadaram identification before adding it. No annexation wash or fixed itinerary. | REF02 · illustrated atlas",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH033": {
+      "frames": 132,
+      "asset": "ART033",
+      "layers": [],
+      "caption": "These campaigns demonstrated the Cholas' ability to project military power",
+      "board": "N21 | Beyond the mainland | From a high rocky foreground, look over a broad blue channel to a tiny distant fleet. Sail area occupies less than a tenth of frame. Cool teal dominates with small amber glints. Omit visible crew, harbour buildings, conflict or a precise landing. | Break the reflection behind the last sail, leaving open sea dominant. | — | C13 | Illustrate distance without assigning a landing site or claiming a conquest. | REF01 · painted scene",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH034": {
+      "frames": 74,
+      "asset": "ART034",
+      "layers": [],
+      "caption": "far beyond the Indian mainland.",
+      "board": "N21 | A distant coast | Sea-level profile of a hazy wooded headland behind a cropped sail edge, warm shallows at centre. Thin copper light under wet cloud. Keep the shore unbuilt and people out of frame. No identifiable port, capture scene or flags. | Let the headland emerge through mist. | — | C13 | Generic coast. No attack scene or identifiable port. | REF01 · painted scene",
+      "motion": "push",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH035": {
+      "frames": 166,
+      "asset": "MAP035",
+      "layers": [],
+      "caption": "At its height, Chola influence extended across much of southern India, Sri Lanka",
+      "board": "N22 | Political reach | Southern peninsula and Sri Lanka at comparable scale. Soft core, distinct occupation points and a date key in open sea. Compare a soft delta core to a discrete occupied centre on the island. Keep water uncoloured by politics. Date as a synthesis. | Introduce the core first, then island points. | 11th century · core and occupied centres | C14 | Synthesis across reigns. Do not present one maximum border. | REF02 · illustrated atlas",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH036": {
+      "frames": 144,
+      "asset": "MAP036",
+      "layers": [],
+      "caption": "and important maritime connections throughout the Indian Ocean and Southeast Asia.",
+      "board": "N22 | Commercial reach | Pull back in concept to the eastern Indian Ocean. Port symbols and open dotted links sit across muted blue-grey water. Mark the Tamil coast and northwest Sumatra with teal open circles. Break the dotted connection in mid-ocean to show network scale. Keep Barus dated independently. | Reveal port clusters apart from the previous military symbols. | Maritime connections · schematic | C14 | No sea dominion, fixed crossings or simultaneous political control. | REF02 · illustrated atlas",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH037": {
+      "frames": 102,
+      "asset": "ART037",
+      "layers": [],
+      "caption": "But the Chola Empire was more than a military power.",
+      "board": "N23 | From sea to field | A curl of blue water fills the frame, resolving into a shallow channel between banks of soil. Paint warm sienna mud and muted teal ripples. Keep the water unmistakably inland. No figures, sea horizon, walls or mechanical gates. | Match the sea colour to the channel and hold the change of scale. | — | C14 | A visual analogy only. No direct sea irrigation. | REF01 · painted scene",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH038": {
+      "frames": 156,
+      "asset": "ART038",
+      "layers": [],
+      "caption": "Agriculture depended heavily on irrigation, particularly along the Kaveri River.",
+      "board": "N24 | Kaveri cultivation | Elevated view down a branching channel. A cultivator stands at centre between planted plots, distant trees in haze. Let one bright reflection lead from the foreground to the worker. Keep greens dusty and varied. Avoid concrete sluices, powered pumps or an enormous reservoir. | Carry a glint along the near channel toward the fields. | Kaveri delta | C15 | River-fed plots here. Do not generalise across the peninsula. | REF01 · painted scene",
+      "motion": "push",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH039": {
+      "frames": 167,
+      "asset": "ART039",
+      "layers": [],
+      "caption": "Temples became important centres of worship, economic activity and landholding.",
+      "board": "N25 | Worship and land | Frame a temple entrance through shadowed pillars, with visitors in the middle and cultivated fields visible to one side. A diagonal ribbon of warm light unites the two views. Keep devotional activity understated. No signage, claim to a specific estate or late monumental gate. | Let the eye travel through a band of light from doorway to fields. | Worship · landholding | C16 | Juxtaposition only. Do not assign ownership of a particular field. | REF01 · painted scene",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH040": {
+      "frames": 151,
+      "asset": "ART040",
+      "layers": [],
+      "caption": "Inscriptions recorded royal grants, taxation and village administration.",
+      "board": "N26 | Records in stone | Grazing light over the edge of an inscription panel. Beyond it a small gathering rests out of focus under trees. A grazing ochre beam emphasises grain against slate shade. Make the gathering incidental. No fake glyphs, ballot scene or universal assembly. | Move toward the panel margin, keeping text outside focus. | Grants · dues · village assemblies | C16 | No simulated letters, universal electorate or staged grant ceremony. | REF01 · painted scene",
+      "motion": "push",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH041": {
+      "frames": 120,
+      "asset": "ART041",
+      "layers": [],
+      "caption": "Merchant guilds connected South Indian ports with distant markets,",
+      "board": "N27 | Guilds at the port | From behind stacked packages look across a water landing to merchants comparing goods. Mast shadows divide near and far. Sun-faded rust and olive offset the cool water. Avoid marked cargo, flags, named destinations and specific guild insignia. | Hold the cargo edge while a reflection crosses the boats. | Merchant guilds | C17 | Reference handling and vessels. No invented cargo destination or guild emblem. | REF01 · painted scene",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH042": {
+      "frames": 58,
+      "asset": "ART042",
+      "layers": [],
+      "caption": "while Chola bronze sculptures,",
+      "board": "N27 | Bronze in detail | A warm bronze hand and part of the flame ring emerge from a dark indigo ground. Crop from a separately painted object study. Dry copper highlights and deep green-brown patina, no polished shine. Use the same documented object as the full view. No human model, temple set or workshop scene. | Let a thin highlight guide the eye along the arc. | Chola bronze | C18 | Match Met 39328 orientation and patina. No casting reconstruction. | REF01 · painted scene",
+      "motion": "push",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH043": {
+      "frames": 176,
+      "asset": "ART043",
+      "layers": [],
+      "caption": "especially images of Shiva Nataraja, became celebrated masterpieces of Indian art.",
+      "board": "N27 | Shiva Nataraja | Show the complete bronze against a soft matte. Centre the ring with ample space around the hands, foot and pedestal. Use diffuse warm copper light from the upper left and dark olive patina. Preserve orientation, arm count, attributes and full pedestal. No visitors, architecture, added ornaments or duplicate limbs. | Hold the silhouette. Keep the bronze motionless. | Shiva Nataraja · late 11th century | C18 | Verify all arms, attributes and base against M. Do not mirror or animate the deity. | REF01 · painted scene",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH044": {
+      "frames": 81,
+      "asset": "ART044",
+      "layers": [],
+      "caption": "After Rajendra the First,",
+      "board": "N28 | After Rajendra | Still pool in a shaded courtyard. Long colonnade recedes right with people small and far apart. Use blue-grey shade over muted brown architecture with a small pool of late sunlight. No broken throne, funeral, ceremonial distress or ruined city. | Hold the first 27 frames through the sigh before the heading appears. | After Rajendra I | C19 | No empty throne, collapse or invented mourning ritual. | REF01 · painted scene",
+      "motion": "still",
+      "transition": "fade",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH045": {
+      "frames": 141,
+      "asset": "ART045",
+      "layers": [],
+      "caption": "successive rulers struggled to maintain the empire's enormous influence.",
+      "board": "N28 | The cost of distance | Look past an anonymous messenger on a high path to cultivated plains below. Tiny settlements are separated by haze. Late ochre light falls across the fields, leaving the traveller in violet shade. Evoke the difficulty of distance without specifying a dispatch or route. | Move toward the distant plain, retaining the messenger at the edge. | — | C19 | A metaphor for distance. No specific communication chain. | REF01 · painted scene",
+      "motion": "push",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH046": {
+      "frames": 105,
+      "asset": "MAP046",
+      "layers": [],
+      "caption": "The Cholas fought repeated wars with the Western Chalukyas,",
+      "board": "N29 | The Vengi question | Deccan and eastern coast. Label the western power on the plateau and Vengi separately toward the coast. Centre the conflict on the plateau and the eastern lowlands. Use separate muted plum and ochre focus rings. Vengi gets a geographic label only. | Bring up two opposed focus rings, never a fixed dividing line. | Western Chalukyas · Vengi | C19 | Distinguish western rivals from the later ruler’s eastern line. | REF02 · illustrated atlas",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH047": {
+      "frames": 101,
+      "asset": "ART047",
+      "layers": [],
+      "caption": "while resistance grew in territories under their control.",
+      "board": "N29 | Regional resistance | Two small parties separated by a shaded stretch of road, seen from high above with fields between them. Dusty tan bands against deep leaf green, high quiet sun. Keep clothing simple, weapons invisible and no staged meeting or named rebellion. | Hold the spatial divide and let the road lead into the next scene. | — | C19 | Illustrative tension only. Avoid locating a specific rebellion. | REF01 · painted scene",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH048": {
+      "frames": 176,
+      "asset": "ART048",
+      "layers": [],
+      "caption": "In 1070, Kulottunga the First came to power and restored considerable stability.",
+      "board": "N30 | Kulottunga I restores order | Kulottunga presides over two delegations inside the audience chamber. His measured instruction draws both groups toward the same decision. | Move into the triangle formed by the king and the two ministers beneath the canopy. | 1070 CE · Kulottunga I | C20 | Illustrative audience at the start of Kulottunga’s reign. No named delegations, treaty, specific decree or invented trade agreement. | CH001 painterly reference · B01 R2",
+      "motion": "push",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH049": {
+      "frames": 91,
+      "asset": "ART049",
+      "layers": [],
+      "caption": "His reign strengthened administration and trade,",
+      "board": "N31 | Trade under Kulottunga | Side-on view across a busy landing, merchants in the centre and a shaded counting area at right. Muted cinnamon roofs, sand and blue-green water under broad daylight. Keep accounting informal, omitting scales of uncertain form, price boards and flags. | Follow the direction of a passing shadow from shore toward cargo. | — | C20 | Commercial activity only. No numerical increase or causal graph. | REF01 · painted scene",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH050": {
+      "frames": 127,
+      "asset": "MAP050",
+      "layers": [],
+      "caption": "but the empire gradually lost some of its earlier territorial control.",
+      "board": "N31 | Changing reach | Regional atlas with the delta in focus. Peripheral centres remain visible under separate open rings. Retain a small consistent delta wash. Use an open ring on the island as a changing relationship, without territorial interpolation. Avoid unverified loss dates. | Soften the outer rings, keeping the core at constant intensity. | Changing regional control | C20 | No precise losses by year or shrinking polygon. | REF02 · illustrated atlas",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH051": {
+      "frames": 86,
+      "asset": "MAP051",
+      "layers": [],
+      "caption": "Sri Lanka became independent from Chola rule,",
+      "board": "N32 | Vijayabahu’s recovery | Island close view with Rohana southeast and two northern centres clearly separated. Use a dated inset key. Fit the whole island. Two small diamonds with offset leaders identify recovered centres. Use a faint southeastern halo for Rohana. Keep legend compact and direct. | Replace occupation markers with recovery markers in place. | Vijayabahu · c. 1070 | C21 | Return to the start of the reign. Preserve commercial links outside the political key. | REF02 · illustrated atlas",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH052": {
+      "frames": 108,
+      "asset": "ART052",
+      "layers": [],
+      "caption": "while regional powers increasingly challenged the dynasty.",
+      "board": "N32 | Pressure inland | Through a shaded stand of trees, two distant groups occupy separate rises above a broad plain. Thin cream light over umber grass and cool lavender distance. Avoid buildings, emblematic clothing, diplomatic exchanges and staged confrontations. | Hold the open middle ground for the next change of century. | — | C21 | Composite of regional pressure. No named alliance or single battle. | REF01 · painted scene",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH053": {
+      "frames": 175,
+      "asset": "MAP053",
+      "layers": [],
+      "caption": "During the thirteenth century, the Pandyas of southern Tamil Nadu rose to prominence once again.",
+      "board": "N33 | The Pandyas return | Frame Madurai in the south and the Kaveri valley farther north. Separate regional focus from campaign direction. Mark Madurai and use a sage southern focus with a short detached northward chevron toward the valley. Leave space for rival powers without assigning frontiers. | Light the southern centre, then add a short northward chevron. | 13th century · Pandyas · Madurai | C22 | General direction only. Show no final boundary. | REF02 · illustrated atlas",
+      "motion": "still",
+      "transition": "fade",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH054": {
+      "frames": 94,
+      "asset": "ART054",
+      "layers": [],
+      "caption": "Their military victories, combined with internal struggles",
+      "board": "N34 | A shifting balance | Distant foot soldiers and riders advance across a dry field in side light. Open foreground cuts across their line. Warm side light breaks through chalk-grey dust. Keep gear silhouetted and the landscape unfortified. No choreographed victory, invented standard or casualties. | Push toward the centre of the column through light dust. | — | C22 | No invented victory tableau, precise formation or insignia. | REF01 · painted scene",
+      "motion": "push",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH055": {
+      "frames": 85,
+      "asset": "ART055",
+      "layers": [],
+      "caption": "and the growing independence of regional chiefs,",
+      "board": "N34 | Regional chiefs | High view of separate local gatherings under trees on opposite sides of a broad cultivated tract. Give both gatherings equal ochre light and small natural gestures. Avoid formal insignia or implying the two groups are meeting. | Keep both groups equally sharp and independent. | Regional chiefs | C22 | Conceptual pairing only. No meeting between named rivals. | REF01 · painted scene",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH056": {
+      "frames": 75,
+      "asset": "ART056",
+      "layers": [],
+      "caption": "steadily weakened Chola authority.",
+      "board": "N34 | Authority recedes | Shaded threshold at left frames a busy settlement in sunlight beyond, with no central royal figure. Echo the prologue’s court framing in reverse. Umber shade opens to a warm dusty lane. No ruler, abandoned capital, smoke or destruction. | Hold the threshold as an echo of the prologue. | — | C22 | Life continues. Avoid destruction imagery. | REF01 · painted scene",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH057": {
+      "frames": 159,
+      "asset": "ART057",
+      "layers": [],
+      "caption": "Around 1279, the last Imperial Chola ruler, Rajendra the Third,",
+      "board": "N35 | Rajendra III and the narrowing court | The final ruler remains fully visible on his throne as a reduced council gathers within an immense palace. Empty side bays echo the crowded opening image. | Keep the king prominent through the date cue and let the shadowed bays suggest the change in scale. | Around 1279 · Rajendra III | C23 | The reduced gathering is a visual metaphor for waning authority. Around 1279 is approximate. No documented last audience, death or abandonment is claimed. | CH001 painterly reference · B01 R2",
+      "motion": "push",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH058": {
+      "frames": 69,
+      "asset": "ART058",
+      "layers": [],
+      "caption": "disappeared from the historical record,",
+      "board": "N35 | Limits of the record | A stone edge passes out of raking light into a quiet blank margin. Keep the surface abstract. A restrained line of copper falls away into smokey violet. No person, chisel, erased words, architectural reconstruction or purported last inscription. | Hold the edge in shade without erasing anything. | — | C23 | No claim to show the final inscription. | REF01 · painted scene",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH059": {
+      "frames": 132,
+      "asset": "MAP059",
+      "layers": [],
+      "caption": "marking the end of the dynasty as an independent imperial power.",
+      "board": "N35 | End of imperial rule | Wide Kaveri basin with Thanjavur and Madurai as place labels only. No coloured state polygons. Return to neutral parchment. Two equal place markers and river line remain. Date strip ends in a soft band. No political polygon, disappearance effect or final battlefield. | Let the editorial period label recede. Keep both cities visible. | End of independent Chola rule · c. 1279 | C23 | No single terminal frontier, population disappearance or precise succession date. | REF02 · illustrated atlas",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH060": {
+      "frames": 191,
+      "asset": "ART060",
+      "layers": [],
+      "caption": "The Chola Empire had fallen, but its legacy endured through magnificent temples,",
+      "board": "N36 | A living temple | New courtyard angle across a threshold toward a sunlit sanctuary. Visitors in the middle ground give scale. Capture the reference’s glowing stone and ember sky without copying its street. Use a present-day documented view. Preserve the tower profile and avoid imaginary extensions. | Hold the opening 25 frames through the sigh. Bring light onto the upper stone. | Thanjavur | C24 | Legacy view of surviving fabric. Later additions may appear only with evidence. | REF01 · painted scene",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH061": {
+      "frames": 90,
+      "asset": "ART061",
+      "layers": [],
+      "caption": "intricate bronze sculptures, inscriptions,",
+      "board": "N36 | Bronze and stone | Split study with a bronze flame detail left and a stone panel edge right, joined by the same grazing light. Use the same raking amber light on both objects while preserving the distinction between bronze and stone. No surrounding people or architecture, forged lettering or fused artefact. | Shift emphasis to the stone at 259.53 s with a tonal change. | — | C24 | Fresh detail studies. No invented inscription or composite presented as one object. | REF01 · painted scene",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH062": {
+      "frames": 99,
+      "asset": "ART062",
+      "layers": [],
+      "caption": "irrigation systems and maritime connections.",
+      "board": "N36 | River and sea | Overhead river channel occupies the left half. An independent open-water vignette with tiny sails occupies the right. Lay a slender parchment divide between teal and muted blue. Honey reflections link the colours only. No visible crew, port structures or physical join between waterways. | Light the second panel at 262.08 s on maritime connections. | — | C24 | Separate vignettes. No suggested direct canal to an overseas port. | REF01 · painted scene",
+      "motion": "still",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    },
+    "CH063": {
+      "frames": 148,
+      "asset": "ART063",
+      "layers": [],
+      "caption": "Its history remains one of the most remarkable chapters in the history of southern India.",
+      "board": "N37 | The river remains | Across a shaded bank, evening light follows a broad river toward a distant Tamil skyline. Reverse the opening balance of land and sky. Let the last copper highlight dissolve into cool water. No identifiable historical monument, posed ruler, oversized sun or end card. | End on the glint at centre. Keep the last frame clean through the recorded tail. | — | C24 | New landscape, no claim that the skyline is an ancient reconstruction. | REF01 · painted scene",
+      "motion": "push",
+      "transition": "cut",
+      "trim": 0,
+      "engine": "local"
+    }
+  },
+  "order": [
+    "CH001",
+    "CH002",
+    "CH003",
+    "CH004",
+    "CH005",
+    "CH006",
+    "CH007",
+    "CH008",
+    "CH009",
+    "CH010",
+    "CH011",
+    "CH012",
+    "CH013",
+    "CH014",
+    "CH015",
+    "CH016",
+    "CH017",
+    "CH018",
+    "CH019",
+    "CH020",
+    "CH021",
+    "CH022",
+    "CH023",
+    "CH024",
+    "CH025",
+    "CH026",
+    "CH027",
+    "CH028",
+    "CH029",
+    "CH030",
+    "CH031",
+    "CH032",
+    "CH033",
+    "CH034",
+    "CH035",
+    "CH036",
+    "CH037",
+    "CH038",
+    "CH039",
+    "CH040",
+    "CH041",
+    "CH042",
+    "CH043",
+    "CH044",
+    "CH045",
+    "CH046",
+    "CH047",
+    "CH048",
+    "CH049",
+    "CH050",
+    "CH051",
+    "CH052",
+    "CH053",
+    "CH054",
+    "CH055",
+    "CH056",
+    "CH057",
+    "CH058",
+    "CH059",
+    "CH060",
+    "CH061",
+    "CH062",
+    "CH063"
+  ],
+  "editorial": {
+    "hook": "More than two thousand years ago, in southern India, a dynasty emerged whose name would become associated with powerful kings, magnificent temples and one of the greatest maritime powers in Indian history: the Cholas.",
+    "structure": "The early Cholas / Thanjavur and the setback at Takkolam / Rajaraja and the great temple / Rajendra across land and sea / Fields, temples and bronze / Rival powers and recovery / The Pandyas and the Chola legacy",
+    "script": "[thoughtful] # The Chola Empire — From Early Kings to Its Fall [short pause] More than two thousand years ago, in southern India, a dynasty emerged whose name would become associated with powerful kings, magnificent temples and one of the greatest maritime powers in Indian history: the Cholas. [short pause] The Cholas are mentioned in the third-century BCE inscriptions of Emperor Ashoka. Later, ancient Sangam literature remembers early Chola rulers, including the famous Karikala, traditionally associated with the construction of the Kallanai, one of India's earliest surviving water-regulation structures, across the Kaveri River. [thoughtful] However, the ancient Cholas and the later Imperial Chola dynasty belonged to different historical periods, and the exact connection between their ruling families remains uncertain. [short pause] Around the ninth century CE, the Cholas rose to power again. Vijayalaya captured Thanjavur and established the foundation of the Imperial Chola dynasty. His successors expanded their kingdom. Aditya the First defeated the Pallavas, while Parantaka the First conquered Madurai and extended Chola influence across much of Tamil country. But the dynasty suffered a major setback in 949, when the Rashtrakutas defeated the Cholas at the Battle of Takkolam. Their expansion slowed, and their power weakened. [short pause] The turning point came in 985, when Rajaraja the First ascended the throne. Under his leadership, the Cholas became one of the most powerful kingdoms in South Asia. His campaigns expanded their territory across southern India and into northern Sri Lanka. He strengthened the administration, reorganised the kingdom's resources and supported temple construction on an extraordinary scale. [thoughtful] His greatest architectural achievement was the Brihadisvara Temple at Thanjavur, an enormous stone temple that demonstrated the wealth, engineering and artistic ambition of the Chola state. [short pause] His son, Rajendra the First, continued this expansion. His armies campaigned across the Indian subcontinent, reaching the Ganges in northern India. To commemorate this achievement, he founded a new capital called Gangaikonda Cholapuram. [excited] Rajendra also launched a remarkable naval expedition across the Bay of Bengal against Srivijaya, a powerful maritime kingdom controlling important trading networks in Southeast Asia. These campaigns demonstrated the Cholas' ability to project military power far beyond the Indian mainland. [short pause] At its height, Chola influence extended across much of southern India, Sri Lanka and important maritime connections throughout the Indian Ocean and Southeast Asia. [thoughtful] But the Chola Empire was more than a military power. Agriculture depended heavily on irrigation, particularly along the Kaveri River. Temples became important centres of worship, economic activity and landholding. Inscriptions recorded royal grants, taxation and village administration. Merchant guilds connected South Indian ports with distant markets, while Chola bronze sculptures, especially images of Shiva Nataraja, became celebrated masterpieces of Indian art. [sighs] After Rajendra the First, successive rulers struggled to maintain the empire's enormous influence. The Cholas fought repeated wars with the Western Chalukyas, while resistance grew in territories under their control. [short pause] In 1070, Kulottunga the First came to power and restored considerable stability. His reign strengthened administration and trade, but the empire gradually lost some of its earlier territorial control. Sri Lanka became independent from Chola rule, while regional powers increasingly challenged the dynasty. [thoughtful] During the thirteenth century, the Pandyas of southern Tamil Nadu rose to prominence once again. Their military victories, combined with internal struggles and the growing independence of regional chiefs, steadily weakened Chola authority. [short pause] Around 1279, the last Imperial Chola ruler, Rajendra the Third, disappeared from the historical record, marking the end of the dynasty as an independent imperial power. [sighs] The Chola Empire had fallen, but its legacy endured through magnificent temples, intricate bronze sculptures, inscriptions, irrigation systems and maritime connections. Its history remains one of the most remarkable chapters in the history of southern India.",
+    "narration": "The Chola Empire — From Early Kings to Its Fall More than two thousand years ago, in southern India, a dynasty emerged whose name would become associated with powerful kings, magnificent temples and one of the greatest maritime powers in Indian history: the Cholas. The Cholas are mentioned in the third-century BCE inscriptions of Emperor Ashoka. Later, ancient Sangam literature remembers early Chola rulers, including the famous Karikala, traditionally associated with the construction of the Kallanai, one of India's earliest surviving water-regulation structures, across the Kaveri River. However, the ancient Cholas and the later Imperial Chola dynasty belonged to different historical periods, and the exact connection between their ruling families remains uncertain. Around the ninth century CE, the Cholas rose to power again. Vijayalaya captured Thanjavur and established the foundation of the Imperial Chola dynasty. His successors expanded their kingdom. Aditya the First defeated the Pallavas, while Parantaka the First conquered Madurai and extended Chola influence across much of Tamil country. But the dynasty suffered a major setback in 949, when the Rashtrakutas defeated the Cholas at the Battle of Takkolam. Their expansion slowed, and their power weakened. The turning point came in 985, when Rajaraja the First ascended the throne. Under his leadership, the Cholas became one of the most powerful kingdoms in South Asia. His campaigns expanded their territory across southern India and into northern Sri Lanka. He strengthened the administration, reorganised the kingdom's resources and supported temple construction on an extraordinary scale. His greatest architectural achievement was the Brihadisvara Temple at Thanjavur, an enormous stone temple that demonstrated the wealth, engineering and artistic ambition of the Chola state. His son, Rajendra the First, continued this expansion. His armies campaigned across the Indian subcontinent, reaching the Ganges in northern India. To commemorate this achievement, he founded a new capital called Gangaikonda Cholapuram. Rajendra also launched a remarkable naval expedition across the Bay of Bengal against Srivijaya, a powerful maritime kingdom controlling important trading networks in Southeast Asia. These campaigns demonstrated the Cholas' ability to project military power far beyond the Indian mainland. At its height, Chola influence extended across much of southern India, Sri Lanka and important maritime connections throughout the Indian Ocean and Southeast Asia. But the Chola Empire was more than a military power. Agriculture depended heavily on irrigation, particularly along the Kaveri River. Temples became important centres of worship, economic activity and landholding. Inscriptions recorded royal grants, taxation and village administration. Merchant guilds connected South Indian ports with distant markets, while Chola bronze sculptures, especially images of Shiva Nataraja, became celebrated masterpieces of Indian art. After Rajendra the First, successive rulers struggled to maintain the empire's enormous influence. The Cholas fought repeated wars with the Western Chalukyas, while resistance grew in territories under their control. In 1070, Kulottunga the First came to power and restored considerable stability. His reign strengthened administration and trade, but the empire gradually lost some of its earlier territorial control. Sri Lanka became independent from Chola rule, while regional powers increasingly challenged the dynasty. During the thirteenth century, the Pandyas of southern Tamil Nadu rose to prominence once again. Their military victories, combined with internal struggles and the growing independence of regional chiefs, steadily weakened Chola authority. Around 1279, the last Imperial Chola ruler, Rajendra the Third, disappeared from the historical record, marking the end of the dynasty as an independent imperial power. The Chola Empire had fallen, but its legacy endured through magnificent temples, intricate bronze sculptures, inscriptions, irrigation systems and maritime connections. Its history remains one of the most remarkable chapters in the history of southern India."
+  },
+  "assets": {
+    "narration": {
+      "file": "assets/60eec48d2fe370f6c80b8b4eb1b2d74c9cb9014b756effe1cb5c9801d93c79a5.mp3",
+      "sha256": "60eec48d2fe370f6c80b8b4eb1b2d74c9cb9014b756effe1cb5c9801d93c79a5",
+      "source": "User supplied ElevenLabs Bunty MP3",
+      "provider": "local",
+      "rights": "Pending owner verification",
+      "scope": "unknown",
+      "state": "draft"
+    },
+    "ART001": {
+      "file": "assets/71dddad8c3e07695755ebf6e136a90be2bc6a534faf5d9c27eaded02b589f056.png",
+      "sha256": "71dddad8c3e07695755ebf6e136a90be2bc6a534faf5d9c27eaded02b589f056",
+      "source": "User supplied approved CH001 clipboard PNG",
+      "provider": "Google Nano Banana",
+      "rights": "User approved visual benchmark. Distribution rights unverified",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "MAP002": {
+      "file": "assets/f8eb3ac8277c6bf624f97e6d1a38eab30877100a0cf8d93e100b518acf9e696c.png",
+      "sha256": "f8eb3ac8277c6bf624f97e6d1a38eab30877100a0cf8d93e100b518acf9e696c",
+      "source": "Chola Atlas D1 · CH002 · C01",
+      "provider": "QGIS MCP + Python",
+      "rights": "Natural Earth public domain. Original atlas design. See production/geo/SOURCES.md. Owner review pending.",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "MAP012": {
+      "file": "assets/484b9ef483da07c048f28a0360a3bb7d8e46e0ed8f2c00ee7b0da4310187219c.png",
+      "sha256": "484b9ef483da07c048f28a0360a3bb7d8e46e0ed8f2c00ee7b0da4310187219c",
+      "source": "Chola Atlas D1 · CH012 · C05",
+      "provider": "QGIS MCP + Python",
+      "rights": "Natural Earth public domain. Original atlas design. See production/geo/SOURCES.md. Owner review pending.",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "MAP015": {
+      "file": "assets/ab1814d1e8219f7621c3d285e1672380324db323c1251c72ba6a71d2e170af9c.png",
+      "sha256": "ab1814d1e8219f7621c3d285e1672380324db323c1251c72ba6a71d2e170af9c",
+      "source": "Chola Atlas D1 · CH015 · C06",
+      "provider": "QGIS MCP + Python",
+      "rights": "Natural Earth public domain. Original atlas design. See production/geo/SOURCES.md. Owner review pending.",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "MAP016": {
+      "file": "assets/b8e639f60380437ec8b8ee2ade20eb34966550a601cbf2c0aaddeedca34bf7e6.png",
+      "sha256": "b8e639f60380437ec8b8ee2ade20eb34966550a601cbf2c0aaddeedca34bf7e6",
+      "source": "Chola Atlas D1 · CH016 · C06",
+      "provider": "QGIS MCP + Python",
+      "rights": "Natural Earth public domain. Original atlas design. See production/geo/SOURCES.md. Owner review pending.",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "MAP018": {
+      "file": "assets/ebebf5047f15e15ac7bbb8591ad9d038e856485454182b3688ad33f64fdc7f8f.png",
+      "sha256": "ebebf5047f15e15ac7bbb8591ad9d038e856485454182b3688ad33f64fdc7f8f",
+      "source": "Chola Atlas D1 · CH018 · C07",
+      "provider": "QGIS MCP + Python",
+      "rights": "Natural Earth public domain. Original atlas design. See production/geo/SOURCES.md. Owner review pending.",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "MAP022": {
+      "file": "assets/c8d00f3057aa34d749399aea8000352d446348c0c5e0a65c2d99753a7a3a5cf8.png",
+      "sha256": "c8d00f3057aa34d749399aea8000352d446348c0c5e0a65c2d99753a7a3a5cf8",
+      "source": "Chola Atlas D1 · CH022 · C08",
+      "provider": "QGIS MCP + Python",
+      "rights": "Natural Earth public domain. Original atlas design. See production/geo/SOURCES.md. Owner review pending.",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "MAP029": {
+      "file": "assets/634ed7224ef1b710b3538123bdf8fcea8a4e3579dc77055dc74f10c39415df4e.png",
+      "sha256": "634ed7224ef1b710b3538123bdf8fcea8a4e3579dc77055dc74f10c39415df4e",
+      "source": "Chola Atlas D1 · CH029 · C11",
+      "provider": "QGIS MCP + Python",
+      "rights": "Natural Earth public domain. Original atlas design. See production/geo/SOURCES.md. Owner review pending.",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "MAP032": {
+      "file": "assets/9ebf4421449ececf62b799d646f7ac90d281d65dee7e33f8f1719199f5ed994f.png",
+      "sha256": "9ebf4421449ececf62b799d646f7ac90d281d65dee7e33f8f1719199f5ed994f",
+      "source": "Chola Atlas D1 · CH032 · C13",
+      "provider": "QGIS MCP + Python",
+      "rights": "Natural Earth public domain. Original atlas design. See production/geo/SOURCES.md. Owner review pending.",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "MAP035": {
+      "file": "assets/e679fcdf110bfcf84c94cda6f3cc85b591c31f723d68f041b7228efcb113887e.png",
+      "sha256": "e679fcdf110bfcf84c94cda6f3cc85b591c31f723d68f041b7228efcb113887e",
+      "source": "Chola Atlas D1 · CH035 · C14",
+      "provider": "QGIS MCP + Python",
+      "rights": "Natural Earth public domain. Original atlas design. See production/geo/SOURCES.md. Owner review pending.",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "MAP036": {
+      "file": "assets/77b58532f7e02243f5c73957913b647261c68ea4ad2f5ee3a73e09abf4364971.png",
+      "sha256": "77b58532f7e02243f5c73957913b647261c68ea4ad2f5ee3a73e09abf4364971",
+      "source": "Chola Atlas D1 · CH036 · C14",
+      "provider": "QGIS MCP + Python",
+      "rights": "Natural Earth public domain. Original atlas design. See production/geo/SOURCES.md. Owner review pending.",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "MAP046": {
+      "file": "assets/5e14fda5ea228cfc7929e699f845734943f4b7233ca23afa5bd62abbe1c87c8d.png",
+      "sha256": "5e14fda5ea228cfc7929e699f845734943f4b7233ca23afa5bd62abbe1c87c8d",
+      "source": "Chola Atlas D1 · CH046 · C19",
+      "provider": "QGIS MCP + Python",
+      "rights": "Natural Earth public domain. Original atlas design. See production/geo/SOURCES.md. Owner review pending.",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "MAP050": {
+      "file": "assets/012834387522d585bd5be2c258a24551871c39517d2066a6aa755106dca8f49b.png",
+      "sha256": "012834387522d585bd5be2c258a24551871c39517d2066a6aa755106dca8f49b",
+      "source": "Chola Atlas D1 · CH050 · C20",
+      "provider": "QGIS MCP + Python",
+      "rights": "Natural Earth public domain. Original atlas design. See production/geo/SOURCES.md. Owner review pending.",
+      "scope": "unknown",
+      "state": "draft"
+    },
+    "MAP051": {
+      "file": "assets/62b38780ca3743e121ed586da7b9ef41e0454ede692d1cedc708f99cc3d6af99.png",
+      "sha256": "62b38780ca3743e121ed586da7b9ef41e0454ede692d1cedc708f99cc3d6af99",
+      "source": "Chola Atlas D1 · CH051 · C21",
+      "provider": "QGIS MCP + Python",
+      "rights": "Natural Earth public domain. Original atlas design. See production/geo/SOURCES.md. Owner review pending.",
+      "scope": "unknown",
+      "state": "draft"
+    },
+    "MAP053": {
+      "file": "assets/22de18f79f963d77f2b5074686d8272d51a71f72e9f2534b53944b5e0cf61a42.png",
+      "sha256": "22de18f79f963d77f2b5074686d8272d51a71f72e9f2534b53944b5e0cf61a42",
+      "source": "Chola Atlas D1 · CH053 · C22",
+      "provider": "QGIS MCP + Python",
+      "rights": "Natural Earth public domain. Original atlas design. See production/geo/SOURCES.md. Owner review pending.",
+      "scope": "unknown",
+      "state": "draft"
+    },
+    "MAP059": {
+      "file": "assets/8544c83d726c1326839ecddc54f3881c89a04250fe376aed486c66fdd7d13ed5.png",
+      "sha256": "8544c83d726c1326839ecddc54f3881c89a04250fe376aed486c66fdd7d13ed5",
+      "source": "Chola Atlas D1 · CH059 · C23",
+      "provider": "QGIS MCP + Python",
+      "rights": "Natural Earth public domain. Original atlas design. See production/geo/SOURCES.md. Owner review pending.",
+      "scope": "unknown",
+      "state": "draft"
+    },
+    "ART054": {
+      "file": "assets/8b3bba5a712484e7f6eb630d3c6f828515cf44f15c6f29744559512a573ff4ae.png",
+      "sha256": "8b3bba5a712484e7f6eb630d3c6f828515cf44f15c6f29744559512a573ff4ae",
+      "source": "User delivery CH_054.png via production/nano/intake_03/CH054_ART054.png preserved at production/nano/originals/CH054_ART054_v01.png",
+      "provider": "Google Nano Banana via user",
+      "rights": "Owner clearance pending",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "ART003": {
+      "file": "assets/5c55f231f10cd8878ed69213424687cc03310722b06e2eb4bd14af75f6fad8af.jpg",
+      "sha256": "5c55f231f10cd8878ed69213424687cc03310722b06e2eb4bd14af75f6fad8af",
+      "source": "User delivery CH_003.jpg via production/nano/intake_01/CH003_ART003.jpg preserved at production/nano/originals/CH003_ART003_v01.jpg",
+      "provider": "Google Nano Banana via user",
+      "rights": "Owner clearance pending",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "ART004": {
+      "file": "assets/111b5194ea3b028e6fc192276d9c4d025381ad50388561559c297df134707dc4.png",
+      "sha256": "111b5194ea3b028e6fc192276d9c4d025381ad50388561559c297df134707dc4",
+      "source": "User delivery CH_04.png via production/nano/intake_01/CH004_ART004.png preserved at production/nano/originals/CH004_ART004_v01.png",
+      "provider": "Google Nano Banana via user",
+      "rights": "Owner clearance pending",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "ART005": {
+      "file": "assets/5cfcd3e31efa52d7b481b945cfc581f815ed0e9b76cf5e9fafb33d260ae0295d.jpg",
+      "sha256": "5cfcd3e31efa52d7b481b945cfc581f815ed0e9b76cf5e9fafb33d260ae0295d",
+      "source": "User delivery CH_05.jpg via production/nano/intake_01/CH005_ART005.jpg preserved at production/nano/originals/CH005_ART005_v01.jpg",
+      "provider": "Google Nano Banana via user",
+      "rights": "Owner clearance pending",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "ART006": {
+      "file": "assets/02d23cfc6bfb2ec38025b1de6f4f08c4b5d98e6d1e27e0048a715967b9a16c72.png",
+      "sha256": "02d23cfc6bfb2ec38025b1de6f4f08c4b5d98e6d1e27e0048a715967b9a16c72",
+      "source": "User delivery CH_006.png via production/nano/intake_02/CH006_ART006.png preserved at production/nano/originals/CH006_ART006_v01.png",
+      "provider": "Google Nano Banana via user",
+      "rights": "Owner clearance pending",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "ART007": {
+      "file": "assets/4347347712d23b3a81eae66335c2e247103243927d37eadf91bcc47314d458ac.png",
+      "sha256": "4347347712d23b3a81eae66335c2e247103243927d37eadf91bcc47314d458ac",
+      "source": "User delivery CH_007.png via production/nano/intake_02/CH007_ART007.png preserved at production/nano/originals/CH007_ART007_v01.png",
+      "provider": "Google Nano Banana via user",
+      "rights": "Owner clearance pending",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "ART008": {
+      "file": "assets/f6bd5a5bb169f1b84201d8144370b9e70cc62cbfaa1b5ad453ae6a321f89bad3.jpg",
+      "sha256": "f6bd5a5bb169f1b84201d8144370b9e70cc62cbfaa1b5ad453ae6a321f89bad3",
+      "source": "User delivery CH_008.jpg via production/nano/intake_01/CH008_ART008.jpg preserved at production/nano/originals/CH008_ART008_v01.jpg",
+      "provider": "Google Nano Banana via user",
+      "rights": "Owner clearance pending",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "ART009": {
+      "file": "assets/310efa58b0c5218433a90c4f3540157f06603ccdce1f12bf099e18b4c1750118.png",
+      "sha256": "310efa58b0c5218433a90c4f3540157f06603ccdce1f12bf099e18b4c1750118",
+      "source": "User delivery CH_09.png via production/nano/intake_01/CH009_ART009.png preserved at production/nano/originals/CH009_ART009_v01.png",
+      "provider": "Google Nano Banana via user",
+      "rights": "Owner clearance pending",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "ART010": {
+      "file": "assets/699acc7570b5a5149ce7471cd61881b2d8209af025164f163c0e71f649e3802b.jpg",
+      "sha256": "699acc7570b5a5149ce7471cd61881b2d8209af025164f163c0e71f649e3802b",
+      "source": "User delivery CH_010.jpg via production/nano/intake_01/CH010_ART010.jpg preserved at production/nano/originals/CH010_ART010_v01.jpg",
+      "provider": "Google Nano Banana via user",
+      "rights": "Owner clearance pending",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "ART011": {
+      "file": "assets/8de184b27aa3fea86f1d6b7b6f27d49b34b9516eec37207bcb0129c5859d58db.jpg",
+      "sha256": "8de184b27aa3fea86f1d6b7b6f27d49b34b9516eec37207bcb0129c5859d58db",
+      "source": "User delivery CH_011.jpg via production/nano/intake_01/CH011_ART011.jpg preserved at production/nano/originals/CH011_ART011_v01.jpg",
+      "provider": "Google Nano Banana via user",
+      "rights": "Owner clearance pending",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "ART013": {
+      "file": "assets/78f40c249b5d78299b12058ce8cc2a1c2b769e38077ffdc29e195cc1f86c2923.jpg",
+      "sha256": "78f40c249b5d78299b12058ce8cc2a1c2b769e38077ffdc29e195cc1f86c2923",
+      "source": "User delivery CH_013.jpg via production/nano/intake_01/CH013_ART013.jpg preserved at production/nano/originals/CH013_ART013_v01.jpg",
+      "provider": "Google Nano Banana via user",
+      "rights": "Owner clearance pending",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "ART014": {
+      "file": "assets/d822d3912aea60d610deda7986ea743159d5eb7f665cdd6b7bb28752cae27671.jpg",
+      "sha256": "d822d3912aea60d610deda7986ea743159d5eb7f665cdd6b7bb28752cae27671",
+      "source": "User delivery CH_014.jpg via production/nano/intake_01/CH014_ART014.jpg preserved at production/nano/originals/CH014_ART014_v01.jpg",
+      "provider": "Google Nano Banana via user",
+      "rights": "Owner clearance pending",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "ART017": {
+      "file": "assets/264c339ad9e2192f44abc13d438d3f2dd84ef2ca89f662195dba9f3907155d2d.jpg",
+      "sha256": "264c339ad9e2192f44abc13d438d3f2dd84ef2ca89f662195dba9f3907155d2d",
+      "source": "User delivery CH_017.jpg via production/nano/intake_02/CH017_ART017.jpg preserved at production/nano/originals/CH017_ART017_v01.jpg",
+      "provider": "Google Nano Banana via user",
+      "rights": "Owner clearance pending",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "ART019": {
+      "file": "assets/ad3c96c36296c6dea1d9673dc9eddf7a695bc5b3dbe09701f02d6975d792e802.jpg",
+      "sha256": "ad3c96c36296c6dea1d9673dc9eddf7a695bc5b3dbe09701f02d6975d792e802",
+      "source": "User delivery CH_019.jpg via production/nano/intake_01/CH019_ART019.jpg preserved at production/nano/originals/CH019_ART019_v01.jpg",
+      "provider": "Google Nano Banana via user",
+      "rights": "Owner clearance pending",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "ART020": {
+      "file": "assets/a5820755045cad2d79a8cd1884325d7d677f739585f14fce909e75d6a44475da.jpg",
+      "sha256": "a5820755045cad2d79a8cd1884325d7d677f739585f14fce909e75d6a44475da",
+      "source": "User delivery CH_020.jpg via production/nano/intake_01/CH020_ART020.jpg preserved at production/nano/originals/CH020_ART020_v01.jpg",
+      "provider": "Google Nano Banana via user",
+      "rights": "Owner clearance pending",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "ART021": {
+      "file": "assets/29cef383553e73f33e3da868974b37ae97eccd9248d913064b49aac2525299b4.png",
+      "sha256": "29cef383553e73f33e3da868974b37ae97eccd9248d913064b49aac2525299b4",
+      "source": "User delivery CH_021.png via production/nano/intake_02/CH021_ART021.png preserved at production/nano/originals/CH021_ART021_v01.png",
+      "provider": "Google Nano Banana via user",
+      "rights": "Owner clearance pending",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "ART023": {
+      "file": "assets/f9f465c59329f6838cd35a718f4a349919fbca1066edf84087da6b18edaa9633.jpg",
+      "sha256": "f9f465c59329f6838cd35a718f4a349919fbca1066edf84087da6b18edaa9633",
+      "source": "User delivery CH_023.jpg via production/nano/intake_01/CH023_ART023.jpg preserved at production/nano/originals/CH023_ART023_v01.jpg",
+      "provider": "Google Nano Banana via user",
+      "rights": "Owner clearance pending",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "ART024": {
+      "file": "assets/c356702c8ff7c6ed529a7509d26d0789e70f7e01ba6a96e44cae83da04c03557.jpg",
+      "sha256": "c356702c8ff7c6ed529a7509d26d0789e70f7e01ba6a96e44cae83da04c03557",
+      "source": "User delivery CH_024.png via production/nano/intake_01/CH024_ART024.jpg preserved at production/nano/originals/CH024_ART024_v01.jpg",
+      "provider": "Google Nano Banana via user",
+      "rights": "Owner clearance pending",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "ART025": {
+      "file": "assets/0a1a3b3d670c34445493a1121f9899e83f1d2f5bee72b4e0bd036a7a339eb1f3.png",
+      "sha256": "0a1a3b3d670c34445493a1121f9899e83f1d2f5bee72b4e0bd036a7a339eb1f3",
+      "source": "User delivery CH_25.png via production/nano/intake_01/CH025_ART025.png preserved at production/nano/originals/CH025_ART025_v01.png",
+      "provider": "Google Nano Banana via user",
+      "rights": "Owner clearance pending",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "ART026": {
+      "file": "assets/ac4f33be5738c7448f3167b6c0a67bb9b427c355d0efadc0897d4646f540edc7.png",
+      "sha256": "ac4f33be5738c7448f3167b6c0a67bb9b427c355d0efadc0897d4646f540edc7",
+      "source": "User delivery CH_026.png via production/nano/intake_01/CH026_ART026.png preserved at production/nano/originals/CH026_ART026_v01.png",
+      "provider": "Google Nano Banana via user",
+      "rights": "Owner clearance pending",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "ART027": {
+      "file": "assets/fcd442ca3903323b1067202f8640d7f576e70d4363e7a1d1bcc3dc135307f462.png",
+      "sha256": "fcd442ca3903323b1067202f8640d7f576e70d4363e7a1d1bcc3dc135307f462",
+      "source": "User delivery CH_027.png via production/nano/intake_01/CH027_ART027.png preserved at production/nano/originals/CH027_ART027_v01.png",
+      "provider": "Google Nano Banana via user",
+      "rights": "Owner clearance pending",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "ART028": {
+      "file": "assets/afa81ad21e781d9d3cb509b4c3d05f96d72045206c35a7dd38cad0eb9cb27357.jpg",
+      "sha256": "afa81ad21e781d9d3cb509b4c3d05f96d72045206c35a7dd38cad0eb9cb27357",
+      "source": "User delivery CH_028.jpg via production/nano/intake_01/CH028_ART028.jpg preserved at production/nano/originals/CH028_ART028_v01.jpg",
+      "provider": "Google Nano Banana via user",
+      "rights": "Owner clearance pending",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "ART030": {
+      "file": "assets/f8780875d50d7fddb18ffa561e8b59734416dc95cb044995c6eeadb588186ad3.png",
+      "sha256": "f8780875d50d7fddb18ffa561e8b59734416dc95cb044995c6eeadb588186ad3",
+      "source": "User delivery CH_30.png via production/nano/intake_01/CH030_ART030.png preserved at production/nano/originals/CH030_ART030_v01.png",
+      "provider": "Google Nano Banana via user",
+      "rights": "Owner clearance pending",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "ART031": {
+      "file": "assets/1ab57770a1d8000dac00089b83171ed28383e4e3b3bff42cf924b22dd61dcb2d.jpg",
+      "sha256": "1ab57770a1d8000dac00089b83171ed28383e4e3b3bff42cf924b22dd61dcb2d",
+      "source": "User delivery CH_031.jpg via production/nano/intake_01/CH031_ART031.jpg preserved at production/nano/originals/CH031_ART031_v01.jpg",
+      "provider": "Google Nano Banana via user",
+      "rights": "Owner clearance pending",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "ART033": {
+      "file": "assets/ec2ab738e4acaf20b36f2b1ae9c5409ff3909aff2ef52c486e1caac173d779b9.jpg",
+      "sha256": "ec2ab738e4acaf20b36f2b1ae9c5409ff3909aff2ef52c486e1caac173d779b9",
+      "source": "User delivery CH_033.jpg via production/nano/intake_01/CH033_ART033.jpg preserved at production/nano/originals/CH033_ART033_v01.jpg",
+      "provider": "Google Nano Banana via user",
+      "rights": "Owner clearance pending",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "ART034": {
+      "file": "assets/56b510bd4cc8d0491d838443741372df5baf2b0cae8931c8e9967969a6eadb84.jpg",
+      "sha256": "56b510bd4cc8d0491d838443741372df5baf2b0cae8931c8e9967969a6eadb84",
+      "source": "User delivery CH_034.jpg via production/nano/intake_01/CH034_ART034.jpg preserved at production/nano/originals/CH034_ART034_v01.jpg",
+      "provider": "Google Nano Banana via user",
+      "rights": "Owner clearance pending",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "ART037": {
+      "file": "assets/0381db6ad8f6b5e2b8fea0e9f9c49d12bbeb99a64a954c076253cbc8927e2388.jpg",
+      "sha256": "0381db6ad8f6b5e2b8fea0e9f9c49d12bbeb99a64a954c076253cbc8927e2388",
+      "source": "User delivery CH_037.jpg via production/nano/intake_01/CH037_ART037.jpg preserved at production/nano/originals/CH037_ART037_v01.jpg",
+      "provider": "Google Nano Banana via user",
+      "rights": "Owner clearance pending",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "ART038": {
+      "file": "assets/f1d77a845f7185cbf466e065f47427201b75d23c9d30238f2f617caefcc438cd.jpg",
+      "sha256": "f1d77a845f7185cbf466e065f47427201b75d23c9d30238f2f617caefcc438cd",
+      "source": "User delivery CH_038.jpg via production/nano/intake_01/CH038_ART038.jpg preserved at production/nano/originals/CH038_ART038_v01.jpg",
+      "provider": "Google Nano Banana via user",
+      "rights": "Owner clearance pending",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "ART039": {
+      "file": "assets/9f9d94038084d0ae5ed41b08bdb8a27495888ffe7714bf0ca1583573e0e74e7e.png",
+      "sha256": "9f9d94038084d0ae5ed41b08bdb8a27495888ffe7714bf0ca1583573e0e74e7e",
+      "source": "User delivery CH_39.png via production/nano/intake_01/CH039_ART039.png preserved at production/nano/originals/CH039_ART039_v01.png",
+      "provider": "Google Nano Banana via user",
+      "rights": "Owner clearance pending",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "ART040": {
+      "file": "assets/79f86105f392223265a0ca218b7f252cab7265eb2e160f9ac0e9342843caaaf5.jpg",
+      "sha256": "79f86105f392223265a0ca218b7f252cab7265eb2e160f9ac0e9342843caaaf5",
+      "source": "User delivery CH_40.jpg via production/nano/intake_01/CH040_ART040.jpg preserved at production/nano/originals/CH040_ART040_v01.jpg",
+      "provider": "Google Nano Banana via user",
+      "rights": "Owner clearance pending",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "ART041": {
+      "file": "assets/00e1da7c1597a1d5ff1f81edbb6606f96e77ed543bce66055b8c81349a0b7780.png",
+      "sha256": "00e1da7c1597a1d5ff1f81edbb6606f96e77ed543bce66055b8c81349a0b7780",
+      "source": "User delivery CH_041.png via production/nano/intake_02/CH041_ART041.png preserved at production/nano/originals/CH041_ART041_v01.png",
+      "provider": "Google Nano Banana via user",
+      "rights": "Owner clearance pending",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "ART042": {
+      "file": "assets/0d21c8edb13c8ccede1d09f405ed8b20cd98ee745a3add0645dd42fb87f5ba6c.png",
+      "sha256": "0d21c8edb13c8ccede1d09f405ed8b20cd98ee745a3add0645dd42fb87f5ba6c",
+      "source": "User delivery CH_042.png via production/nano/intake_01/CH042_ART042.png preserved at production/nano/originals/CH042_ART042_v01.png",
+      "provider": "Google Nano Banana via user",
+      "rights": "Owner clearance pending",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "ART043": {
+      "file": "assets/133c7f3b825b69d70a03a17b12f6539dd86e12af667528285f9f158bbed7b945.png",
+      "sha256": "133c7f3b825b69d70a03a17b12f6539dd86e12af667528285f9f158bbed7b945",
+      "source": "User delivery CH_043.png via production/nano/intake_01/CH043_ART043.png preserved at production/nano/originals/CH043_ART043_v01.png",
+      "provider": "Google Nano Banana via user",
+      "rights": "Owner clearance pending",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "ART044": {
+      "file": "assets/22ce9c4f21ef8c312f24f8f3a4f69fe87edee9f2a7138fd2f060581e66c44316.png",
+      "sha256": "22ce9c4f21ef8c312f24f8f3a4f69fe87edee9f2a7138fd2f060581e66c44316",
+      "source": "User delivery CH_044.png via production/nano/intake_01/CH044_ART044.png preserved at production/nano/originals/CH044_ART044_v01.png",
+      "provider": "Google Nano Banana via user",
+      "rights": "Owner clearance pending",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "ART045": {
+      "file": "assets/b46a3edb1a17833130c78c3163d62e7c15dd3c6ef1d4315764991920ac21c30b.png",
+      "sha256": "b46a3edb1a17833130c78c3163d62e7c15dd3c6ef1d4315764991920ac21c30b",
+      "source": "User delivery CH_045.png via production/nano/intake_02/CH045_ART045.png preserved at production/nano/originals/CH045_ART045_v01.png",
+      "provider": "Google Nano Banana via user",
+      "rights": "Owner clearance pending",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "ART047": {
+      "file": "assets/0d13cf0c3c9ac62fd24c92e858be716412d6e6e73b72525d16d69ee15ecf1279.jpg",
+      "sha256": "0d13cf0c3c9ac62fd24c92e858be716412d6e6e73b72525d16d69ee15ecf1279",
+      "source": "User delivery CH_047.jpg via production/nano/intake_01/CH047_ART047.jpg preserved at production/nano/originals/CH047_ART047_v01.jpg",
+      "provider": "Google Nano Banana via user",
+      "rights": "Owner clearance pending",
+      "scope": "unknown",
+      "state": "approved"
+    },
+    "ART048": {
+      "file": "assets/108dc03fd6d85e8e567328bc54f91912021c9fd5a05b30ea26f4181159d06555.jpg",
+      "sha256": "108dc03fd6d85e8e567328bc54f91912021c9fd5a05b30ea26f4181159d06555",
+      "source": "User delivery CH_048.jpg via production/nano/intake_01/CH048_ART048.jpg preserved at production/nano/originals/CH048_ART048_v01.jpg",
+      "provider": "Google Nano Banana via user",
+      "rights": "Owner clearance pending",
+      "scope": "unknown",
+      "state": "draft"
+    }
+  },
+  "audio": {
+    "lead": {
+      "role": "voice",
+      "asset": "narration",
+      "anchor": "CH001",
+      "offset": 0,
+      "trim": 0,
+      "gain": 1
+    }
+  },
+  "decisions": {},
+  "qa": {},
+  "analytics": {
+    "metrics": {},
+    "lessons": ""
+  },
+  "publishing": {
+    "title": "",
+    "description": "",
+    "tags": [],
+    "thumbnail": "",
+    "disclosure": "pending",
+    "audience": "",
+    "visibility": "private",
+    "review": ""
+  },
+  "durationFrames": 8068
+}

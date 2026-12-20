@@ -1,0 +1,19 @@
+{
+  "sha256": "6348fb9ca7ff1b2701a67c8fb9bacbc52541a8d0598d59b07dccb8e8ecf66be9",
+  "movie_sha256": "1fdbeb8cc182d6fbaa9694f69e9e8280bd9f599951fc2a74c88e3389c42de3db",
+  "frames_decoded": 8068,
+  "frames_crosschecked": 138,
+  "max_error": 2.143,
+  "minimum_frame_peak": 19,
+  "caption_count": 102,
+  "max_cps": 19.83,
+  "compressed_audio": "SHA256=d13e1880ce295dd16234c930c7f8c310bbb193d76ec84f855080727f24a60cd5",
+  "sample_count": 11859840,
+  "pcm_identical": true,
+  "total_shots": 63,
+  "map_count": 15,
+  "chapter_count": 7,
+  "segment_count": 37,
+  "timings_exact": true,
+  "originals_locked": true
+}

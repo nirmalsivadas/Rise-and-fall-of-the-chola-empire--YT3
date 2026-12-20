@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "id": "pc8311e9f531944d0be3e568ff8ea1062",
+  "revision": 1,
+  "history": [
+    {
+      "time": "2026-12-18T19:20:39.700504+00:00",
+      "event": "created"
+    }
+  ],
+  "topic": "The Chola Empire — From Early Kings to Its Fall",
+  "audience": "General YouTube viewers interested in South Asian history",
+  "platform": "YouTube",
+  "style": "Magadha and Indus Valley hand-painted historical illustration and illustrated atlas",
+  "profile": {
+    "width": 1920,
+    "height": 1080,
+    "aspect": "16:9",
+    "fps": 30,
+    "renderer": "ffmpeg",
+    "crf": 18
+  },
+  "privateTest": false,
+  "sources": {},
+  "claims": {},
+  "shots": {},
+  "order": [],
+  "editorial": {
+    "hook": "",
+    "structure": "",
+    "script": "",
+    "narration": ""
+  },
+  "assets": {},
+  "audio": {},
+  "decisions": {},
+  "qa": {},
+  "analytics": {
+    "metrics": {},
+    "lessons": ""
+  },
+  "publishing": {
+    "title": "",
+    "description": "",
+    "tags": [],
+    "thumbnail": "",
+    "disclosure": "pending",
+    "audience": "",
+    "visibility": "private",
+    "review": ""
+  },
+  "durationFrames": 0
+}

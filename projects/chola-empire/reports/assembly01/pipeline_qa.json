@@ -1,0 +1,21 @@
+{
+  "file": "CHOLA_PRELIMINARY_6348fb9c.mp4",
+  "sha256": "1fdbeb8cc182d6fbaa9694f69e9e8280bd9f599951fc2a74c88e3389c42de3db",
+  "checks": {
+    "size": true,
+    "aspect": true,
+    "fps": true,
+    "frames": true,
+    "duration": true,
+    "sync": true,
+    "black": true,
+    "peak": true,
+    "audible": true,
+    "decode": true
+  },
+  "black": [],
+  "peakDb": "-2.176128",
+  "seconds": "268.933333",
+  "frames": "8068",
+  "passed": true
+}

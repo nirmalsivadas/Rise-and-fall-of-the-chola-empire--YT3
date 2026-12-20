@@ -1,0 +1,2119 @@
+{
+  "output": "outputs/CHOLA_PRELIMINARY_6348fb9c.mp4",
+  "revision": 24,
+  "key": "6348fb9ca7ff1b2701a67c8fb9bacbc52541a8d0598d59b07dccb8e8ecf66be9",
+  "shots": {
+    "001": {
+      "sid": "CH001",
+      "kind": "Illustration",
+      "asset": "ART001",
+      "chapter": "K01",
+      "chapter_title": "The early Cholas",
+      "start": 0,
+      "end": 137,
+      "title": "First light",
+      "caption": "The Chola Empire — From Early Kings to Its Fall",
+      "motion": "still",
+      "entry": "fade",
+      "overlay": "The Chola Empire — From Early Kings to Its Fall",
+      "card": null,
+      "source_hash": "71dddad8c3e07695755ebf6e136a90be2bc6a534faf5d9c27eaded02b589f056",
+      "cues": [
+        [
+          0,
+          137,
+          [
+            "The Chola Empire —",
+            "From Early Kings to Its Fall"
+          ]
+        ]
+      ]
+    },
+    "002": {
+      "sid": "CH002",
+      "kind": "Map",
+      "asset": "MAP002",
+      "chapter": "K01",
+      "chapter_title": "The early Cholas",
+      "start": 137,
+      "end": 232,
+      "title": "Southern India",
+      "caption": "More than two thousand years ago, in southern India,",
+      "motion": "still",
+      "entry": "cut",
+      "overlay": "Southern India · Kaveri",
+      "card": null,
+      "source_hash": "f8eb3ac8277c6bf624f97e6d1a38eab30877100a0cf8d93e100b518acf9e696c",
+      "cues": [
+        [
+          137,
+          232,
+          [
+            "More than two thousand years",
+            "ago, in southern India,"
+          ]
+        ]
+      ]
+    },
+    "003": {
+      "sid": "CH003",
+      "kind": "Placeholder",
+      "asset": "ART003",
+      "chapter": "K01",
+      "chapter_title": "The early Cholas",
+      "start": 232,
+      "end": 372,
+      "title": "The imperial court",
+      "caption": "a dynasty emerged whose name would become associated with powerful kings,",
+      "motion": "push",
+      "entry": "cut",
+      "overlay": "Across the centuries",
+      "card": [
+        "The imperial court",
+        "Across the centuries"
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          232,
+          274,
+          [
+            "a dynasty emerged"
+          ]
+        ],
+        [
+          274,
+          372,
+          [
+            "whose name would become",
+            "associated with powerful kings,"
+          ]
+        ]
+      ]
+    },
+    "004": {
+      "sid": "CH004",
+      "kind": "Placeholder",
+      "asset": "ART004",
+      "chapter": "K01",
+      "chapter_title": "The early Cholas",
+      "start": 372,
+      "end": 420,
+      "title": "Stone in sunlight",
+      "caption": "magnificent temples",
+      "motion": "still",
+      "entry": "cut",
+      "overlay": "—",
+      "card": [
+        "Temple architecture",
+        ""
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          372,
+          420,
+          [
+            "magnificent temples"
+          ]
+        ]
+      ]
+    },
+    "005": {
+      "sid": "CH005",
+      "kind": "Placeholder",
+      "asset": "ART005",
+      "chapter": "K01",
+      "chapter_title": "The early Cholas",
+      "start": 420,
+      "end": 571,
+      "title": "Out to sea",
+      "caption": "and one of the greatest maritime powers in Indian history: the Cholas.",
+      "motion": "push",
+      "entry": "cut",
+      "overlay": "—",
+      "card": [
+        "The Cholas at sea",
+        ""
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          420,
+          493,
+          [
+            "and one of the greatest maritime powers"
+          ]
+        ],
+        [
+          493,
+          571,
+          [
+            "in Indian history: the Cholas."
+          ]
+        ]
+      ]
+    },
+    "006": {
+      "sid": "CH006",
+      "kind": "Placeholder",
+      "asset": "ART006",
+      "chapter": "K01",
+      "chapter_title": "The early Cholas",
+      "start": 571,
+      "end": 733,
+      "title": "The written name",
+      "caption": "The Cholas are mentioned in the third-century BCE inscriptions of Emperor Ashoka.",
+      "motion": "still",
+      "entry": "cut",
+      "overlay": "Chodas · Ashoka, Rock Edict II · 3rd century BCE",
+      "card": [
+        "Ashoka’s Rock Edict II",
+        "3rd century BCE   ·   Chodas"
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          571,
+          658,
+          [
+            "The Cholas are mentioned",
+            "in the third-century BCE"
+          ]
+        ],
+        [
+          658,
+          733,
+          [
+            "inscriptions of Emperor Ashoka."
+          ]
+        ]
+      ]
+    },
+    "007": {
+      "sid": "CH007",
+      "kind": "Placeholder",
+      "asset": "ART007",
+      "chapter": "K01",
+      "chapter_title": "The early Cholas",
+      "start": 733,
+      "end": 917,
+      "title": "Remembered in poems",
+      "caption": "Later, ancient Sangam literature remembers early Chola rulers, including the famous Karikala,",
+      "motion": "push",
+      "entry": "cut",
+      "overlay": "Sangam poetry · Karikala",
+      "card": [
+        "Karikala in Sangam poetry",
+        ""
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          733,
+          858,
+          [
+            "Later, ancient Sangam literature",
+            "remembers early Chola rulers,"
+          ]
+        ],
+        [
+          858,
+          917,
+          [
+            "including the famous Karikala,"
+          ]
+        ]
+      ]
+    },
+    "008": {
+      "sid": "CH008",
+      "kind": "Placeholder",
+      "asset": "ART008",
+      "chapter": "K01",
+      "chapter_title": "The early Cholas",
+      "start": 917,
+      "end": 1015,
+      "title": "The riverbank tradition",
+      "caption": "traditionally associated with the construction of the Kallanai,",
+      "motion": "still",
+      "entry": "cut",
+      "overlay": "Karikala · traditional attribution",
+      "card": [
+        "Karikala and Kallanai",
+        "Traditional attribution"
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          917,
+          1015,
+          [
+            "traditionally associated",
+            "with the construction of the Kallanai,"
+          ]
+        ]
+      ]
+    },
+    "009": {
+      "sid": "CH009",
+      "kind": "Placeholder",
+      "asset": "ART009",
+      "chapter": "K01",
+      "chapter_title": "The early Cholas",
+      "start": 1015,
+      "end": 1175,
+      "title": "Kallanai",
+      "caption": "one of India's earliest surviving water-regulation structures, across the Kaveri River.",
+      "motion": "push",
+      "entry": "cut",
+      "overlay": "Kallanai · Kaveri River · later repairs",
+      "card": [
+        "The Kallanai weir",
+        "Kaveri River   ·   Later repairs"
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          1015,
+          1082,
+          [
+            "one of India's earliest surviving"
+          ]
+        ],
+        [
+          1082,
+          1175,
+          [
+            "water-regulation structures,",
+            "across the Kaveri River."
+          ]
+        ]
+      ]
+    },
+    "010": {
+      "sid": "CH010",
+      "kind": "Placeholder",
+      "asset": "ART010",
+      "chapter": "K01",
+      "chapter_title": "The early Cholas",
+      "start": 1175,
+      "end": 1381,
+      "title": "Two periods",
+      "caption": "However, the ancient Cholas and the later Imperial Chola dynasty belonged to different historical periods,",
+      "motion": "still",
+      "entry": "cut",
+      "overlay": "Early Cholas / Imperial Cholas",
+      "card": [
+        "Two periods of Chola history",
+        "Early Cholas   /   Imperial Cholas"
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          1175,
+          1237,
+          [
+            "However, the ancient Cholas"
+          ]
+        ],
+        [
+          1237,
+          1310,
+          [
+            "and the later Imperial Chola dynasty"
+          ]
+        ],
+        [
+          1310,
+          1381,
+          [
+            "belonged to different historical periods,"
+          ]
+        ]
+      ]
+    },
+    "011": {
+      "sid": "CH011",
+      "kind": "Placeholder",
+      "asset": "ART011",
+      "chapter": "K01",
+      "chapter_title": "The early Cholas",
+      "start": 1381,
+      "end": 1508,
+      "title": "An open question",
+      "caption": "and the exact connection between their ruling families remains uncertain.",
+      "motion": "still",
+      "entry": "cut",
+      "overlay": "Family connection uncertain",
+      "card": [
+        "An uncertain family connection",
+        ""
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          1381,
+          1423,
+          [
+            "and the exact connection"
+          ]
+        ],
+        [
+          1423,
+          1508,
+          [
+            "between their ruling",
+            "families remains uncertain."
+          ]
+        ]
+      ]
+    },
+    "012": {
+      "sid": "CH012",
+      "kind": "Map",
+      "asset": "MAP012",
+      "chapter": "K02",
+      "chapter_title": "Thanjavur and the setback at Takkolam",
+      "start": 1508,
+      "end": 1640,
+      "title": "Return to the delta",
+      "caption": "Around the ninth century CE, the Cholas rose to power again.",
+      "motion": "still",
+      "entry": "fade",
+      "overlay": "9th century CE · Thanjavur",
+      "card": null,
+      "source_hash": "484b9ef483da07c048f28a0360a3bb7d8e46e0ed8f2c00ee7b0da4310187219c",
+      "cues": [
+        [
+          1508,
+          1640,
+          [
+            "Around the ninth century CE,",
+            "the Cholas rose to power again."
+          ]
+        ]
+      ]
+    },
+    "013": {
+      "sid": "CH013",
+      "kind": "Placeholder",
+      "asset": "ART013",
+      "chapter": "K02",
+      "chapter_title": "Thanjavur and the setback at Takkolam",
+      "start": 1640,
+      "end": 1815,
+      "title": "Vijayalaya’s base",
+      "caption": "Vijayalaya captured Thanjavur and established the foundation of the Imperial Chola dynasty.",
+      "motion": "push",
+      "entry": "cut",
+      "overlay": "Vijayalaya · Thanjavur",
+      "card": [
+        "Vijayalaya takes Thanjavur",
+        "9th century CE"
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          1640,
+          1704,
+          [
+            "Vijayalaya captured Thanjavur"
+          ]
+        ],
+        [
+          1704,
+          1815,
+          [
+            "and established the foundation",
+            "of the Imperial Chola dynasty."
+          ]
+        ]
+      ]
+    },
+    "014": {
+      "sid": "CH014",
+      "kind": "Placeholder",
+      "asset": "ART014",
+      "chapter": "K02",
+      "chapter_title": "Thanjavur and the setback at Takkolam",
+      "start": 1815,
+      "end": 1890,
+      "title": "Beyond the fields",
+      "caption": "His successors expanded their kingdom.",
+      "motion": "still",
+      "entry": "cut",
+      "overlay": "—",
+      "card": [
+        "Expansion beyond the delta",
+        ""
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          1815,
+          1890,
+          [
+            "His successors expanded their kingdom."
+          ]
+        ]
+      ]
+    },
+    "015": {
+      "sid": "CH015",
+      "kind": "Map",
+      "asset": "MAP015",
+      "chapter": "K02",
+      "chapter_title": "Thanjavur and the setback at Takkolam",
+      "start": 1890,
+      "end": 1967,
+      "title": "Aditya in the north",
+      "caption": "Aditya the First defeated the Pallavas,",
+      "motion": "still",
+      "entry": "cut",
+      "overlay": "Aditya I · Pallava country",
+      "card": null,
+      "source_hash": "ab1814d1e8219f7621c3d285e1672380324db323c1251c72ba6a71d2e170af9c",
+      "cues": [
+        [
+          1890,
+          1967,
+          [
+            "Aditya the First defeated the Pallavas,"
+          ]
+        ]
+      ]
+    },
+    "016": {
+      "sid": "CH016",
+      "kind": "Map",
+      "asset": "MAP016",
+      "chapter": "K02",
+      "chapter_title": "Thanjavur and the setback at Takkolam",
+      "start": 1967,
+      "end": 2148,
+      "title": "Parantaka in the south",
+      "caption": "while Parantaka the First conquered Madurai and extended Chola influence across much of Tamil country.",
+      "motion": "still",
+      "entry": "cut",
+      "overlay": "Parantaka I · Madurai",
+      "card": null,
+      "source_hash": "b8e639f60380437ec8b8ee2ade20eb34966550a601cbf2c0aaddeedca34bf7e6",
+      "cues": [
+        [
+          1967,
+          2049,
+          [
+            "while Parantaka the First conquered Madurai"
+          ]
+        ],
+        [
+          2049,
+          2148,
+          [
+            "and extended Chola influence",
+            "across much of Tamil country."
+          ]
+        ]
+      ]
+    },
+    "017": {
+      "sid": "CH017",
+      "kind": "Placeholder",
+      "asset": "ART017",
+      "chapter": "K02",
+      "chapter_title": "Thanjavur and the setback at Takkolam",
+      "start": 2148,
+      "end": 2261,
+      "title": "949",
+      "caption": "But the dynasty suffered a major setback in 949,",
+      "motion": "still",
+      "entry": "cut",
+      "overlay": "949 CE",
+      "card": [
+        "The setback of 949",
+        ""
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          2148,
+          2261,
+          [
+            "But the dynasty suffered",
+            "a major setback in 949,"
+          ]
+        ]
+      ]
+    },
+    "018": {
+      "sid": "CH018",
+      "kind": "Map",
+      "asset": "MAP018",
+      "chapter": "K02",
+      "chapter_title": "Thanjavur and the setback at Takkolam",
+      "start": 2261,
+      "end": 2377,
+      "title": "Takkolam",
+      "caption": "when the Rashtrakutas defeated the Cholas at the Battle of Takkolam.",
+      "motion": "still",
+      "entry": "cut",
+      "overlay": "Takkolam · Rashtrakuta victory",
+      "card": null,
+      "source_hash": "ebebf5047f15e15ac7bbb8591ad9d038e856485454182b3688ad33f64fdc7f8f",
+      "cues": [
+        [
+          2261,
+          2326,
+          [
+            "when the Rashtrakutas defeated the Cholas"
+          ]
+        ],
+        [
+          2326,
+          2377,
+          [
+            "at the Battle of Takkolam."
+          ]
+        ]
+      ]
+    },
+    "019": {
+      "sid": "CH019",
+      "kind": "Placeholder",
+      "asset": "ART019",
+      "chapter": "K02",
+      "chapter_title": "Thanjavur and the setback at Takkolam",
+      "start": 2377,
+      "end": 2478,
+      "title": "A setback",
+      "caption": "Their expansion slowed, and their power weakened.",
+      "motion": "still",
+      "entry": "cut",
+      "overlay": "—",
+      "card": [
+        "After Takkolam",
+        ""
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          2377,
+          2478,
+          [
+            "Their expansion slowed,",
+            "and their power weakened."
+          ]
+        ]
+      ]
+    },
+    "020": {
+      "sid": "CH020",
+      "kind": "Placeholder",
+      "asset": "ART020",
+      "chapter": "K03",
+      "chapter_title": "Rajaraja and the great temple",
+      "start": 2478,
+      "end": 2642,
+      "title": "Rajaraja I takes the throne",
+      "caption": "The turning point came in 985, when Rajaraja the First ascended the throne.",
+      "motion": "push",
+      "entry": "fade",
+      "overlay": "985 CE · Rajaraja I",
+      "card": [
+        "Rajaraja I takes the throne",
+        "985 CE"
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          2478,
+          2545,
+          [
+            "The turning point came in 985,"
+          ]
+        ],
+        [
+          2545,
+          2642,
+          [
+            "when Rajaraja the First",
+            "ascended the throne."
+          ]
+        ]
+      ]
+    },
+    "021": {
+      "sid": "CH021",
+      "kind": "Placeholder",
+      "asset": "ART021",
+      "chapter": "K03",
+      "chapter_title": "Rajaraja and the great temple",
+      "start": 2642,
+      "end": 2797,
+      "title": "A kingdom at work",
+      "caption": "Under his leadership, the Cholas became one of the most powerful kingdoms in South Asia.",
+      "motion": "still",
+      "entry": "cut",
+      "overlay": "—",
+      "card": [
+        "A river landing under Rajaraja I",
+        ""
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          2642,
+          2701,
+          [
+            "Under his leadership, the Cholas became"
+          ]
+        ],
+        [
+          2701,
+          2797,
+          [
+            "one of the most powerful",
+            "kingdoms in South Asia."
+          ]
+        ]
+      ]
+    },
+    "022": {
+      "sid": "CH022",
+      "kind": "Map",
+      "asset": "MAP022",
+      "chapter": "K03",
+      "chapter_title": "Rajaraja and the great temple",
+      "start": 2797,
+      "end": 2953,
+      "title": "Across the strait",
+      "caption": "His campaigns expanded their territory across southern India and into northern Sri Lanka.",
+      "motion": "still",
+      "entry": "cut",
+      "overlay": "Rajaraja I · Northern Sri Lanka · Anuradhapura",
+      "card": null,
+      "source_hash": "c8d00f3057aa34d749399aea8000352d446348c0c5e0a65c2d99753a7a3a5cf8",
+      "cues": [
+        [
+          2797,
+          2864,
+          [
+            "His campaigns expanded their territory"
+          ]
+        ],
+        [
+          2864,
+          2953,
+          [
+            "across southern India",
+            "and into northern Sri Lanka."
+          ]
+        ]
+      ]
+    },
+    "023": {
+      "sid": "CH023",
+      "kind": "Placeholder",
+      "asset": "ART023",
+      "chapter": "K03",
+      "chapter_title": "Rajaraja and the great temple",
+      "start": 2953,
+      "end": 3071,
+      "title": "The king’s order becomes a record",
+      "caption": "He strengthened the administration, reorganised the kingdom's resources",
+      "motion": "push",
+      "entry": "cut",
+      "overlay": "Land and revenue",
+      "card": [
+        "The king’s order becomes a record",
+        "Land and revenue"
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          2953,
+          3009,
+          [
+            "He strengthened the administration,"
+          ]
+        ],
+        [
+          3009,
+          3071,
+          [
+            "reorganised the kingdom's resources"
+          ]
+        ]
+      ]
+    },
+    "024": {
+      "sid": "CH024",
+      "kind": "Placeholder",
+      "asset": "ART024",
+      "chapter": "K03",
+      "chapter_title": "Rajaraja and the great temple",
+      "start": 3071,
+      "end": 3185,
+      "title": "Building in stone",
+      "caption": "and supported temple construction on an extraordinary scale.",
+      "motion": "still",
+      "entry": "cut",
+      "overlay": "—",
+      "card": [
+        "Preparing the stone",
+        ""
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          3071,
+          3185,
+          [
+            "and supported temple construction",
+            "on an extraordinary scale."
+          ]
+        ]
+      ]
+    },
+    "025": {
+      "sid": "CH025",
+      "kind": "Placeholder",
+      "asset": "ART025",
+      "chapter": "K03",
+      "chapter_title": "Rajaraja and the great temple",
+      "start": 3185,
+      "end": 3326,
+      "title": "Brihadisvara",
+      "caption": "His greatest architectural achievement was the Brihadisvara Temple at Thanjavur,",
+      "motion": "push",
+      "entry": "cut",
+      "overlay": "Brihadisvara · Thanjavur · c. 1010",
+      "card": [
+        "Brihadisvara Temple",
+        "Thanjavur   ·   c. 1010"
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          3185,
+          3257,
+          [
+            "His greatest architectural achievement"
+          ]
+        ],
+        [
+          3257,
+          3326,
+          [
+            "was the Brihadisvara Temple at Thanjavur,"
+          ]
+        ]
+      ]
+    },
+    "026": {
+      "sid": "CH026",
+      "kind": "Placeholder",
+      "asset": "ART026",
+      "chapter": "K03",
+      "chapter_title": "Rajaraja and the great temple",
+      "start": 3326,
+      "end": 3424,
+      "title": "Scale at ground level",
+      "caption": "an enormous stone temple that demonstrated the wealth,",
+      "motion": "still",
+      "entry": "cut",
+      "overlay": "—",
+      "card": [
+        "The scale of the sanctuary",
+        ""
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          3326,
+          3424,
+          [
+            "an enormous stone temple",
+            "that demonstrated the wealth,"
+          ]
+        ]
+      ]
+    },
+    "027": {
+      "sid": "CH027",
+      "kind": "Placeholder",
+      "asset": "ART027",
+      "chapter": "K03",
+      "chapter_title": "Rajaraja and the great temple",
+      "start": 3424,
+      "end": 3537,
+      "title": "Carved surface",
+      "caption": "engineering and artistic ambition of the Chola state.",
+      "motion": "push",
+      "entry": "cut",
+      "overlay": "—",
+      "card": [
+        "Carved stone relief",
+        ""
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          3424,
+          3537,
+          [
+            "engineering and artistic",
+            "ambition of the Chola state."
+          ]
+        ]
+      ]
+    },
+    "028": {
+      "sid": "CH028",
+      "kind": "Placeholder",
+      "asset": "ART028",
+      "chapter": "K04",
+      "chapter_title": "Rajendra across land and sea",
+      "start": 3537,
+      "end": 3650,
+      "title": "Rajendra I gives the command",
+      "caption": "His son, Rajendra the First, continued this expansion.",
+      "motion": "still",
+      "entry": "cut",
+      "overlay": "Rajendra I",
+      "card": [
+        "Rajendra I gives the command",
+        ""
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          3537,
+          3650,
+          [
+            "His son, Rajendra the First,",
+            "continued this expansion."
+          ]
+        ]
+      ]
+    },
+    "029": {
+      "sid": "CH029",
+      "kind": "Map",
+      "asset": "MAP029",
+      "chapter": "K04",
+      "chapter_title": "Rajendra across land and sea",
+      "start": 3650,
+      "end": 3811,
+      "title": "To the Ganges",
+      "caption": "His armies campaigned across the Indian subcontinent, reaching the Ganges in northern India.",
+      "motion": "still",
+      "entry": "cut",
+      "overlay": "Ganges campaign · schematic",
+      "card": null,
+      "source_hash": "634ed7224ef1b710b3538123bdf8fcea8a4e3579dc77055dc74f10c39415df4e",
+      "cues": [
+        [
+          3650,
+          3742,
+          [
+            "His armies campaigned across",
+            "the Indian subcontinent,"
+          ]
+        ],
+        [
+          3742,
+          3811,
+          [
+            "reaching the Ganges in northern India."
+          ]
+        ]
+      ]
+    },
+    "030": {
+      "sid": "CH030",
+      "kind": "Placeholder",
+      "asset": "ART030",
+      "chapter": "K04",
+      "chapter_title": "Rajendra across land and sea",
+      "start": 3811,
+      "end": 3970,
+      "title": "A new capital",
+      "caption": "To commemorate this achievement, he founded a new capital called Gangaikonda Cholapuram.",
+      "motion": "push",
+      "entry": "cut",
+      "overlay": "Gangaikonda Cholapuram",
+      "card": [
+        "Gangaikonda Cholapuram",
+        "Rajendra’s new capital"
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          3811,
+          3863,
+          [
+            "To commemorate this achievement,"
+          ]
+        ],
+        [
+          3863,
+          3915,
+          [
+            "he founded a new capital called"
+          ]
+        ],
+        [
+          3915,
+          3970,
+          [
+            "Gangaikonda Cholapuram."
+          ]
+        ]
+      ]
+    },
+    "031": {
+      "sid": "CH031",
+      "kind": "Placeholder",
+      "asset": "ART031",
+      "chapter": "K04",
+      "chapter_title": "Rajendra across land and sea",
+      "start": 3970,
+      "end": 4147,
+      "title": "The fleet",
+      "caption": "Rajendra also launched a remarkable naval expedition across the Bay of Bengal against Srivijaya,",
+      "motion": "push",
+      "entry": "cut",
+      "overlay": "1025 CE · Bay of Bengal",
+      "card": [
+        "The fleet crosses the Bay of Bengal",
+        "1025 CE"
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          3970,
+          4067,
+          [
+            "Rajendra also launched",
+            "a remarkable naval expedition"
+          ]
+        ],
+        [
+          4067,
+          4147,
+          [
+            "across the Bay of Bengal against Srivijaya,"
+          ]
+        ]
+      ]
+    },
+    "032": {
+      "sid": "CH032",
+      "kind": "Map",
+      "asset": "MAP032",
+      "chapter": "K04",
+      "chapter_title": "Rajendra across land and sea",
+      "start": 4147,
+      "end": 4289,
+      "title": "Srivijaya",
+      "caption": "a powerful maritime kingdom controlling important trading networks in Southeast Asia.",
+      "motion": "still",
+      "entry": "cut",
+      "overlay": "Srivijaya · expedition, schematic",
+      "card": null,
+      "source_hash": "9ebf4421449ececf62b799d646f7ac90d281d65dee7e33f8f1719199f5ed994f",
+      "cues": [
+        [
+          4147,
+          4199,
+          [
+            "a powerful maritime kingdom"
+          ]
+        ],
+        [
+          4199,
+          4289,
+          [
+            "controlling important trading",
+            "networks in Southeast Asia."
+          ]
+        ]
+      ]
+    },
+    "033": {
+      "sid": "CH033",
+      "kind": "Placeholder",
+      "asset": "ART033",
+      "chapter": "K04",
+      "chapter_title": "Rajendra across land and sea",
+      "start": 4289,
+      "end": 4421,
+      "title": "Beyond the mainland",
+      "caption": "These campaigns demonstrated the Cholas' ability to project military power",
+      "motion": "still",
+      "entry": "cut",
+      "overlay": "—",
+      "card": [
+        "The fleet beyond the coast",
+        ""
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          4289,
+          4366,
+          [
+            "These campaigns demonstrated",
+            "the Cholas' ability"
+          ]
+        ],
+        [
+          4366,
+          4421,
+          [
+            "to project military power"
+          ]
+        ]
+      ]
+    },
+    "034": {
+      "sid": "CH034",
+      "kind": "Placeholder",
+      "asset": "ART034",
+      "chapter": "K04",
+      "chapter_title": "Rajendra across land and sea",
+      "start": 4421,
+      "end": 4495,
+      "title": "A distant coast",
+      "caption": "far beyond the Indian mainland.",
+      "motion": "push",
+      "entry": "cut",
+      "overlay": "—",
+      "card": [
+        "A distant shore",
+        ""
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          4421,
+          4495,
+          [
+            "far beyond the Indian mainland."
+          ]
+        ]
+      ]
+    },
+    "035": {
+      "sid": "CH035",
+      "kind": "Map",
+      "asset": "MAP035",
+      "chapter": "K04",
+      "chapter_title": "Rajendra across land and sea",
+      "start": 4495,
+      "end": 4661,
+      "title": "Political reach",
+      "caption": "At its height, Chola influence extended across much of southern India, Sri Lanka",
+      "motion": "still",
+      "entry": "cut",
+      "overlay": "11th century · core and occupied centres",
+      "card": null,
+      "source_hash": "e679fcdf110bfcf84c94cda6f3cc85b591c31f723d68f041b7228efcb113887e",
+      "cues": [
+        [
+          4495,
+          4579,
+          [
+            "At its height, Chola influence extended"
+          ]
+        ],
+        [
+          4579,
+          4661,
+          [
+            "across much of southern India, Sri Lanka"
+          ]
+        ]
+      ]
+    },
+    "036": {
+      "sid": "CH036",
+      "kind": "Map",
+      "asset": "MAP036",
+      "chapter": "K04",
+      "chapter_title": "Rajendra across land and sea",
+      "start": 4661,
+      "end": 4805,
+      "title": "Commercial reach",
+      "caption": "and important maritime connections throughout the Indian Ocean and Southeast Asia.",
+      "motion": "still",
+      "entry": "cut",
+      "overlay": "Maritime connections · schematic",
+      "card": null,
+      "source_hash": "77b58532f7e02243f5c73957913b647261c68ea4ad2f5ee3a73e09abf4364971",
+      "cues": [
+        [
+          4661,
+          4729,
+          [
+            "and important maritime connections"
+          ]
+        ],
+        [
+          4729,
+          4805,
+          [
+            "throughout the Indian",
+            "Ocean and Southeast Asia."
+          ]
+        ]
+      ]
+    },
+    "037": {
+      "sid": "CH037",
+      "kind": "Placeholder",
+      "asset": "ART037",
+      "chapter": "K05",
+      "chapter_title": "Fields, temples and bronze",
+      "start": 4805,
+      "end": 4907,
+      "title": "From sea to field",
+      "caption": "But the Chola Empire was more than a military power.",
+      "motion": "still",
+      "entry": "cut",
+      "overlay": "—",
+      "card": [
+        "From sea to field",
+        ""
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          4805,
+          4907,
+          [
+            "But the Chola Empire was",
+            "more than a military power."
+          ]
+        ]
+      ]
+    },
+    "038": {
+      "sid": "CH038",
+      "kind": "Placeholder",
+      "asset": "ART038",
+      "chapter": "K05",
+      "chapter_title": "Fields, temples and bronze",
+      "start": 4907,
+      "end": 5063,
+      "title": "Kaveri cultivation",
+      "caption": "Agriculture depended heavily on irrigation, particularly along the Kaveri River.",
+      "motion": "push",
+      "entry": "cut",
+      "overlay": "Kaveri delta",
+      "card": [
+        "Irrigation in the Kaveri delta",
+        ""
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          4907,
+          4991,
+          [
+            "Agriculture depended heavily on irrigation,"
+          ]
+        ],
+        [
+          4991,
+          5063,
+          [
+            "particularly along the Kaveri River."
+          ]
+        ]
+      ]
+    },
+    "039": {
+      "sid": "CH039",
+      "kind": "Placeholder",
+      "asset": "ART039",
+      "chapter": "K05",
+      "chapter_title": "Fields, temples and bronze",
+      "start": 5063,
+      "end": 5230,
+      "title": "Worship and land",
+      "caption": "Temples became important centres of worship, economic activity and landholding.",
+      "motion": "still",
+      "entry": "cut",
+      "overlay": "Worship · landholding",
+      "card": [
+        "Temple worship and landholding",
+        ""
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          5063,
+          5141,
+          [
+            "Temples became important",
+            "centres of worship,"
+          ]
+        ],
+        [
+          5141,
+          5230,
+          [
+            "economic activity and landholding."
+          ]
+        ]
+      ]
+    },
+    "040": {
+      "sid": "CH040",
+      "kind": "Placeholder",
+      "asset": "ART040",
+      "chapter": "K05",
+      "chapter_title": "Fields, temples and bronze",
+      "start": 5230,
+      "end": 5381,
+      "title": "Records in stone",
+      "caption": "Inscriptions recorded royal grants, taxation and village administration.",
+      "motion": "push",
+      "entry": "cut",
+      "overlay": "Grants · dues · village assemblies",
+      "card": [
+        "Records in stone",
+        "Grants, taxation and village assemblies"
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          5230,
+          5300,
+          [
+            "Inscriptions recorded royal grants,"
+          ]
+        ],
+        [
+          5300,
+          5381,
+          [
+            "taxation and village administration."
+          ]
+        ]
+      ]
+    },
+    "041": {
+      "sid": "CH041",
+      "kind": "Placeholder",
+      "asset": "ART041",
+      "chapter": "K05",
+      "chapter_title": "Fields, temples and bronze",
+      "start": 5381,
+      "end": 5501,
+      "title": "Guilds at the port",
+      "caption": "Merchant guilds connected South Indian ports with distant markets,",
+      "motion": "still",
+      "entry": "cut",
+      "overlay": "Merchant guilds",
+      "card": [
+        "Merchant guilds at the port",
+        ""
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          5381,
+          5455,
+          [
+            "Merchant guilds connected",
+            "South Indian ports"
+          ]
+        ],
+        [
+          5455,
+          5501,
+          [
+            "with distant markets,"
+          ]
+        ]
+      ]
+    },
+    "042": {
+      "sid": "CH042",
+      "kind": "Placeholder",
+      "asset": "ART042",
+      "chapter": "K05",
+      "chapter_title": "Fields, temples and bronze",
+      "start": 5501,
+      "end": 5559,
+      "title": "Bronze in detail",
+      "caption": "while Chola bronze sculptures,",
+      "motion": "push",
+      "entry": "cut",
+      "overlay": "Chola bronze",
+      "card": [
+        "Chola bronze",
+        ""
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          5501,
+          5559,
+          [
+            "while Chola bronze sculptures,"
+          ]
+        ]
+      ]
+    },
+    "043": {
+      "sid": "CH043",
+      "kind": "Placeholder",
+      "asset": "ART043",
+      "chapter": "K05",
+      "chapter_title": "Fields, temples and bronze",
+      "start": 5559,
+      "end": 5735,
+      "title": "Shiva Nataraja",
+      "caption": "especially images of Shiva Nataraja, became celebrated masterpieces of Indian art.",
+      "motion": "still",
+      "entry": "cut",
+      "overlay": "Shiva Nataraja · late 11th century",
+      "card": [
+        "Shiva Nataraja",
+        "Late 11th century"
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          5559,
+          5632,
+          [
+            "especially images of Shiva Nataraja,"
+          ]
+        ],
+        [
+          5632,
+          5735,
+          [
+            "became celebrated",
+            "masterpieces of Indian art."
+          ]
+        ]
+      ]
+    },
+    "044": {
+      "sid": "CH044",
+      "kind": "Placeholder",
+      "asset": "ART044",
+      "chapter": "K06",
+      "chapter_title": "Rival powers and recovery",
+      "start": 5735,
+      "end": 5816,
+      "title": "After Rajendra",
+      "caption": "After Rajendra the First,",
+      "motion": "still",
+      "entry": "fade",
+      "overlay": "After Rajendra I",
+      "card": [
+        "After Rajendra I",
+        ""
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          5762,
+          5816,
+          [
+            "After Rajendra the First,"
+          ]
+        ]
+      ]
+    },
+    "045": {
+      "sid": "CH045",
+      "kind": "Placeholder",
+      "asset": "ART045",
+      "chapter": "K06",
+      "chapter_title": "Rival powers and recovery",
+      "start": 5816,
+      "end": 5957,
+      "title": "The cost of distance",
+      "caption": "successive rulers struggled to maintain the empire's enormous influence.",
+      "motion": "push",
+      "entry": "cut",
+      "overlay": "—",
+      "card": [
+        "A messenger on the road",
+        ""
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          5816,
+          5882,
+          [
+            "successive rulers struggled to maintain"
+          ]
+        ],
+        [
+          5882,
+          5957,
+          [
+            "the empire's enormous influence."
+          ]
+        ]
+      ]
+    },
+    "046": {
+      "sid": "CH046",
+      "kind": "Map",
+      "asset": "MAP046",
+      "chapter": "K06",
+      "chapter_title": "Rival powers and recovery",
+      "start": 5957,
+      "end": 6062,
+      "title": "The Vengi question",
+      "caption": "The Cholas fought repeated wars with the Western Chalukyas,",
+      "motion": "still",
+      "entry": "cut",
+      "overlay": "Western Chalukyas · Vengi",
+      "card": null,
+      "source_hash": "5e14fda5ea228cfc7929e699f845734943f4b7233ca23afa5bd62abbe1c87c8d",
+      "cues": [
+        [
+          5957,
+          6062,
+          [
+            "The Cholas fought repeated wars",
+            "with the Western Chalukyas,"
+          ]
+        ]
+      ]
+    },
+    "047": {
+      "sid": "CH047",
+      "kind": "Placeholder",
+      "asset": "ART047",
+      "chapter": "K06",
+      "chapter_title": "Rival powers and recovery",
+      "start": 6062,
+      "end": 6163,
+      "title": "Regional resistance",
+      "caption": "while resistance grew in territories under their control.",
+      "motion": "still",
+      "entry": "cut",
+      "overlay": "—",
+      "card": [
+        "Regional resistance",
+        ""
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          6062,
+          6163,
+          [
+            "while resistance grew",
+            "in territories under their control."
+          ]
+        ]
+      ]
+    },
+    "048": {
+      "sid": "CH048",
+      "kind": "Placeholder",
+      "asset": "ART048",
+      "chapter": "K06",
+      "chapter_title": "Rival powers and recovery",
+      "start": 6163,
+      "end": 6339,
+      "title": "Kulottunga I restores order",
+      "caption": "In 1070, Kulottunga the First came to power and restored considerable stability.",
+      "motion": "push",
+      "entry": "cut",
+      "overlay": "1070 CE · Kulottunga I",
+      "card": [
+        "Kulottunga I restores order",
+        "1070 CE"
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          6163,
+          6267,
+          [
+            "In 1070, Kulottunga the First came to power"
+          ]
+        ],
+        [
+          6267,
+          6339,
+          [
+            "and restored considerable stability."
+          ]
+        ]
+      ]
+    },
+    "049": {
+      "sid": "CH049",
+      "kind": "Placeholder",
+      "asset": "ART049",
+      "chapter": "K06",
+      "chapter_title": "Rival powers and recovery",
+      "start": 6339,
+      "end": 6430,
+      "title": "Trade under Kulottunga",
+      "caption": "His reign strengthened administration and trade,",
+      "motion": "still",
+      "entry": "cut",
+      "overlay": "—",
+      "card": [
+        "Trade under Kulottunga I",
+        ""
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          6339,
+          6430,
+          [
+            "His reign strengthened",
+            "administration and trade,"
+          ]
+        ]
+      ]
+    },
+    "050": {
+      "sid": "CH050",
+      "kind": "Map",
+      "asset": "MAP050",
+      "chapter": "K06",
+      "chapter_title": "Rival powers and recovery",
+      "start": 6430,
+      "end": 6557,
+      "title": "Changing reach",
+      "caption": "but the empire gradually lost some of its earlier territorial control.",
+      "motion": "still",
+      "entry": "cut",
+      "overlay": "Changing regional control",
+      "card": null,
+      "source_hash": "012834387522d585bd5be2c258a24551871c39517d2066a6aa755106dca8f49b",
+      "cues": [
+        [
+          6430,
+          6486,
+          [
+            "but the empire gradually lost"
+          ]
+        ],
+        [
+          6486,
+          6557,
+          [
+            "some of its earlier territorial control."
+          ]
+        ]
+      ]
+    },
+    "051": {
+      "sid": "CH051",
+      "kind": "Map",
+      "asset": "MAP051",
+      "chapter": "K06",
+      "chapter_title": "Rival powers and recovery",
+      "start": 6557,
+      "end": 6643,
+      "title": "Vijayabahu’s recovery",
+      "caption": "Sri Lanka became independent from Chola rule,",
+      "motion": "still",
+      "entry": "cut",
+      "overlay": "Vijayabahu · c. 1070",
+      "card": null,
+      "source_hash": "62b38780ca3743e121ed586da7b9ef41e0454ede692d1cedc708f99cc3d6af99",
+      "cues": [
+        [
+          6557,
+          6643,
+          [
+            "Sri Lanka became",
+            "independent from Chola rule,"
+          ]
+        ]
+      ]
+    },
+    "052": {
+      "sid": "CH052",
+      "kind": "Placeholder",
+      "asset": "ART052",
+      "chapter": "K06",
+      "chapter_title": "Rival powers and recovery",
+      "start": 6643,
+      "end": 6751,
+      "title": "Pressure inland",
+      "caption": "while regional powers increasingly challenged the dynasty.",
+      "motion": "still",
+      "entry": "cut",
+      "overlay": "—",
+      "card": [
+        "Regional rivals",
+        ""
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          6643,
+          6751,
+          [
+            "while regional powers increasingly",
+            "challenged the dynasty."
+          ]
+        ]
+      ]
+    },
+    "053": {
+      "sid": "CH053",
+      "kind": "Map",
+      "asset": "MAP053",
+      "chapter": "K07",
+      "chapter_title": "The Pandyas and the Chola legacy",
+      "start": 6751,
+      "end": 6926,
+      "title": "The Pandyas return",
+      "caption": "During the thirteenth century, the Pandyas of southern Tamil Nadu rose to prominence once again.",
+      "motion": "still",
+      "entry": "fade",
+      "overlay": "13th century · Pandyas · Madurai",
+      "card": null,
+      "source_hash": "22de18f79f963d77f2b5074686d8272d51a71f72e9f2534b53944b5e0cf61a42",
+      "cues": [
+        [
+          6751,
+          6804,
+          [
+            "During the thirteenth century,"
+          ]
+        ],
+        [
+          6804,
+          6871,
+          [
+            "the Pandyas of southern Tamil Nadu"
+          ]
+        ],
+        [
+          6871,
+          6926,
+          [
+            "rose to prominence once again."
+          ]
+        ]
+      ]
+    },
+    "054": {
+      "sid": "CH054",
+      "kind": "Placeholder",
+      "asset": "ART054",
+      "chapter": "K07",
+      "chapter_title": "The Pandyas and the Chola legacy",
+      "start": 6926,
+      "end": 7020,
+      "title": "A shifting balance",
+      "caption": "Their military victories, combined with internal struggles",
+      "motion": "push",
+      "entry": "cut",
+      "overlay": "—",
+      "card": [
+        "The Pandya advance",
+        ""
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          6926,
+          7020,
+          [
+            "Their military victories,",
+            "combined with internal struggles"
+          ]
+        ]
+      ]
+    },
+    "055": {
+      "sid": "CH055",
+      "kind": "Placeholder",
+      "asset": "ART055",
+      "chapter": "K07",
+      "chapter_title": "The Pandyas and the Chola legacy",
+      "start": 7020,
+      "end": 7105,
+      "title": "Regional chiefs",
+      "caption": "and the growing independence of regional chiefs,",
+      "motion": "still",
+      "entry": "cut",
+      "overlay": "Regional chiefs",
+      "card": [
+        "The rise of regional chiefs",
+        ""
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          7020,
+          7105,
+          [
+            "and the growing independence",
+            "of regional chiefs,"
+          ]
+        ]
+      ]
+    },
+    "056": {
+      "sid": "CH056",
+      "kind": "Placeholder",
+      "asset": "ART056",
+      "chapter": "K07",
+      "chapter_title": "The Pandyas and the Chola legacy",
+      "start": 7105,
+      "end": 7180,
+      "title": "Authority recedes",
+      "caption": "steadily weakened Chola authority.",
+      "motion": "still",
+      "entry": "cut",
+      "overlay": "—",
+      "card": [
+        "Chola authority weakens",
+        ""
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          7105,
+          7180,
+          [
+            "steadily weakened Chola authority."
+          ]
+        ]
+      ]
+    },
+    "057": {
+      "sid": "CH057",
+      "kind": "Placeholder",
+      "asset": "ART057",
+      "chapter": "K07",
+      "chapter_title": "The Pandyas and the Chola legacy",
+      "start": 7180,
+      "end": 7339,
+      "title": "Rajendra III and the narrowing court",
+      "caption": "Around 1279, the last Imperial Chola ruler, Rajendra the Third,",
+      "motion": "push",
+      "entry": "cut",
+      "overlay": "Around 1279 · Rajendra III",
+      "card": [
+        "Rajendra III and his court",
+        "Around 1279"
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          7180,
+          7233,
+          [
+            "Around 1279,"
+          ]
+        ],
+        [
+          7233,
+          7293,
+          [
+            "the last Imperial Chola ruler,"
+          ]
+        ],
+        [
+          7293,
+          7339,
+          [
+            "Rajendra the Third,"
+          ]
+        ]
+      ]
+    },
+    "058": {
+      "sid": "CH058",
+      "kind": "Placeholder",
+      "asset": "ART058",
+      "chapter": "K07",
+      "chapter_title": "The Pandyas and the Chola legacy",
+      "start": 7339,
+      "end": 7408,
+      "title": "Limits of the record",
+      "caption": "disappeared from the historical record,",
+      "motion": "still",
+      "entry": "cut",
+      "overlay": "—",
+      "card": [
+        "The historical record falls silent",
+        ""
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          7339,
+          7408,
+          [
+            "disappeared from the historical record,"
+          ]
+        ]
+      ]
+    },
+    "059": {
+      "sid": "CH059",
+      "kind": "Map",
+      "asset": "MAP059",
+      "chapter": "K07",
+      "chapter_title": "The Pandyas and the Chola legacy",
+      "start": 7408,
+      "end": 7540,
+      "title": "End of imperial rule",
+      "caption": "marking the end of the dynasty as an independent imperial power.",
+      "motion": "still",
+      "entry": "cut",
+      "overlay": "End of independent Chola rule · c. 1279",
+      "card": null,
+      "source_hash": "8544c83d726c1326839ecddc54f3881c89a04250fe376aed486c66fdd7d13ed5",
+      "cues": [
+        [
+          7408,
+          7474,
+          [
+            "marking the end of the dynasty"
+          ]
+        ],
+        [
+          7474,
+          7540,
+          [
+            "as an independent imperial power."
+          ]
+        ]
+      ]
+    },
+    "060": {
+      "sid": "CH060",
+      "kind": "Placeholder",
+      "asset": "ART060",
+      "chapter": "K07",
+      "chapter_title": "The Pandyas and the Chola legacy",
+      "start": 7540,
+      "end": 7731,
+      "title": "A living temple",
+      "caption": "The Chola Empire had fallen, but its legacy endured through magnificent temples,",
+      "motion": "still",
+      "entry": "cut",
+      "overlay": "Thanjavur",
+      "card": [
+        "The living temple at Thanjavur",
+        ""
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          7565,
+          7633,
+          [
+            "The Chola Empire had fallen,"
+          ]
+        ],
+        [
+          7633,
+          7731,
+          [
+            "but its legacy endured",
+            "through magnificent temples,"
+          ]
+        ]
+      ]
+    },
+    "061": {
+      "sid": "CH061",
+      "kind": "Placeholder",
+      "asset": "ART061",
+      "chapter": "K07",
+      "chapter_title": "The Pandyas and the Chola legacy",
+      "start": 7731,
+      "end": 7821,
+      "title": "Bronze and stone",
+      "caption": "intricate bronze sculptures, inscriptions,",
+      "motion": "still",
+      "entry": "cut",
+      "overlay": "—",
+      "card": [
+        "Bronze and inscribed stone",
+        ""
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          7731,
+          7821,
+          [
+            "intricate bronze sculptures, inscriptions,"
+          ]
+        ]
+      ]
+    },
+    "062": {
+      "sid": "CH062",
+      "kind": "Placeholder",
+      "asset": "ART062",
+      "chapter": "K07",
+      "chapter_title": "The Pandyas and the Chola legacy",
+      "start": 7821,
+      "end": 7920,
+      "title": "River and sea",
+      "caption": "irrigation systems and maritime connections.",
+      "motion": "still",
+      "entry": "cut",
+      "overlay": "—",
+      "card": [
+        "Irrigation and maritime links",
+        ""
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          7821,
+          7920,
+          [
+            "irrigation systems",
+            "and maritime connections."
+          ]
+        ]
+      ]
+    },
+    "063": {
+      "sid": "CH063",
+      "kind": "Placeholder",
+      "asset": "ART063",
+      "chapter": "K07",
+      "chapter_title": "The Pandyas and the Chola legacy",
+      "start": 7920,
+      "end": 8068,
+      "title": "The river remains",
+      "caption": "Its history remains one of the most remarkable chapters in the history of southern India.",
+      "motion": "push",
+      "entry": "cut",
+      "overlay": "—",
+      "card": [
+        "The Kaveri at dusk",
+        ""
+      ],
+      "source_hash": "",
+      "cues": [
+        [
+          7920,
+          8005,
+          [
+            "Its history remains",
+            "one of the most remarkable chapters"
+          ]
+        ],
+        [
+          8005,
+          8068,
+          [
+            "in the history of southern India."
+          ]
+        ]
+      ]
+    }
+  },
+  "cache": {
+    "001": "cache\\assembly01\\CH001_525f83997c529b103094d425.mp4",
+    "002": "cache\\assembly01\\CH002_1d5222dd98081fdd15fc9c5b.mp4",
+    "003": "cache\\assembly01\\CH003_fcaaff1f2ea40ba35a488a8a.mp4",
+    "004": "cache\\assembly01\\CH004_77bc213f88e024ae04553f9f.mp4",
+    "005": "cache\\assembly01\\CH005_5d6e3c1d19a4f2b9ff37d453.mp4",
+    "006": "cache\\assembly01\\CH006_3822623871494340767bd41e.mp4",
+    "007": "cache\\assembly01\\CH007_98770a5089cccb6536fb3f0c.mp4",
+    "008": "cache\\assembly01\\CH008_5e60d5f1215f1ec2065a56ac.mp4",
+    "009": "cache\\assembly01\\CH009_73cd553f956e30d3eaa1da20.mp4",
+    "010": "cache\\assembly01\\CH010_56423b34286fccd6e0b5777a.mp4",
+    "011": "cache\\assembly01\\CH011_f8306dcb3a932bc087eef7cd.mp4",
+    "012": "cache\\assembly01\\CH012_1c664843030f480bd41f1693.mp4",
+    "013": "cache\\assembly01\\CH013_138ccc8d6156d60c57a0ac56.mp4",
+    "014": "cache\\assembly01\\CH014_6cd4a4bbfa24edb61e031ee6.mp4",
+    "015": "cache\\assembly01\\CH015_b4450c66fe2fcde605392496.mp4",
+    "016": "cache\\assembly01\\CH016_8ece90ba9539bf6b43dd0470.mp4",
+    "017": "cache\\assembly01\\CH017_789d915342ed557ab8f6ff7e.mp4",
+    "018": "cache\\assembly01\\CH018_3884f75ecd8dfaa1e43e597f.mp4",
+    "019": "cache\\assembly01\\CH019_16be7c19fdb10d411b6677a3.mp4",
+    "020": "cache\\assembly01\\CH020_e6b63ae10ec3b3ab93cb007c.mp4",
+    "021": "cache\\assembly01\\CH021_85ff1d89b613f33639dff6b0.mp4",
+    "022": "cache\\assembly01\\CH022_f441bea20f9921227be294ed.mp4",
+    "023": "cache\\assembly01\\CH023_cbcde224b51ab41983fd0706.mp4",
+    "024": "cache\\assembly01\\CH024_6406ba63c9402cb3102a3f9a.mp4",
+    "025": "cache\\assembly01\\CH025_e431fda2ed7f07ff1f4aa3bd.mp4",
+    "026": "cache\\assembly01\\CH026_78d2f05888f29a41571b36de.mp4",
+    "027": "cache\\assembly01\\CH027_b3c6e494a69228601119645a.mp4",
+    "028": "cache\\assembly01\\CH028_b16c6e23a48fd45b6a18c312.mp4",
+    "029": "cache\\assembly01\\CH029_844cfaeb232a597b60d5d11c.mp4",
+    "030": "cache\\assembly01\\CH030_20ab8d210798060b595d02d1.mp4",
+    "031": "cache\\assembly01\\CH031_ce17dc01ecf3c721ef1a2958.mp4",
+    "032": "cache\\assembly01\\CH032_5c058bc65bdf9aa8bdd9f745.mp4",
+    "033": "cache\\assembly01\\CH033_b39fcb82e4ee7f1067ca9105.mp4",
+    "034": "cache\\assembly01\\CH034_29649df6c41bd73271592fe9.mp4",
+    "035": "cache\\assembly01\\CH035_c6961e96c1afd5985fed2e4e.mp4",
+    "036": "cache\\assembly01\\CH036_e9aba1ca282183ef96015fa0.mp4",
+    "037": "cache\\assembly01\\CH037_3810c363abaacda9f73e6652.mp4",
+    "038": "cache\\assembly01\\CH038_83c517a727e04a6f10a9d4b8.mp4",
+    "039": "cache\\assembly01\\CH039_b461dab4eac52ff02d2b6ab5.mp4",
+    "040": "cache\\assembly01\\CH040_c8497ac884227be55f96ab8c.mp4",
+    "041": "cache\\assembly01\\CH041_0d7c7ac6e8a7817c002200bc.mp4",
+    "042": "cache\\assembly01\\CH042_04a04955c6949ad1bcbe5a77.mp4",
+    "043": "cache\\assembly01\\CH043_d2d9e6574e55012b5c543568.mp4",
+    "044": "cache\\assembly01\\CH044_0e404cc537438db2d0f818fd.mp4",
+    "045": "cache\\assembly01\\CH045_2a122210cf5f5803c348e956.mp4",
+    "046": "cache\\assembly01\\CH046_31500ca81d1bfee46979f319.mp4",
+    "047": "cache\\assembly01\\CH047_646cb80f624fb01c08286d9a.mp4",
+    "048": "cache\\assembly01\\CH048_e6ebdb649e8acd13f342f00f.mp4",
+    "049": "cache\\assembly01\\CH049_69003b8db0febbcc0054cbad.mp4",
+    "050": "cache\\assembly01\\CH050_946989ddf0650ada383d6fe8.mp4",
+    "051": "cache\\assembly01\\CH051_e9f0c1b2fd49a45065409701.mp4",
+    "052": "cache\\assembly01\\CH052_da46393096920a86d1174638.mp4",
+    "053": "cache\\assembly01\\CH053_e34aa4c554f325657890ac62.mp4",
+    "054": "cache\\assembly01\\CH054_62f0144af3a547b6edec023c.mp4",
+    "055": "cache\\assembly01\\CH055_b9a7413178a4e1855a0c33f9.mp4",
+    "056": "cache\\assembly01\\CH056_323285ec82fbf0eab69782f2.mp4",
+    "057": "cache\\assembly01\\CH057_12942bcd8ec6434dce64cfa0.mp4",
+    "058": "cache\\assembly01\\CH058_cb20dee894b618daabc349f5.mp4",
+    "059": "cache\\assembly01\\CH059_9a9f7b0e0bef1de9500f8149.mp4",
+    "060": "cache\\assembly01\\CH060_554bda5367cee003b0990d3a.mp4",
+    "061": "cache\\assembly01\\CH061_114bdb7092b545d61674e142.mp4",
+    "062": "cache\\assembly01\\CH062_723500c472cdd9052412625f.mp4",
+    "063": "cache\\assembly01\\CH063_86efb0bde1e0f7c5fccfdc95.mp4"
+  },
+  "chapters": {
+    "K01": "The early Cholas",
+    "K02": "Thanjavur and the setback at Takkolam",
+    "K03": "Rajaraja and the great temple",
+    "K04": "Rajendra across land and sea",
+    "K05": "Fields, temples and bronze",
+    "K06": "Rival powers and recovery",
+    "K07": "The Pandyas and the Chola legacy"
+  },
+  "starts": {
+    "K01": 0,
+    "K02": 1508,
+    "K03": 2478,
+    "K04": 3537,
+    "K05": 4805,
+    "K06": 5735,
+    "K07": 6751
+  },
+  "cache_hits": 63
+}

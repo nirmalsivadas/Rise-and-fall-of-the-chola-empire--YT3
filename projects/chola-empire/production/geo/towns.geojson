@@ -1,0 +1,95 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "locality": "Thanjavur",
+    "shots": " CH012 CH015 CH016 CH018 CH022 CH059",
+    "accuracy": "Settlement reference only"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.1382,
+     10.786
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "locality": "Madurai",
+    "shots": " CH016 CH022 CH053 CH059",
+    "accuracy": "Settlement reference only"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     78.1141,
+     9.9261
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "locality": "Takkolam",
+    "shots": " CH018",
+    "accuracy": "Settlement reference only"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     79.73252,
+     13.01643
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "locality": "Anuradhapura",
+    "shots": " CH022 CH035 CH051",
+    "accuracy": "Settlement reference only"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.411,
+     8.335
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "locality": "Barus",
+    "shots": " CH036",
+    "accuracy": "Settlement reference only"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.39977,
+     2.01026
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "locality": "Polonnaruwa",
+    "shots": " CH051",
+    "accuracy": "Settlement reference only"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.00056,
+     7.91583
+    ]
+   }
+  }
+ ]
+}

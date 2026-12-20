@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "frames",
+    "asset",
+    "layers",
+    "caption",
+    "board",
+    "motion",
+    "transition",
+    "trim",
+    "engine"
+  ],
+  "properties": {
+    "frames": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "asset": {
+      "type": "string",
+      "pattern": "^[a-zA-Z][a-zA-Z0-9_-]{0,79}$"
+    },
+    "layers": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-zA-Z][a-zA-Z0-9_-]{0,79}$"
+      }
+    },
+    "caption": {
+      "type": "string"
+    },
+    "board": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "motion": {
+      "enum": [
+        "still",
+        "push"
+      ]
+    },
+    "transition": {
+      "enum": [
+        "cut",
+        "fade"
+      ]
+    },
+    "trim": {
+      "type": "number",
+      "minimum": 0
+    },
+    "engine": {
+      "type": "string",
+      "pattern": "^[a-zA-Z][a-zA-Z0-9_-]{0,79}$"
+    }
+  },
+  "additionalProperties": false
+}

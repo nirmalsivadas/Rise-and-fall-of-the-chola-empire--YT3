@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chola · The painting room · R3</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3eee3;color:#202d2d;font:16px/1.55 'Segoe UI',sans-serif}a{color:inherit;text-underline-offset:4px}header{background:#122d30;color:#f8eddb}header>div,main{max-width:1450px;margin:auto;padding:24px 4vw}header>div,nav,.bar,.row{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}nav{font-size:14px;color:#efd2a6}h1,h2{font:normal 34px/1.12 Georgia;margin:4px 0 6px}h2{font-size:clamp(30px,3vw,44px);letter-spacing:-.8px}.ey,.code{font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#955129}.code{letter-spacing:.7px}.mast{color:#e6bd84}main{display:grid;grid-template-columns:300px minmax(0,1fr);gap:clamp(24px,4vw,72px);align-items:start;padding-top:32px}aside{position:sticky;top:12px;display:flex;flex-direction:column;max-height:calc(100vh - 32px);gap:10px}button,input,select{color:inherit;font:inherit;font-size:14px;border:1px solid #c5bcad;background:#fffaf0;padding:10px 12px;border-radius:5px}button,select{cursor:pointer}button:hover{background:#ebdbc0}button:focus-visible,a:focus-visible{outline:3px solid #b25426}#list{overflow:auto;min-height:140px}#list button{display:grid;grid-template-columns:58px 1fr;align-items:baseline;text-align:left;border:none;border-top:1px solid #d4cbbb;border-radius:0;background:transparent;width:100%;padding:12px 7px;gap:5px}#list button:hover{background:#e7dfd0}#list .on{background:#163d3d;color:white}#list .on .code{color:#f1c389}#list small{display:block;opacity:.76;font-size:12px}.setup{display:grid;grid-template-columns:185px 1fr;align-items:center;gap:18px;border-block:1px solid #cfc4b4;padding:16px 0;margin:20px 0}.setup img{width:100%;display:block;border-radius:3px}.setup p{margin:5px 0;font-size:15px}.setup a{font-size:14px;color:#7e4222}blockquote{margin:16px 0;color:#575950;font:italic 19px/1.5 Georgia}#refs{display:flex;gap:14px;flex-wrap:wrap;font-size:13px}#copy{background:#984922;color:white;font-weight:600;border:0;padding:13px 24px}#copy:hover{background:#733616}.paper{background:#fffcf5;padding:clamp(15px,2.3vw,38px);border:1px solid #e1d8c8;box-shadow:0 3px 10px #251b1008}.bar{position:sticky;top:0;background:#fffcf5;padding-block:12px;border-bottom:1px solid #ddd1bd;margin-top:-12px}#text{font:18px/1.68 Georgia;white-space:pre-wrap;margin-top:20px;max-width:77ch}#meta{letter-spacing:1px}#check{font-size:17px;font-weight:600}#dest{font:14px/1.5 Consolas,monospace;overflow-wrap:anywhere}#raw{font-size:14px}.info{padding:16px 0;color:#394c46;font-size:14px}.info a{margin-right:14px}#next,#prev{font-size:17px;padding:4px 14px}#count{font-size:13px}
+@media(max-width:860px){main{grid-template-columns:1fr}aside{position:static;max-height:310px}#list{min-height:105px}.setup{grid-template-columns:112px 1fr}h1{font-size:27px}header>div,main{padding:18px}.bar{gap:8px}#text{font-size:17px}}
+</style></head>
+<body><header><div><div><div class="ey mast">Visual development &nbsp; / &nbsp; R3</div><h1>The Chola Empire</h1></div>
+<nav><a href="ALL_PROMPTS.md">All prompts</a><a href="RESEARCH.md">Research</a><a href="QUEUE.csv">Queue</a><a href="MAPS_NEXT.md">Maps next</a><a href="../assembly01/Review.html">Watch the cut</a></nav></div></header>
+<main><aside><div class="row"><span class="ey">47 paintings</span><span id="count"></span></div>
+<select id="mode" aria-label="Select batch"><option value="">Suggested order</option><option value="four">First four paintings</option><option value="cut">Film order</option></select>
+<input id="query" type="search" placeholder="Find a shot, subject or ruler" aria-label="Filter shots"><div id="list"></div></aside>
+<article><div class="row"><div id="meta" class="ey"></div><div><button id="prev" aria-label="Previous shot">←</button> <button id="next" aria-label="Next shot">→</button></div></div>
+<h2 id="title"></h2><blockquote id="cue"></blockquote>
+<div class="setup"><a href="../../production/nano/originals/CH001_ART001_v01.png" target="_blank"><img src="../../production/nano/originals/CH001_ART001_v01.png" alt="CH001 Kaveri river original">Open CH001 ↗</a><div><strong>Attach CH001 for brushwork and light</strong><p id="note"></p><div id="refs"></div></div></div>
+<div class="paper"><div class="bar"><div><div class="ey">Nano Banana · 16:9</div><a id="raw" target="_blank">Open plain text</a></div><button id="copy">Copy full prompt</button></div><div id="text"></div></div>
+<div class="info"><div class="ey">Review before accepting</div><p id="check"></p><p>Keep the original download. Check the corners at full size. A service watermark can persist regardless of the prompt.</p><p id="dest"></p><a id="old" target="_blank">Previous brief</a><a href="../../development/HISTORICAL_CHECKS.md">Historical checks</a></div></article></main>
+<script>
+const shots=DATA_ARRAY;
+const refs=REF_ARRAY;
+const $=s=>document.getElementById(s),put=(s,t)=>$(s).textContent=t;
+const names=['Court and rulers','Delta and river','Maritime world','Evidence and memory','Conflict and distance','People and labour','Temples and capital','Bronze'];
+names.forEach((n,i)=>$('mode').add(new Option('B0'+(i+1)+' · '+n,'B0'+(i+1))));
+let current=shots.find(r=>r.id===location.hash.slice(1))||shots[0],shown=shots;
+function choose(r,move=false){
+if(!r)return;
+current=r;
+put('title',r.title);put('meta',r.id+'   /   '+r.batch+'   /   '+r.time+'   /   '+r.seconds+' s');
+put('cue','“'+r.cue+'”');put('note',r.reference);put('text',r.prompt);put('check',r.check);put('dest',r.destination);
+put('copy','Copy '+r.id+' prompt');$('old').href='../../'+r.old;$('raw').href='../../production/nano/R3/prompts/'+r.file;
+$('refs').replaceChildren();r.links.forEach(k=>{const a=document.createElement('a');a.href=refs[k][1];a.textContent=refs[k][0];a.title=refs[k][2];a.target='_blank';a.rel='noopener';$('refs').append(a)});
+for(const b of $('list').children)b.classList.toggle('on',b.id===r.id);
+const i=shown.indexOf(r);$('prev').disabled=i<=0;$('next').disabled=i<0||i===shown.length-1;
+const b=$(r.id);if(b&&b.offsetParent){const d=b.getBoundingClientRect(),l=$('list').getBoundingClientRect();if(d.bottom>l.bottom||d.top<l.top)$('list').scrollTop+=d.top-l.top-30}
+if(move)window.scrollTo(0,Math.max(0,document.querySelector('article').getBoundingClientRect().top+window.scrollY-18));
+}
+function draw(){
+const m=$('mode').value,q=$('query').value.toLowerCase().trim();
+shown=shots.filter((r,i)=>(m===''||m==='cut'||m===r.batch||(m==='four'&&i<4))&&[r.title,r.cue,r.id,r.batch,r.prompt].join(' ').toLowerCase().includes(q));
+if(m==='cut')shown.sort((a,b)=>a.id.localeCompare(b.id));
+$('list').replaceChildren();put('count',shown.length+' shown');
+shown.forEach(r=>{let b=document.createElement('button');b.id=r.id;
+let id=document.createElement('span'),name=document.createElement('span'),sm=document.createElement('small');
+id.className='code';id.textContent=r.id;name.textContent=r.title;sm.textContent=r.batch+'  ·  '+r.time.slice(0,5);name.append(sm);b.append(id,name);b.onclick=()=>choose(r,true);$('list').append(b)});
+choose(shown.includes(current)?current:shown[0]||current);
+}
+$('mode').onchange=draw;$('query').oninput=draw;
+$('next').onclick=()=>choose(shown[shown.indexOf(current)+1],true);
+$('prev').onclick=()=>choose(shown[shown.indexOf(current)-1],true);
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(current.prompt);put('copy','Copied '+current.id)}catch{let range=document.createRange();range.selectNodeContents($('text'));let selection=getSelection();selection.removeAllRanges();selection.addRange(range);put('copy','Press Ctrl+C')}};
+draw();
+</script></body></html>

@@ -1,0 +1,26 @@
+{
+  "shorts": {
+    "width": 1080,
+    "height": 1920,
+    "aspect": "9:16",
+    "fps": 30,
+    "renderer": "ffmpeg",
+    "crf": 18
+  },
+  "wide": {
+    "width": 1920,
+    "height": 1080,
+    "aspect": "16:9",
+    "fps": 30,
+    "renderer": "ffmpeg",
+    "crf": 18
+  },
+  "test": {
+    "width": 360,
+    "height": 640,
+    "aspect": "9:16",
+    "fps": 30,
+    "renderer": "ffmpeg",
+    "crf": 18
+  }
+}

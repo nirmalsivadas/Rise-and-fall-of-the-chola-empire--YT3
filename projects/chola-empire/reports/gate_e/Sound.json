@@ -1,0 +1,9 @@
+{
+  "narration_samples": 11859840,
+  "rate": 44100,
+  "narration_rms_db": -23.420944213867188,
+  "atmosphere_rms_db": -50.44136047363281,
+  "peak": 0.781830906867981,
+  "events": 87,
+  "atmosphere_sha256": "6214d6eaf5711c66e519ddbd45acbd1d7bec335bd9c92091a0bf324076b5615b"
+}

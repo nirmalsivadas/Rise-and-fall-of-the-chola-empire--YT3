@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.venv/
+*.log
+Thumbs.db
+.DS_Store
+projects/chola-empire/backups/
+projects/chola-empire/cache/*
+!projects/chola-empire/cache/assembly01/
+projects/chola-empire/cache/assembly01/*
+!projects/chola-empire/cache/assembly01/CH001_525f83997c529b103094d425.*
+projects/chola-empire/production/geo/source/SR_LR.tif
+projects/chola-empire/outputs/CHOLA_PRELIMINARY_*
+projects/chola-empire/checkpoints/*.zip
